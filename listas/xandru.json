@@ -192,6 +192,16 @@
     "max_precio": 16
   },
   {
+    "artista": "Dover",
+    "disco": "Devil Came to Me",
+    "max_precio": 28
+  },
+  {
+    "artista": "Dover",
+    "disco": "Late at Night",
+    "max_precio": 26
+  },
+  {
     "artista": "Dr. John",
     "disco": "Gumbo",
     "max_precio": 25
@@ -230,6 +240,26 @@
     "artista": "Etta James",
     "disco": "Tell Mama",
     "max_precio": 28
+  },
+  {
+    "artista": "Genesis",
+    "disco": "Genesis",
+    "max_precio": 22
+  },
+  {
+    "artista": "Genesis",
+    "disco": "Invisible Touch",
+    "max_precio": 22
+  },
+  {
+    "artista": "Genesis",
+    "disco": "Selling England by the Pound",
+    "max_precio": 28
+  },
+  {
+    "artista": "Genesis",
+    "disco": "The Lamb Lies Down on Broadway",
+    "max_precio": 32
   },
   {
     "artista": "Ginebras",
@@ -393,6 +423,16 @@
     "max_precio": 32
   },
   {
+    "artista": "Men at Work",
+    "disco": "Business as Usual",
+    "max_precio": 22
+  },
+  {
+    "artista": "Men at Work",
+    "disco": "Cargo",
+    "max_precio": 20
+  },
+  {
     "artista": "Michael Kiwanuka",
     "disco": "Home Again",
     "max_precio": 22
@@ -505,6 +545,16 @@
     "max_precio": 30
   },
   {
+    "artista": "Phil Collins",
+    "disco": "Face Value",
+    "max_precio": 24
+  },
+  {
+    "artista": "Phil Collins",
+    "disco": "No Jacket Required",
+    "max_precio": 22
+  },
+  {
     "artista": "Pixies",
     "disco": "Doolittle",
     "max_precio": 28
@@ -613,6 +663,26 @@
     "artista": "Solomon Burke",
     "disco": "Rock 'n' Soul",
     "max_precio": 28
+  },
+  {
+    "artista": "Status Quo",
+    "disco": "12 Gold Bars",
+    "max_precio": 20
+  },
+  {
+    "artista": "Status Quo",
+    "disco": "Piledriver",
+    "max_precio": 24
+  },
+  {
+    "artista": "Sting",
+    "disco": "Ten Summoner's Tales",
+    "max_precio": 30
+  },
+  {
+    "artista": "Sting",
+    "disco": "The Dream of the Blue Turtles",
+    "max_precio": 24
   },
   {
     "artista": "Texas",

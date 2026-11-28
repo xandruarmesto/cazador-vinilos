@@ -283,6 +283,10 @@
   "precio": 20.0,
   "ts": 1792692507.6705356
  },
+ "https://es.wallapop.com/item/vinilo-lp-phil-collins-face-value-1328969269": {
+  "precio": 10.0,
+  "ts": 1795906022.4570868
+ },
  "https://es.wallapop.com/item/vinilo-lp-sticky-fingers-the-rolling-stones-1315568661": {
   "precio": 10.0,
   "ts": 1792594799.7169857
@@ -323,6 +327,10 @@
   "precio": 8.0,
   "ts": 1795796697.2779396
  },
+ "https://es.wallapop.com/item/vinilo-pat-travers-band-1329203973": {
+  "precio": 6.0,
+  "ts": 1795906670.3622336
+ },
  "https://es.wallapop.com/item/vinilo-pearl-janis-joplin-1319968805": {
   "precio": 15.0,
   "ts": 1793649743.6913517
@@ -358,6 +366,10 @@
  "https://es.wallapop.com/item/vinilo-the-doors-the-history-vol-1-1320616635": {
   "precio": 19.9,
   "ts": 1793793918.978218
+ },
+ "https://es.wallapop.com/item/vinilo-the-limp-band-dancing-on-townsquare-1329180988": {
+  "precio": 7.0,
+  "ts": 1795906670.6916475
  },
  "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1323847115": {
   "precio": 10.0,
@@ -402,6 +414,10 @@
  "https://www.discogs.com/sell/release/1017231?sort=price%2Casc": {
   "precio": 7.05,
   "ts": 1794707405.7649376
+ },
+ "https://www.discogs.com/sell/release/1017626?sort=price%2Casc": {
+  "precio": 0.64,
+  "ts": 1795905668.2154803
  },
  "https://www.discogs.com/sell/release/1018597?sort=price%2Casc": {
   "precio": 2.67,
@@ -835,6 +851,10 @@
   "precio": 20.0,
   "ts": 1792536580.2874665
  },
+ "https://www.discogs.com/sell/release/1562326?sort=price%2Casc": {
+  "precio": 4.81,
+  "ts": 1795905195.8569465
+ },
  "https://www.discogs.com/sell/release/1579527?sort=price%2Casc": {
   "precio": 0.77,
   "ts": 1795187297.652132
@@ -906,6 +926,10 @@
  "https://www.discogs.com/sell/release/18153970": {
   "precio": 14.16,
   "ts": 1792550509.592195
+ },
+ "https://www.discogs.com/sell/release/1820418?sort=price%2Casc": {
+  "precio": 4.55,
+  "ts": 1795904388.6422226
  },
  "https://www.discogs.com/sell/release/1825697?sort=price%2Casc": {
   "precio": 3.0,
@@ -1206,6 +1230,10 @@
  "https://www.discogs.com/sell/release/2957217?sort=price%2Casc": {
   "precio": 5.8,
   "ts": 1792636125.5643232
+ },
+ "https://www.discogs.com/sell/release/2999729?sort=price%2Casc": {
+  "precio": 2.0,
+  "ts": 1795907241.5697036
  },
  "https://www.discogs.com/sell/release/3029710?sort=price%2Casc": {
   "precio": 8.01,
@@ -1558,6 +1586,10 @@
  "https://www.discogs.com/sell/release/4545466?sort=price%2Casc": {
   "precio": 2.85,
   "ts": 1794418696.234441
+ },
+ "https://www.discogs.com/sell/release/4546615?sort=price%2Casc": {
+  "precio": 0.86,
+  "ts": 1795905173.4311213
  },
  "https://www.discogs.com/sell/release/4575364?sort=price%2Casc": {
   "precio": 6.23,
