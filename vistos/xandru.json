@@ -107,6 +107,14 @@
   "precio": 5.0,
   "ts": 1795493529.7961042
  },
+ "https://es.wallapop.com/item/the-band-the-last-waltz-3-lp-vinilo-1329050612": {
+  "precio": 15.0,
+  "ts": 1795879176.7091725
+ },
+ "https://es.wallapop.com/item/the-lydia-taylor-band-lp-nuevo-1329010799": {
+  "precio": 9.0,
+  "ts": 1795879176.3512094
+ },
  "https://es.wallapop.com/item/the-specials-gangsters-1326430097": {
   "precio": 3.0,
   "ts": 1795215966.6462197
@@ -142,6 +150,10 @@
  "https://es.wallapop.com/item/vinilo-alan-parsons-project-eye-in-the-sky-1982-1328529388": {
   "precio": 8.88,
   "ts": 1795734914.0191934
+ },
+ "https://es.wallapop.com/item/vinilo-alan-parsons-the-turn-of-a-friendly-card-1329012648": {
+  "precio": 10.0,
+  "ts": 1795879129.6054752
  },
  "https://es.wallapop.com/item/vinilo-amy-winehouse-back-to-black-1315388552": {
   "precio": 25.0,
@@ -222,6 +234,10 @@
  "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1328717336": {
   "precio": 2.9,
   "ts": 1795796696.914587
+ },
+ "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1329021067": {
+  "precio": 2.9,
+  "ts": 1795879175.9760897
  },
  "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1320544154": {
   "precio": 25.0,
@@ -359,9 +375,17 @@
   "precio": 15.0,
   "ts": 1793650589.4708722
  },
+ "https://es.wallapop.com/item/vinilo-the-police-synchronicity-1329075559": {
+  "precio": 10.0,
+  "ts": 1795879486.5963762
+ },
  "https://es.wallapop.com/item/vinilo-the-rolling-stones-sticky-fingers-1320980219": {
   "precio": 21.99,
   "ts": 1793869611.4910028
+ },
+ "https://es.wallapop.com/item/vinilo-the-rolling-stones-sticky-fingers-1329015685": {
+  "precio": 5.0,
+  "ts": 1795879518.6015143
  },
  "https://es.wallapop.com/item/vinilo-tracy-chapman-crossroads-1321140722": {
   "precio": 10.0,
@@ -432,8 +456,8 @@
   "ts": 1792660322.1320543
  },
  "https://www.discogs.com/sell/release/11339912?sort=price%2Casc": {
-  "precio": 1.77,
-  "ts": 1795043963.3292885
+  "precio": 1.68,
+  "ts": 1795879151.7677817
  },
  "https://www.discogs.com/sell/release/11371064?sort=price%2Casc": {
   "precio": 4.55,
@@ -1478,6 +1502,10 @@
  "https://www.discogs.com/sell/release/4150515?sort=price%2Casc": {
   "precio": 1.74,
   "ts": 1793606096.5433095
+ },
+ "https://www.discogs.com/sell/release/4193319?sort=price%2Casc": {
+  "precio": 6.84,
+  "ts": 1795879221.628873
  },
  "https://www.discogs.com/sell/release/4229096": {
   "precio": 17.8,
