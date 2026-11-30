@@ -227,6 +227,10 @@
   "precio": 10.0,
   "ts": 1792532276.8763301
  },
+ "https://es.wallapop.com/item/vinilo-face-value-phil-collins-1329797865": {
+  "precio": 10.0,
+  "ts": 1796062548.9343133
+ },
  "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1328031418": {
   "precio": 2.9,
   "ts": 1795641990.7508857
@@ -246,6 +250,10 @@
  "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1329326406": {
   "precio": 2.9,
   "ts": 1795965925.3319805
+ },
+ "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1329672367": {
+  "precio": 2.9,
+  "ts": 1796063207.8852403
  },
  "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1320544154": {
   "precio": 25.0,
@@ -275,6 +283,10 @@
   "precio": 8.0,
   "ts": 1795734982.5108364
  },
+ "https://es.wallapop.com/item/vinilo-lp-duke-de-genesis-1329623817": {
+  "precio": 12.0,
+  "ts": 1796061638.5389297
+ },
  "https://es.wallapop.com/item/vinilo-lp-el-reloj-1324511746": {
   "precio": 10.0,
   "ts": 1794782659.1360927
@@ -294,6 +306,10 @@
  "https://es.wallapop.com/item/vinilo-lp-nirvana-nevermind-1316088489": {
   "precio": 20.0,
   "ts": 1792692507.6705356
+ },
+ "https://es.wallapop.com/item/vinilo-lp-percy-sledge-warm-tender-soul-1329824579": {
+  "precio": 8.0,
+  "ts": 1796062493.5848026
  },
  "https://es.wallapop.com/item/vinilo-lp-phil-collins-face-value-1328969269": {
   "precio": 10.0,
@@ -395,6 +411,10 @@
   "precio": 7.0,
   "ts": 1795906670.6916475
  },
+ "https://es.wallapop.com/item/vinilo-the-mark-clark-band-double-take-1329771607": {
+  "precio": 1.5,
+  "ts": 1796063206.5009868
+ },
  "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1323847115": {
   "precio": 10.0,
   "ts": 1794571741.9330695
@@ -426,6 +446,10 @@
  "https://es.wallapop.com/item/vinilo-the-rolling-stones-sticky-fingers-1329015685": {
   "precio": 5.0,
   "ts": 1795879518.6015143
+ },
+ "https://es.wallapop.com/item/vinilo-the-s-o-s-band-sands-of-time-1329828075": {
+  "precio": 4.0,
+  "ts": 1796063208.2779214
  },
  "https://es.wallapop.com/item/vinilo-tracy-chapman-crossroads-1321140722": {
   "precio": 10.0,
@@ -727,6 +751,10 @@
   "precio": 3.56,
   "ts": 1792659895.4137414
  },
+ "https://www.discogs.com/sell/release/13790612?sort=price%2Casc": {
+  "precio": 2.57,
+  "ts": 1796062856.1624455
+ },
  "https://www.discogs.com/sell/release/13798237?sort=price%2Casc": {
   "precio": 8.87,
   "ts": 1793504139.6994545
@@ -914,6 +942,10 @@
  "https://www.discogs.com/sell/release/15999105": {
   "precio": 11.87,
   "ts": 1792536615.6723418
+ },
+ "https://www.discogs.com/sell/release/1617643?sort=price%2Casc": {
+  "precio": 1.99,
+  "ts": 1796061933.4683752
  },
  "https://www.discogs.com/sell/release/1621644": {
   "precio": 7.99,
@@ -1310,6 +1342,10 @@
  "https://www.discogs.com/sell/release/3111135?sort=price%2Casc": {
   "precio": 13.0,
   "ts": 1793764968.0072312
+ },
+ "https://www.discogs.com/sell/release/31371271?sort=price%2Casc": {
+  "precio": 5.01,
+  "ts": 1796061723.236458
  },
  "https://www.discogs.com/sell/release/3146367": {
   "precio": 3.55,
