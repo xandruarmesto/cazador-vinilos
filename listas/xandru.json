@@ -21,6 +21,16 @@
     "comprado": "2026-10-24"
   },
   {
+    "artista": "Arde Bogotá",
+    "disco": "Cowboys de la A3",
+    "max_precio": 32
+  },
+  {
+    "artista": "Arde Bogotá",
+    "disco": "La Noche",
+    "max_precio": 28
+  },
+  {
     "artista": "Aretha Franklin",
     "disco": "30 Greatest Hits",
     "max_precio": 22
@@ -386,8 +396,18 @@
   },
   {
     "artista": "Lou Reed",
+    "disco": "Berlin",
+    "max_precio": 26
+  },
+  {
+    "artista": "Lou Reed",
+    "disco": "Rock 'n' Roll Animal",
+    "max_precio": 26
+  },
+  {
+    "artista": "Lou Reed",
     "disco": "Transformer",
-    "max_precio": 25
+    "max_precio": 28
   },
   {
     "artista": "Louis Armstrong",
@@ -638,6 +658,16 @@
     "artista": "Sam Cooke",
     "disco": "Portrait of a Legend",
     "max_precio": 32
+  },
+  {
+    "artista": "Santero y los Muchachos",
+    "disco": "Rioflorido",
+    "max_precio": 28
+  },
+  {
+    "artista": "Santero y los Muchachos",
+    "disco": "Ventura",
+    "max_precio": 28
   },
   {
     "artista": "Sidney Bechet",
