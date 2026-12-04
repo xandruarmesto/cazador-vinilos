@@ -1,4 +1,8 @@
 {
+ "https://es.wallapop.com/item/10-vinilo-again-for-johnny-ramones-backyard-babies-1331228209": {
+  "precio": 15.0,
+  "ts": 1796403889.243519
+ },
  "https://es.wallapop.com/item/1970s-lp-vinilo-cat-stevens-greatest-hits-1326984420": {
   "precio": 12.5,
   "ts": 1795368874.181633
@@ -115,6 +119,10 @@
   "precio": 14.9,
   "ts": 1795825475.699179
  },
+ "https://es.wallapop.com/item/lp-the-marshall-tucker-band-together-forever-1331277356": {
+  "precio": 12.9,
+  "ts": 1796404368.5456202
+ },
  "https://es.wallapop.com/item/lp-the-rolling-stones-sticky-fingers-1318993190": {
   "precio": 15.0,
   "ts": 1793503973.75705
@@ -126,6 +134,10 @@
  "https://es.wallapop.com/item/nirvana-nevermind-lp-1320365187": {
   "precio": 19.0,
   "ts": 1793727695.5062058
+ },
+ "https://es.wallapop.com/item/nirvana-nevermind-lp-1331246686": {
+  "precio": 19.0,
+  "ts": 1796403587.6807609
  },
  "https://es.wallapop.com/item/nirvana-nevermind-vinile-1319107851": {
   "precio": 19.0,
@@ -171,6 +183,10 @@
   "precio": 12.0,
   "ts": 1796196654.7061803
  },
+ "https://es.wallapop.com/item/vinile-lp-jimi-hendrix-band-of-gypsys-1331132535": {
+  "precio": 10.0,
+  "ts": 1796404368.2519157
+ },
  "https://es.wallapop.com/item/vinile-nirvana-mtv-unplugged-in-new-york-1320204708": {
   "precio": 14.99,
   "ts": 1793727670.6948903
@@ -215,6 +231,10 @@
   "precio": 15.0,
   "ts": 1795823481.0183551
  },
+ "https://es.wallapop.com/item/vinilo-b-b-king-live-at-the-regal-lp-vinilo-1331193745": {
+  "precio": 20.0,
+  "ts": 1796402002.8132288
+ },
  "https://es.wallapop.com/item/vinilo-big-boss-band-george-benson-1990-1330773880": {
   "precio": 14.0,
   "ts": 1796370194.1293747
@@ -238,6 +258,10 @@
  "https://es.wallapop.com/item/vinilo-bob-marley-legend-best-of-1319685376": {
   "precio": 15.9,
   "ts": 1793649370.6243079
+ },
+ "https://es.wallapop.com/item/vinilo-bob-marley-legend-best-of-1331123901": {
+  "precio": 15.9,
+  "ts": 1796402277.929493
  },
  "https://es.wallapop.com/item/vinilo-cat-stevens-greatest-hits-1323625944": {
   "precio": 10.0,
@@ -291,6 +315,10 @@
   "precio": 16.0,
   "ts": 1796196881.209791
  },
+ "https://es.wallapop.com/item/vinilo-dire-straits-brothers-in-arms-1331127939": {
+  "precio": 18.0,
+  "ts": 1796402520.7416074
+ },
  "https://es.wallapop.com/item/vinilo-dire-straits-making-movies-1315430677": {
   "precio": 10.0,
   "ts": 1792532276.8763301
@@ -331,6 +359,10 @@
   "precio": 2.9,
   "ts": 1796293082.9251614
  },
+ "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1331123222": {
+  "precio": 2.9,
+  "ts": 1796404367.96544
+ },
  "https://es.wallapop.com/item/vinilo-genesis-4x3-1330795393": {
   "precio": 10.0,
   "ts": 1796368574.9392698
@@ -350,6 +382,10 @@
  "https://es.wallapop.com/item/vinilo-genesis-the-lamb-lies-down-on-broadway-1330541430": {
   "precio": 20.0,
   "ts": 1796291450.331367
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-trespass-1331252186": {
+  "precio": 18.0,
+  "ts": 1796402739.025675
  },
  "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1320544154": {
   "precio": 25.0,
@@ -390,6 +426,10 @@
  "https://es.wallapop.com/item/vinilo-lou-reed-transformer-1330018138": {
   "precio": 20.0,
   "ts": 1796197540.2296445
+ },
+ "https://es.wallapop.com/item/vinilo-lp-cat-stevens-greatest-hits-1331211786": {
+  "precio": 10.0,
+  "ts": 1796402301.3773136
  },
  "https://es.wallapop.com/item/vinilo-lp-chance-manfred-mann-s-earth-band-1328405079": {
   "precio": 7.5,
@@ -1551,6 +1591,10 @@
   "precio": 8.9,
   "ts": 1792532425.503998
  },
+ "https://www.discogs.com/sell/release/2511171?sort=price%2Casc": {
+  "precio": 4.18,
+  "ts": 1796402779.6469321
+ },
  "https://www.discogs.com/sell/release/2520188?sort=price%2Casc": {
   "precio": 7.0,
   "ts": 1793697356.9538317
@@ -2056,8 +2100,8 @@
   "ts": 1793793485.4049916
  },
  "https://www.discogs.com/sell/release/4098734?sort=price%2Casc": {
-  "precio": 1.77,
-  "ts": 1793554980.1000674
+  "precio": 1.18,
+  "ts": 1796404679.7765977
  },
  "https://www.discogs.com/sell/release/409889?sort=price%2Casc": {
   "precio": 2.34,
@@ -2411,6 +2455,10 @@
   "precio": 4.55,
   "ts": 1795927865.382993
  },
+ "https://www.discogs.com/sell/release/6269950?sort=price%2Casc": {
+  "precio": 3.57,
+  "ts": 1796405027.502202
+ },
  "https://www.discogs.com/sell/release/632670?sort=price%2Casc": {
   "precio": 4.5,
   "ts": 1796370144.8955505
@@ -2578,6 +2626,10 @@
  "https://www.discogs.com/sell/release/7256269?sort=price%2Casc": {
   "precio": 1.0,
   "ts": 1793347347.9561706
+ },
+ "https://www.discogs.com/sell/release/7309045?sort=price%2Casc": {
+  "precio": 8.92,
+  "ts": 1796403189.8717787
  },
  "https://www.discogs.com/sell/release/7327621?sort=price%2Casc": {
   "precio": 11.04,
