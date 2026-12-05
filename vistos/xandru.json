@@ -284,8 +284,12 @@
   "ts": 1792830581.5721486
  },
  "https://es.wallapop.com/item/vinilo-arde-bogota-cowboys-de-la-a3-1331419193": {
+  "precio": 23.0,
+  "ts": 1796495824.894821
+ },
+ "https://es.wallapop.com/item/vinilo-arde-bogota-cowboys-de-la-a3-1331509008": {
   "precio": 24.0,
-  "ts": 1796464698.3156922
+  "ts": 1796495825.3719695
  },
  "https://es.wallapop.com/item/vinilo-b-b-king-live-at-the-regal-1328863610": {
   "precio": 15.0,
@@ -435,6 +439,10 @@
   "precio": 10.0,
   "ts": 1796368574.9392698
  },
+ "https://es.wallapop.com/item/vinilo-genesis-album-homonimo-1331500132": {
+  "precio": 10.0,
+  "ts": 1796496609.205012
+ },
  "https://es.wallapop.com/item/vinilo-genesis-genesis-1329832930": {
   "precio": 12.0,
   "ts": 1796113198.253697
@@ -446,6 +454,10 @@
  "https://es.wallapop.com/item/vinilo-genesis-invisible-touch-1330986985": {
   "precio": 10.0,
   "ts": 1796368574.4702137
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-no-reply-at-all-1331510318": {
+  "precio": 5.0,
+  "ts": 1796496608.6703434
  },
  "https://es.wallapop.com/item/vinilo-genesis-the-lamb-lies-down-on-broadway-1330541430": {
   "precio": 20.0,
@@ -758,6 +770,10 @@
  "https://es.wallapop.com/item/vinilo-the-rolling-stones-sticky-fingers-1329015685": {
   "precio": 5.0,
   "ts": 1795879518.6015143
+ },
+ "https://es.wallapop.com/item/vinilo-the-rolling-stones-sticky-fingers-1331612556": {
+  "precio": 13.0,
+  "ts": 1796498503.51371
  },
  "https://es.wallapop.com/item/vinilo-the-s-o-s-band-sands-of-time-1329828075": {
   "precio": 4.0,
