@@ -219,6 +219,10 @@
   "precio": 10.0,
   "ts": 1795493853.6150575
  },
+ "https://es.wallapop.com/item/vinil-etta-james-at-last-1331840877": {
+  "precio": 28.0,
+  "ts": 1796582232.5425742
+ },
  "https://es.wallapop.com/item/vinile-a-love-supreme-john-coltrane-1315197238": {
   "precio": 18.0,
   "ts": 1792532342.7917101
@@ -311,6 +315,10 @@
   "precio": 20.0,
   "ts": 1796402002.8132288
  },
+ "https://es.wallapop.com/item/vinilo-band-of-gypsys-jimi-hendrix-1331805878": {
+  "precio": 10.0,
+  "ts": 1796583880.717104
+ },
  "https://es.wallapop.com/item/vinilo-big-boss-band-george-benson-1990-1330773880": {
   "precio": 14.0,
   "ts": 1796370194.1293747
@@ -399,6 +407,10 @@
   "precio": 18.0,
   "ts": 1796402520.7416074
  },
+ "https://es.wallapop.com/item/vinilo-dire-straits-brothers-in-arms-1331963152": {
+  "precio": 10.0,
+  "ts": 1796582055.1986303
+ },
  "https://es.wallapop.com/item/vinilo-dire-straits-making-movies-1315430677": {
   "precio": 10.0,
   "ts": 1792532276.8763301
@@ -406,6 +418,10 @@
  "https://es.wallapop.com/item/vinilo-eric-clapton-slowhand-1330447121": {
   "precio": 10.0,
   "ts": 1796291363.9353921
+ },
+ "https://es.wallapop.com/item/vinilo-eric-clapton-unplugged-1331959815": {
+  "precio": 25.0,
+  "ts": 1796582211.8990564
  },
  "https://es.wallapop.com/item/vinilo-face-value-phil-collins-1329797865": {
   "precio": 10.0,
@@ -455,6 +471,10 @@
   "precio": 10.0,
   "ts": 1796368574.9392698
  },
+ "https://es.wallapop.com/item/vinilo-genesis-abacab-1331909995": {
+  "precio": 13.0,
+  "ts": 1796582273.232285
+ },
  "https://es.wallapop.com/item/vinilo-genesis-album-homonimo-1331500132": {
   "precio": 10.0,
   "ts": 1796496609.205012
@@ -475,13 +495,29 @@
   "precio": 10.0,
   "ts": 1796368574.4702137
  },
+ "https://es.wallapop.com/item/vinilo-genesis-invisible-touch-1331939109": {
+  "precio": 14.0,
+  "ts": 1796582273.7318177
+ },
  "https://es.wallapop.com/item/vinilo-genesis-no-reply-at-all-1331510318": {
   "precio": 5.0,
   "ts": 1796496608.6703434
  },
+ "https://es.wallapop.com/item/vinilo-genesis-selling-england-by-the-pound-1331909208": {
+  "precio": 16.0,
+  "ts": 1796582313.9375665
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-selling-england-by-the-pound-1331950567": {
+  "precio": 15.0,
+  "ts": 1796582274.1959682
+ },
  "https://es.wallapop.com/item/vinilo-genesis-the-lamb-lies-down-on-broadway-1330541430": {
   "precio": 20.0,
   "ts": 1796291450.331367
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-the-lamb-lies-down-on-broadway-1331900452": {
+  "precio": 18.0,
+  "ts": 1796582337.1819336
  },
  "https://es.wallapop.com/item/vinilo-genesis-trespass-1331252186": {
   "precio": 18.0,
@@ -518,6 +554,10 @@
  "https://es.wallapop.com/item/vinilo-john-coltrane-blue-train-1319653988": {
   "precio": 12.0,
   "ts": 1793649792.342225
+ },
+ "https://es.wallapop.com/item/vinilo-legend-bob-marley-the-wailers-1331770706": {
+  "precio": 20.0,
+  "ts": 1796581808.0087888
  },
  "https://es.wallapop.com/item/vinilo-leiva-monstruos-1329963703": {
   "precio": 12.0,
@@ -586,6 +626,10 @@
  "https://es.wallapop.com/item/vinilo-lp-tea-for-the-tillerman-cat-stevens-1326865307": {
   "precio": 8.0,
   "ts": 1795312390.971155
+ },
+ "https://es.wallapop.com/item/vinilo-lp-the-beatles-revolver-1331795048": {
+  "precio": 27.0,
+  "ts": 1796583972.4512696
  },
  "https://es.wallapop.com/item/vinilo-lp-the-doors-celebration-1315609464": {
   "precio": 18.0,
@@ -675,6 +719,14 @@
   "precio": 15.0,
   "ts": 1793649743.6913517
  },
+ "https://es.wallapop.com/item/vinilo-phil-collins-face-value-1331925575": {
+  "precio": 14.0,
+  "ts": 1796583220.7830255
+ },
+ "https://es.wallapop.com/item/vinilo-phil-collins-no-jacket-required-1331810600": {
+  "precio": 10.0,
+  "ts": 1796583243.9957404
+ },
  "https://es.wallapop.com/item/vinilo-queen-greatest-hits-1320783602": {
   "precio": 20.0,
   "ts": 1793820093.6220675
@@ -735,6 +787,10 @@
   "precio": 20.0,
   "ts": 1796293296.3220131
  },
+ "https://es.wallapop.com/item/vinilo-the-doors-strange-days-1331797735": {
+  "precio": 20.0,
+  "ts": 1796584091.2108352
+ },
  "https://es.wallapop.com/item/vinilo-the-doors-the-history-vol-1-1320616635": {
   "precio": 19.9,
   "ts": 1793793918.978218
@@ -767,6 +823,10 @@
   "precio": 18.0,
   "ts": 1796115028.6168692
  },
+ "https://es.wallapop.com/item/vinilo-the-police-every-breath-you-take-1331898112": {
+  "precio": 12.0,
+  "ts": 1796584167.636433
+ },
  "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1323847115": {
   "precio": 10.0,
   "ts": 1794571741.9330695
@@ -774,6 +834,14 @@
  "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1330240461": {
   "precio": 12.0,
   "ts": 1796198971.2074482
+ },
+ "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1331807283": {
+  "precio": 15.0,
+  "ts": 1796584172.695639
+ },
+ "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1331970531": {
+  "precio": 15.0,
+  "ts": 1796584172.1869063
  },
  "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1979-1319465699": {
   "precio": 18.0,
@@ -1704,8 +1772,8 @@
   "ts": 1792536887.9954352
  },
  "https://www.discogs.com/sell/release/2355439?sort=price%2Casc": {
-  "precio": 11.95,
-  "ts": 1796199375.2390862
+  "precio": 11.88,
+  "ts": 1796584578.2304683
  },
  "https://www.discogs.com/sell/release/2361529?sort=price%2Casc": {
   "precio": 2.39,
