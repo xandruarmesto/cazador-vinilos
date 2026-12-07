@@ -423,6 +423,10 @@
   "precio": 25.0,
   "ts": 1796582211.8990564
  },
+ "https://es.wallapop.com/item/vinilo-eric-clapton-unplugged-1331989909": {
+  "precio": 30.0,
+  "ts": 1796608151.5061936
+ },
  "https://es.wallapop.com/item/vinilo-face-value-phil-collins-1329797865": {
   "precio": 10.0,
   "ts": 1796062548.9343133
@@ -475,6 +479,10 @@
   "precio": 13.0,
   "ts": 1796582273.232285
  },
+ "https://es.wallapop.com/item/vinilo-genesis-abacab-1331986756": {
+  "precio": 7.0,
+  "ts": 1796608211.0723555
+ },
  "https://es.wallapop.com/item/vinilo-genesis-album-homonimo-1331500132": {
   "precio": 10.0,
   "ts": 1796496609.205012
@@ -482,6 +490,14 @@
  "https://es.wallapop.com/item/vinilo-genesis-album-homonimo-1331677775": {
   "precio": 10.0,
   "ts": 1796520897.3855965
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-duke-1331991603": {
+  "precio": 10.0,
+  "ts": 1796608212.1093836
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-foxtrot-1332005657": {
+  "precio": 9.0,
+  "ts": 1796608211.580782
  },
  "https://es.wallapop.com/item/vinilo-genesis-genesis-1329832930": {
   "precio": 12.0,
@@ -498,6 +514,10 @@
  "https://es.wallapop.com/item/vinilo-genesis-invisible-touch-1331939109": {
   "precio": 14.0,
   "ts": 1796582273.7318177
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-invisible-touch-1332005580": {
+  "precio": 14.0,
+  "ts": 1796608234.8598704
  },
  "https://es.wallapop.com/item/vinilo-genesis-no-reply-at-all-1331510318": {
   "precio": 5.0,
@@ -606,6 +626,10 @@
  "https://es.wallapop.com/item/vinilo-lp-louis-armstrong-the-hot-fives-cbs1988-nm-1315593158": {
   "precio": 14.0,
   "ts": 1792660200.4028492
+ },
+ "https://es.wallapop.com/item/vinilo-lp-nina-hagen-band-1332009723": {
+  "precio": 12.5,
+  "ts": 1796609776.8588576
  },
  "https://es.wallapop.com/item/vinilo-lp-nirvana-nevermind-1316088489": {
   "precio": 20.0,
@@ -727,6 +751,10 @@
   "precio": 10.0,
   "ts": 1796583243.9957404
  },
+ "https://es.wallapop.com/item/vinilo-phil-collins-no-jacket-required-1332006667": {
+  "precio": 11.0,
+  "ts": 1796609156.9779236
+ },
  "https://es.wallapop.com/item/vinilo-queen-greatest-hits-1320783602": {
   "precio": 20.0,
   "ts": 1793820093.6220675
@@ -743,6 +771,10 @@
   "precio": 14.0,
   "ts": 1796291970.4591165
  },
+ "https://es.wallapop.com/item/vinilo-sting-the-dream-of-the-blue-turtles-1332004880": {
+  "precio": 12.0,
+  "ts": 1796609662.1098669
+ },
  "https://es.wallapop.com/item/vinilo-ted-heath-big-band-percussion-1330119146": {
   "precio": 5.0,
   "ts": 1796198674.208619
@@ -754,6 +786,10 @@
  "https://es.wallapop.com/item/vinilo-the-alan-parsons-project-eye-in-the-sky-1331317693": {
   "precio": 15.0,
   "ts": 1796432522.1890764
+ },
+ "https://es.wallapop.com/item/vinilo-the-alan-parsons-project-eye-in-the-sky-1332037097": {
+  "precio": 25.0,
+  "ts": 1796609717.080836
  },
  "https://es.wallapop.com/item/vinilo-the-beatles-abbey-road-1326001614": {
   "precio": 12.0,
