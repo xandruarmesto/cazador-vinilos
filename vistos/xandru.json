@@ -347,6 +347,10 @@
   "precio": 20.0,
   "ts": 1796402002.8132288
  },
+ "https://es.wallapop.com/item/vinilo-b-b-q-band-on-the-beat-1332230334": {
+  "precio": 12.0,
+  "ts": 1796735782.8168108
+ },
  "https://es.wallapop.com/item/vinilo-band-of-gypsys-jimi-hendrix-1331805878": {
   "precio": 10.0,
   "ts": 1796583880.717104
@@ -515,6 +519,10 @@
   "precio": 2.9,
   "ts": 1796642728.2244008
  },
+ "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1332472038": {
+  "precio": 2.9,
+  "ts": 1796735782.311689
+ },
  "https://es.wallapop.com/item/vinilo-genesis-4x3-1330795393": {
   "precio": 10.0,
   "ts": 1796368574.9392698
@@ -659,6 +667,10 @@
   "precio": 12.0,
   "ts": 1796113616.0259254
  },
+ "https://es.wallapop.com/item/vinilo-lou-reed-rock-n-roll-animal-1332443691": {
+  "precio": 25.0,
+  "ts": 1796734624.267357
+ },
  "https://es.wallapop.com/item/vinilo-lou-reed-transformer-1330018138": {
   "precio": 20.0,
   "ts": 1796197540.2296445
@@ -690,6 +702,10 @@
  "https://es.wallapop.com/item/vinilo-lp-el-reloj-1324511746": {
   "precio": 10.0,
   "ts": 1794782659.1360927
+ },
+ "https://es.wallapop.com/item/vinilo-lp-genesis-foxtrot-1332540763": {
+  "precio": 12.0,
+  "ts": 1796734174.2391596
  },
  "https://es.wallapop.com/item/vinilo-lp-louis-armstrong-hot-five-1926-columbia-1332353863": {
   "precio": 14.0,
@@ -827,6 +843,10 @@
   "precio": 15.0,
   "ts": 1793649743.6913517
  },
+ "https://es.wallapop.com/item/vinilo-percy-sledge-when-a-man-loves-a-woman-1332496892": {
+  "precio": 10.0,
+  "ts": 1796735091.237976
+ },
  "https://es.wallapop.com/item/vinilo-phil-collins-face-value-1331925575": {
   "precio": 14.0,
   "ts": 1796583220.7830255
@@ -919,6 +939,10 @@
   "precio": 20.0,
   "ts": 1796694169.041403
  },
+ "https://es.wallapop.com/item/vinilo-the-doors-l-a-woman-1332554889": {
+  "precio": 19.9,
+  "ts": 1796735997.9067626
+ },
  "https://es.wallapop.com/item/vinilo-the-doors-red-rocks-amphitheater-1330543604": {
   "precio": 20.0,
   "ts": 1796293296.3220131
@@ -934,6 +958,10 @@
  "https://es.wallapop.com/item/vinilo-the-doors-the-history-vol-1-1331780608": {
   "precio": 19.9,
   "ts": 1796552634.8213916
+ },
+ "https://es.wallapop.com/item/vinilo-the-doors-the-soft-parade-1332552737": {
+  "precio": 14.9,
+  "ts": 1796735997.3675375
  },
  "https://es.wallapop.com/item/vinilo-the-john-hall-band-searchparty-1330504195": {
   "precio": 5.0,
@@ -962,6 +990,10 @@
  "https://es.wallapop.com/item/vinilo-the-police-every-breath-you-take-1331898112": {
   "precio": 12.0,
   "ts": 1796584167.636433
+ },
+ "https://es.wallapop.com/item/vinilo-the-police-every-breath-you-take-1332405572": {
+  "precio": 14.0,
+  "ts": 1796736074.0209968
  },
  "https://es.wallapop.com/item/vinilo-the-police-reggatta-de-blanc-1323847115": {
   "precio": 10.0,
@@ -1026,6 +1058,10 @@
  "https://es.wallapop.com/item/vinilo-the-turn-of-a-friendly-card-alan-parsons-1330037827": {
   "precio": 8.0,
   "ts": 1796198625.767045
+ },
+ "https://es.wallapop.com/item/vinilo-the-velvet-underground-loaded-1332555061": {
+  "precio": 18.0,
+  "ts": 1796736311.9921265
  },
  "https://es.wallapop.com/item/vinilo-tracy-chapman-1331345217": {
   "precio": 18.0,
@@ -1390,6 +1426,10 @@
  "https://www.discogs.com/sell/release/13662884": {
   "precio": 9.86,
   "ts": 1792536762.815271
+ },
+ "https://www.discogs.com/sell/release/13680056?sort=price%2Casc": {
+  "precio": 1.84,
+  "ts": 1796734722.1316557
  },
  "https://www.discogs.com/sell/release/1375738?sort=price%2Casc": {
   "precio": 3.03,
@@ -1780,8 +1820,8 @@
   "ts": 1794159442.8174982
  },
  "https://www.discogs.com/sell/release/1905201?sort=price%2Casc": {
-  "precio": 6.09,
-  "ts": 1796112679.211165
+  "precio": 6.05,
+  "ts": 1796733659.347708
  },
  "https://www.discogs.com/sell/release/1907378": {
   "precio": 11.0,
@@ -1792,8 +1832,8 @@
   "ts": 1796113236.910901
  },
  "https://www.discogs.com/sell/release/19445089?sort=price%2Casc": {
-  "precio": 7.99,
-  "ts": 1792680622.2267473
+  "precio": 7.0,
+  "ts": 1796733948.385333
  },
  "https://www.discogs.com/sell/release/1949016?sort=price%2Casc": {
   "precio": 2.0,
@@ -2779,6 +2819,10 @@
   "precio": 6.23,
   "ts": 1792570923.4422698
  },
+ "https://www.discogs.com/sell/release/5225517?sort=price%2Casc": {
+  "precio": 11.04,
+  "ts": 1796733960.3179913
+ },
  "https://www.discogs.com/sell/release/5241979?sort=price%2Casc": {
   "precio": 7.08,
   "ts": 1795701396.2741404
@@ -2790,6 +2834,10 @@
  "https://www.discogs.com/sell/release/5278059?sort=price%2Casc": {
   "precio": 2.72,
   "ts": 1795758734.4183335
+ },
+ "https://www.discogs.com/sell/release/5290566?sort=price%2Casc": {
+  "precio": 19.44,
+  "ts": 1796735292.73775
  },
  "https://www.discogs.com/sell/release/531009?sort=price%2Casc": {
   "precio": 0.86,
@@ -3167,6 +3215,10 @@
   "precio": 2.67,
   "ts": 1793839352.3454816
  },
+ "https://www.discogs.com/sell/release/7514852?sort=price%2Casc": {
+  "precio": 9.2,
+  "ts": 1796735897.8711054
+ },
  "https://www.discogs.com/sell/release/7515211?sort=price%2Casc": {
   "precio": 1.37,
   "ts": 1794930494.4242501
@@ -3311,6 +3363,10 @@
   "precio": 1.8,
   "ts": 1795410923.326508
  },
+ "https://www.discogs.com/sell/release/8199965?sort=price%2Casc": {
+  "precio": 10.0,
+  "ts": 1796734741.6213474
+ },
  "https://www.discogs.com/sell/release/8223453?sort=price%2Casc": {
   "precio": 2.91,
   "ts": 1795016014.6558437
@@ -3390,6 +3446,10 @@
  "https://www.discogs.com/sell/release/869077?sort=price%2Casc": {
   "precio": 0.89,
   "ts": 1794338588.4323316
+ },
+ "https://www.discogs.com/sell/release/8741557?sort=price%2Casc": {
+  "precio": 9.2,
+  "ts": 1796733337.3155198
  },
  "https://www.discogs.com/sell/release/8807193?sort=price%2Casc": {
   "precio": 9.63,
