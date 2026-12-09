@@ -455,9 +455,17 @@
   "precio": 10.0,
   "ts": 1796582055.1986303
  },
+ "https://es.wallapop.com/item/vinilo-dire-straits-brothers-in-arms-1332774152": {
+  "precio": 18.0,
+  "ts": 1796776670.1067266
+ },
  "https://es.wallapop.com/item/vinilo-dire-straits-making-movies-1315430677": {
   "precio": 10.0,
   "ts": 1792532276.8763301
+ },
+ "https://es.wallapop.com/item/vinilo-elastic-band-ventura-highway-1332709277": {
+  "precio": 4.0,
+  "ts": 1796778544.3813696
  },
  "https://es.wallapop.com/item/vinilo-eric-clapton-slowhand-1330447121": {
   "precio": 10.0,
@@ -530,6 +538,10 @@
  "https://es.wallapop.com/item/vinilo-genesis-a-trick-of-the-tail-1332326797": {
   "precio": 13.0,
   "ts": 1796692323.2689457
+ },
+ "https://es.wallapop.com/item/vinilo-genesis-a-trick-of-the-tail-1332745572": {
+  "precio": 16.0,
+  "ts": 1796776888.6088314
  },
  "https://es.wallapop.com/item/vinilo-genesis-abacab-1331909995": {
   "precio": 13.0,
@@ -863,6 +875,14 @@
   "precio": 20.0,
   "ts": 1793820093.6220675
  },
+ "https://es.wallapop.com/item/vinilo-rock-n-roll-animal-lou-reed-nuevo-1332559770": {
+  "precio": 20.0,
+  "ts": 1796777356.428853
+ },
+ "https://es.wallapop.com/item/vinilo-sam-cooke-live-at-the-harlem-square-1332738358": {
+  "precio": 18.0,
+  "ts": 1796778201.3964705
+ },
  "https://es.wallapop.com/item/vinilo-sam-cooke-night-beat-1329557805": {
   "precio": 13.0,
   "ts": 1795993012.6273365
@@ -1059,9 +1079,17 @@
   "precio": 8.0,
   "ts": 1796198625.767045
  },
+ "https://es.wallapop.com/item/vinilo-the-turn-of-a-friendly-card-alan-parsons-1332717341": {
+  "precio": 12.0,
+  "ts": 1796778496.9406137
+ },
  "https://es.wallapop.com/item/vinilo-the-velvet-underground-loaded-1332555061": {
   "precio": 18.0,
   "ts": 1796736311.9921265
+ },
+ "https://es.wallapop.com/item/vinilo-the-who-meaty-beaty-big-bouncy-1332710672": {
+  "precio": 25.0,
+  "ts": 1796779118.422445
  },
  "https://es.wallapop.com/item/vinilo-tracy-chapman-1331345217": {
   "precio": 18.0,
@@ -1292,8 +1320,8 @@
   "ts": 1792594008.776184
  },
  "https://www.discogs.com/sell/release/1250902?sort=price%2Casc": {
-  "precio": 4.87,
-  "ts": 1792660299.7482975
+  "precio": 3.65,
+  "ts": 1796777577.1887217
  },
  "https://www.discogs.com/sell/release/12629941?sort=price%2Casc": {
   "precio": 6.16,
