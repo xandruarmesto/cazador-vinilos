@@ -1227,6 +1227,10 @@
   "precio": 2.16,
   "ts": 1793606870.9536066
  },
+ "https://www.discogs.com/sell/release/11051884?sort=price%2Casc": {
+  "precio": 12.18,
+  "ts": 1797053665.9250293
+ },
  "https://www.discogs.com/sell/release/11092247": {
   "precio": 19.7,
   "ts": 1792550434.1409812
@@ -2448,8 +2452,8 @@
   "ts": 1796196391.6189616
  },
  "https://www.discogs.com/sell/release/3203906?sort=price%2Casc": {
-  "precio": 9.2,
-  "ts": 1796550207.3660283
+  "precio": 7.36,
+  "ts": 1797050993.289776
  },
  "https://www.discogs.com/sell/release/3203910?sort=price%2Casc": {
   "precio": 8.89,
@@ -2852,8 +2856,8 @@
   "ts": 1793695978.6912978
  },
  "https://www.discogs.com/sell/release/433611?sort=price%2Casc": {
-  "precio": 4.55,
-  "ts": 1795014158.334902
+  "precio": 3.68,
+  "ts": 1797051826.7477498
  },
  "https://www.discogs.com/sell/release/4342189": {
   "precio": 14.24,
