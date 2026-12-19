@@ -1243,9 +1243,17 @@
   "precio": 1.63,
   "ts": 1797666204.1355872
  },
+ "https://www.discogs.com/sell/release/10484663?sort=price%2Casc": {
+  "precio": 2.54,
+  "ts": 1797690197.7877586
+ },
  "https://www.discogs.com/sell/release/10493128?sort=price%2Casc": {
   "precio": 1.85,
   "ts": 1797112619.54615
+ },
+ "https://www.discogs.com/sell/release/1051538?sort=price%2Casc": {
+  "precio": 2.5,
+  "ts": 1797690122.4030855
  },
  "https://www.discogs.com/sell/release/10519149": {
   "precio": 19.0,
@@ -1787,6 +1795,10 @@
   "precio": 1.24,
   "ts": 1793792918.0025046
  },
+ "https://www.discogs.com/sell/release/15093905?sort=price%2Casc": {
+  "precio": 9.4,
+  "ts": 1797687896.1684623
+ },
  "https://www.discogs.com/sell/release/15102564?sort=price%2Casc": {
   "precio": 1.9,
   "ts": 1794108239.1484585
@@ -2027,6 +2039,10 @@
   "precio": 1.78,
   "ts": 1796466420.4007192
  },
+ "https://www.discogs.com/sell/release/18785170?sort=price%2Casc": {
+  "precio": 16.21,
+  "ts": 1797690335.8818297
+ },
  "https://www.discogs.com/sell/release/18918394?sort=price%2Casc": {
   "precio": 3.6,
   "ts": 1794159442.8174982
@@ -2158,6 +2174,10 @@
  "https://www.discogs.com/sell/release/2231981?sort=price%2Casc": {
   "precio": 9.78,
   "ts": 1793607639.270759
+ },
+ "https://www.discogs.com/sell/release/22402216?sort=price%2Casc": {
+  "precio": 8.45,
+  "ts": 1797687751.465027
  },
  "https://www.discogs.com/sell/release/2252342?sort=price%2Casc": {
   "precio": 10.0,
@@ -2646,6 +2666,10 @@
  "https://www.discogs.com/sell/release/3311257?sort=price%2Casc": {
   "precio": 5.0,
   "ts": 1793792685.9969447
+ },
+ "https://www.discogs.com/sell/release/3316922?sort=price%2Casc": {
+  "precio": 6.44,
+  "ts": 1797689160.5500076
  },
  "https://www.discogs.com/sell/release/3329903?sort=price%2Casc": {
   "precio": 3.6,
@@ -3766,6 +3790,10 @@
  "https://www.discogs.com/sell/release/7814742": {
   "precio": 6.23,
   "ts": 1792532609.6438658
+ },
+ "https://www.discogs.com/sell/release/7814742?sort=price%2Casc": {
+  "precio": 8.84,
+  "ts": 1797690313.7550688
  },
  "https://www.discogs.com/sell/release/7823049": {
   "precio": 8.9,
