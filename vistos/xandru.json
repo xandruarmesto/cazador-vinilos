@@ -1383,10 +1383,6 @@
   "precio": 7.36,
   "ts": 1796290727.659441
  },
- "https://www.discogs.com/sell/release/12776421?sort=price%2Casc": {
-  "precio": 4.95,
-  "ts": 1792636225.9921904
- },
  "https://www.discogs.com/sell/release/12795325?sort=price%2Casc": {
   "precio": 12.0,
   "ts": 1797344081.244478
@@ -1851,10 +1847,6 @@
   "precio": 4.48,
   "ts": 1794645734.1404657
  },
- "https://www.discogs.com/sell/release/2100475?sort=price%2Casc": {
-  "precio": 4.44,
-  "ts": 1792636777.2093952
- },
  "https://www.discogs.com/sell/release/2100542?sort=price%2Casc": {
   "precio": 0.82,
   "ts": 1796114575.303649
@@ -1987,10 +1979,6 @@
   "precio": 2.0,
   "ts": 1796114121.0758004
  },
- "https://www.discogs.com/sell/release/2498807?sort=price%2Casc": {
-  "precio": 5.43,
-  "ts": 1792623909.8170483
- },
  "https://www.discogs.com/sell/release/25069909?sort=price%2Casc": {
   "precio": 16.56,
   "ts": 1796940049.7837675
@@ -2002,10 +1990,6 @@
  "https://www.discogs.com/sell/release/2520188?sort=price%2Casc": {
   "precio": 7.0,
   "ts": 1793697356.9538317
- },
- "https://www.discogs.com/sell/release/2525429?sort=price%2Casc": {
-  "precio": 8.0,
-  "ts": 1792636925.7559874
  },
  "https://www.discogs.com/sell/release/25304524?sort=price%2Casc": {
   "precio": 1.8,
@@ -2147,10 +2131,6 @@
   "precio": 14.89,
   "ts": 1796198789.5159407
  },
- "https://www.discogs.com/sell/release/2957217?sort=price%2Casc": {
-  "precio": 5.8,
-  "ts": 1792636125.5643232
- },
  "https://www.discogs.com/sell/release/29604256?sort=price%2Casc": {
   "precio": 4.38,
   "ts": 1797495916.2209733
@@ -2262,10 +2242,6 @@
  "https://www.discogs.com/sell/release/32923263?sort=price%2Casc": {
   "precio": 13.8,
   "ts": 1796367878.4687548
- },
- "https://www.discogs.com/sell/release/32938806?sort=price%2Casc": {
-  "precio": 8.0,
-  "ts": 1792636834.8674963
  },
  "https://www.discogs.com/sell/release/3294925?sort=price%2Casc": {
   "precio": 4.0,
@@ -2442,10 +2418,6 @@
  "https://www.discogs.com/sell/release/3940809?sort=price%2Casc": {
   "precio": 2.23,
   "ts": 1795186200.6729648
- },
- "https://www.discogs.com/sell/release/3958354?sort=price%2Casc": {
-  "precio": 8.0,
-  "ts": 1792623646.4700315
  },
  "https://www.discogs.com/sell/release/3964013?sort=price%2Casc": {
   "precio": 5.0,
@@ -2815,10 +2787,6 @@
   "precio": 2.57,
   "ts": 1796824790.991266
  },
- "https://www.discogs.com/sell/release/5679685?sort=price%2Casc": {
-  "precio": 3.56,
-  "ts": 1792623499.0505273
- },
  "https://www.discogs.com/sell/release/5681576?sort=price%2Casc": {
   "precio": 6.2,
   "ts": 1794694452.0325627
@@ -2938,10 +2906,6 @@
  "https://www.discogs.com/sell/release/6478303?sort=price%2Casc": {
   "precio": 0.88,
   "ts": 1793455853.8428802
- },
- "https://www.discogs.com/sell/release/6530139?sort=price%2Casc": {
-  "precio": 3.56,
-  "ts": 1792623475.3791082
  },
  "https://www.discogs.com/sell/release/657728?sort=price%2Casc": {
   "precio": 3.87,
@@ -3206,10 +3170,6 @@
  "https://www.discogs.com/sell/release/8017942?sort=price%2Casc": {
   "precio": 4.55,
   "ts": 1795065291.949491
- },
- "https://www.discogs.com/sell/release/8019777?sort=price%2Casc": {
-  "precio": 4.73,
-  "ts": 1792624160.8965895
  },
  "https://www.discogs.com/sell/release/806769?sort=price%2Casc": {
   "precio": 7.9,
@@ -3591,10 +3551,6 @@
   "precio": 15.0,
   "ts": 1792659898.815539
  },
- "https://www.vinted.es/items/10260113876-tracy-chapman-crossroads-lp": {
-  "precio": 18.95,
-  "ts": 1792624114.9419677
- },
  "https://www.vinted.es/items/10269511229-miles-davis-kind-of-blue-vinyl": {
   "precio": 15.0,
   "ts": 1792680891.1045663
@@ -3691,10 +3647,6 @@
   "precio": 12.0,
   "ts": 1795605182.230697
  },
- "https://www.vinted.es/items/10387201456-tracy-chapman-vinyl-lp-crossroads-original-1989-first-issue": {
-  "precio": 22.0,
-  "ts": 1792636881.2386174
- },
  "https://www.vinted.es/items/10389740198-vinile-the-clash-london-calling-1979-originale": {
   "precio": 25.0,
   "ts": 1792681292.025935
@@ -3710,14 +3662,6 @@
  "https://www.vinted.es/items/10404741235-green-day-dookie": {
   "precio": 15.0,
   "ts": 1792680744.2956147
- },
- "https://www.vinted.es/items/10407332904-tracy-chapman-crossroads-vinyl-lp-original-1987": {
-  "precio": 20.0,
-  "ts": 1792636880.9143648
- },
- "https://www.vinted.es/items/10408896342-vinyle-tracy-chapman-complet": {
-  "precio": 22.0,
-  "ts": 1792636881.5598485
  },
  "https://www.vinted.es/items/10416004901-dubbel-lp-roy-orbison-the-all-time-greatest-hits": {
   "precio": 7.0,
@@ -3735,10 +3679,6 @@
   "precio": 9.9,
   "ts": 1795014117.2362523
  },
- "https://www.vinted.es/items/10430800217-vinilo-tracy-chapman-crossroads": {
-  "precio": 19.99,
-  "ts": 1792624115.2710485
- },
  "https://www.vinted.es/items/10440925589-disco-in-vinile-33-giri-cat-stevens-greatest-hits": {
   "precio": 9.0,
   "ts": 1793696148.7950065
@@ -3746,10 +3686,6 @@
  "https://www.vinted.es/items/10446954661-vintage-dubbel-lp-roy-orbison-the-all-time-greatest-hits": {
   "precio": 6.0,
   "ts": 1794645675.876006
- },
- "https://www.vinted.es/items/10448345960-disque-vinyle-33t-pop-tracy-chapman": {
-  "precio": 20.0,
-  "ts": 1792624115.5814395
  },
  "https://www.vinted.es/items/10449338144-green-day-american-idiot-2xlps-vinyl": {
   "precio": 21.95,
@@ -3786,10 +3722,6 @@
  "https://www.vinted.es/items/10476831985-miles-davis-kind-of-blue-lp-vinile": {
   "precio": 18.0,
   "ts": 1793503303.5466638
- },
- "https://www.vinted.es/items/10477080697-nirvana-nevermind-lp": {
-  "precio": 19.0,
-  "ts": 1792623696.935658
  },
  "https://www.vinted.es/items/10477100754-the-doors-other-voices-vinile": {
   "precio": 12.0,
@@ -6026,10 +5958,6 @@
  "https://www.vinted.es/items/9983015416-tracy-chapman-crossroads-1989-lp-vinil-vynil-vg": {
   "precio": 22.0,
   "ts": 1793583080.7149284
- },
- "https://www.vinted.es/items/9985506858-vinile-7-savage-dont-cry-tonight-1983-originale-italo-disco-discomagic": {
-  "precio": 15.0,
-  "ts": 1792623940.3633075
  },
  "https://www.vinted.es/items/9985749908-lou-reed-transformer": {
   "precio": 19.9,
