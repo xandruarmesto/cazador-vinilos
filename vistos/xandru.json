@@ -79,6 +79,10 @@
   "precio": 9.9,
   "ts": 1796693956.239944
  },
+ "https://es.wallapop.com/item/disco-lp-vinilo-nina-hagen-band-nina-hagen-band-lp-album-1979-spain-1336959660": {
+  "precio": 9.9,
+  "ts": 1797986632.7208383
+ },
  "https://es.wallapop.com/item/disco-lp-vinilo-nina-hagen-band-unbehagen-1980-1329366487": {
   "precio": 16.39,
   "ts": 1795965926.108737
@@ -218,6 +222,10 @@
  "https://es.wallapop.com/item/nirvana-nevermind-lp-1332086956": {
   "precio": 19.0,
   "ts": 1796641955.188273
+ },
+ "https://es.wallapop.com/item/nirvana-nevermind-lp-1337114288": {
+  "precio": 19.0,
+  "ts": 1797985878.8692396
  },
  "https://es.wallapop.com/item/nirvana-nevermind-vinile-1319107851": {
   "precio": 19.0,
@@ -463,6 +471,10 @@
   "precio": 23.0,
   "ts": 1796691515.4764109
  },
+ "https://es.wallapop.com/item/vinilo-cowboys-de-la-a3-arde-bogota-nuevo-1337315433": {
+  "precio": 20.0,
+  "ts": 1797984292.8508668
+ },
  "https://es.wallapop.com/item/vinilo-creedence-clearwater-revival-chronicle-1332957044": {
   "precio": 20.0,
   "ts": 1796878714.2574863
@@ -510,6 +522,10 @@
  "https://es.wallapop.com/item/vinilo-eric-clapton-unplugged-1331989909": {
   "precio": 30.0,
   "ts": 1796608151.5061936
+ },
+ "https://es.wallapop.com/item/vinilo-eric-clapton-unplugged-1337278261": {
+  "precio": 30.0,
+  "ts": 1797985012.9052758
  },
  "https://es.wallapop.com/item/vinilo-face-value-phil-collins-1329797865": {
   "precio": 10.0,
@@ -570,6 +586,10 @@
  "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1332863940": {
   "precio": 2.9,
   "ts": 1796826916.8559783
+ },
+ "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1337046940": {
+  "precio": 2.9,
+  "ts": 1797986632.12753
  },
  "https://es.wallapop.com/item/vinilo-genesis-4x3-1330795393": {
   "precio": 10.0,
@@ -867,6 +887,10 @@
   "precio": 12.0,
   "ts": 1795641172.535496
  },
+ "https://es.wallapop.com/item/vinilo-miles-davis-kind-of-blue-1337271730": {
+  "precio": 20.0,
+  "ts": 1797985688.1896448
+ },
  "https://es.wallapop.com/item/vinilo-miniverse-bob-marley-legend-1327874630": {
   "precio": 3.0,
   "ts": 1795565992.10525
@@ -959,6 +983,10 @@
   "precio": 15.0,
   "ts": 1796642610.3893096
  },
+ "https://es.wallapop.com/item/vinilo-sting-the-dream-of-the-blue-turtles-1337133550": {
+  "precio": 20.0,
+  "ts": 1797986514.5386894
+ },
  "https://es.wallapop.com/item/vinilo-tea-for-the-tillerman-cat-stevens-1333846289": {
   "precio": 25.0,
   "ts": 1797154148.6618314
@@ -1003,6 +1031,10 @@
   "precio": 5.0,
   "ts": 1795701349.7894242
  },
+ "https://es.wallapop.com/item/vinilo-the-dizzy-gillespie-reunion-big-band-1337310713": {
+  "precio": 10.0,
+  "ts": 1797986633.2462254
+ },
  "https://es.wallapop.com/item/vinilo-the-doors-13-1318998799": {
   "precio": 13.0,
   "ts": 1793503837.657356
@@ -1042,6 +1074,10 @@
  "https://es.wallapop.com/item/vinilo-the-doors-the-history-vol-1-1331780608": {
   "precio": 19.9,
   "ts": 1796552634.8213916
+ },
+ "https://es.wallapop.com/item/vinilo-the-doors-the-history-vol-1-1337053087": {
+  "precio": 19.9,
+  "ts": 1797986837.868904
  },
  "https://es.wallapop.com/item/vinilo-the-doors-the-soft-parade-1332552737": {
   "precio": 14.9,
@@ -3267,6 +3303,10 @@
   "precio": 5.0,
   "ts": 1793503604.47832
  },
+ "https://www.discogs.com/sell/release/9133516?sort=price%2Casc": {
+  "precio": 11.16,
+  "ts": 1797985595.847523
+ },
  "https://www.discogs.com/sell/release/925891?sort=price%2Casc": {
   "precio": 3.58,
   "ts": 1796825861.0406923
@@ -3402,10 +3442,6 @@
  "https://www.vinted.es/items/10138198338-vinile-lp-james-brown-live-at-the-apollo-theatre-sigillato-sealed": {
   "precio": 15.0,
   "ts": 1795065212.5081122
- },
- "https://www.vinted.es/items/10150076372-cranberries-non-need-to-argue": {
-  "precio": 5.0,
-  "ts": 1792796400.2212548
  },
  "https://www.vinted.es/items/10171527275-guns-n-roses-appetite-for-destruction": {
   "precio": 25.0,
