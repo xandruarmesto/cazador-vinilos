@@ -99,6 +99,10 @@
   "precio": 9.79,
   "ts": 1796880657.627655
  },
+ "https://es.wallapop.com/item/disco-lp-vinilo-the-sensational-alex-harvey-band-sahb-stories-1977-1337683365": {
+  "precio": 9.79,
+  "ts": 1798143814.403583
+ },
  "https://es.wallapop.com/item/disco-vinilo-flash-band-maniac-what-a-feeling-1332844822": {
   "precio": 11.99,
   "ts": 1796826917.9023535
@@ -114,6 +118,10 @@
  "https://es.wallapop.com/item/doble-album-vinilo-queen-greatest-hits-2-lp-1319480440": {
   "precio": 20.0,
   "ts": 1793554604.8123662
+ },
+ "https://es.wallapop.com/item/dover-late-at-night-lp-vinilo-1337677106": {
+  "precio": 24.0,
+  "ts": 1798142085.5751173
  },
  "https://es.wallapop.com/item/falcon-tokyo-flyer-the-rah-band-12-uk-1980-1334031118": {
   "precio": 4.0,
@@ -310,6 +318,14 @@
  "https://es.wallapop.com/item/vinile-nirvana-mtv-unplugged-in-new-york-1320204708": {
   "precio": 14.99,
   "ts": 1793727670.6948903
+ },
+ "https://es.wallapop.com/item/vinile-nirvana-mtv-unplugged-in-new-york-1337808075": {
+  "precio": 15.0,
+  "ts": 1798143034.6193964
+ },
+ "https://es.wallapop.com/item/vinile-the-doors-live-at-red-rocks-1337643526": {
+  "precio": 15.0,
+  "ts": 1798144015.2999208
  },
  "https://es.wallapop.com/item/vinilo-12-chiquetere-band-chiquetere-1331232139": {
   "precio": 19.99,
@@ -591,6 +607,10 @@
   "precio": 2.9,
   "ts": 1797986632.12753
  },
+ "https://es.wallapop.com/item/vinilo-gene-farrow-with-the-g-f-band-1337738199": {
+  "precio": 2.9,
+  "ts": 1798143813.875802
+ },
  "https://es.wallapop.com/item/vinilo-genesis-4x3-1330795393": {
   "precio": 10.0,
   "ts": 1796368574.9392698
@@ -694,6 +714,10 @@
  "https://es.wallapop.com/item/vinilo-genesis-trespass-1332004540": {
   "precio": 14.0,
   "ts": 1796641098.5329766
+ },
+ "https://es.wallapop.com/item/vinilo-gerry-mulligan-the-concert-jazz-band-1337692720": {
+  "precio": 14.99,
+  "ts": 1798143814.9217944
  },
  "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1320544154": {
   "precio": 25.0,
@@ -894,6 +918,10 @@
  "https://es.wallapop.com/item/vinilo-miles-davis-kind-of-blue-1337271730": {
   "precio": 20.0,
   "ts": 1797985688.1896448
+ },
+ "https://es.wallapop.com/item/vinilo-miles-davis-kind-of-blue-1337675471": {
+  "precio": 20.0,
+  "ts": 1798142863.9122627
  },
  "https://es.wallapop.com/item/vinilo-miniverse-bob-marley-legend-1327874630": {
   "precio": 3.0,
@@ -1174,6 +1202,10 @@
  "https://es.wallapop.com/item/vinilo-the-rolling-stones-sticky-fingers-1331612556": {
   "precio": 13.0,
   "ts": 1796498503.51371
+ },
+ "https://es.wallapop.com/item/vinilo-the-rolling-stones-sticky-fingers-1337758168": {
+  "precio": 15.0,
+  "ts": 1798144147.0585878
  },
  "https://es.wallapop.com/item/vinilo-the-s-o-s-band-sands-of-time-1329828075": {
   "precio": 4.0,
@@ -2106,6 +2138,10 @@
  "https://www.discogs.com/sell/release/2728956?sort=price%2Casc": {
   "precio": 3.5,
   "ts": 1796291929.926739
+ },
+ "https://www.discogs.com/sell/release/2731831?sort=price%2Casc": {
+  "precio": 6.0,
+  "ts": 1798143585.5243273
  },
  "https://www.discogs.com/sell/release/2737731?sort=price%2Casc": {
   "precio": 4.0,
@@ -3706,10 +3742,6 @@
  "https://www.vinted.es/items/10523154163-the-clash-london-calling-vinile-4lp": {
   "precio": 25.0,
   "ts": 1793503741.8911593
- },
- "https://www.vinted.es/items/10523855136-lp-open-the-doors-to-your-heart-job-orquestra": {
-  "precio": 4.0,
-  "ts": 1792937808.497838
  },
  "https://www.vinted.es/items/10524937192-vinilo-tracy-chapman-crossroads": {
   "precio": 19.0,
