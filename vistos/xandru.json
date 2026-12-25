@@ -87,9 +87,17 @@
   "precio": 16.39,
   "ts": 1795965926.108737
  },
+ "https://es.wallapop.com/item/disco-lp-vinilo-nina-hagen-band-unbehagen-1980-1337682961": {
+  "precio": 16.39,
+  "ts": 1798158649.5074975
+ },
  "https://es.wallapop.com/item/disco-lp-vinilo-the-doors-morrison-hotel-1988-1328807876": {
   "precio": 6.49,
   "ts": 1795796907.7573154
+ },
+ "https://es.wallapop.com/item/disco-lp-vinilo-the-sensational-alex-harvey-band-1974-1337683308": {
+  "precio": 16.39,
+  "ts": 1798158648.996732
  },
  "https://es.wallapop.com/item/disco-lp-vinilo-the-sensational-alex-harvey-band-sahb-stories-1977-1329933141": {
   "precio": 9.79,
@@ -194,6 +202,10 @@
  "https://es.wallapop.com/item/lp-ella-and-louis-ella-fitzgerald-louis-1319442688": {
   "precio": 20.0,
   "ts": 1793554164.7982016
+ },
+ "https://es.wallapop.com/item/lp-jimi-hendrix-band-of-gypsys-1337798316": {
+  "precio": 15.0,
+  "ts": 1798158648.484687
  },
  "https://es.wallapop.com/item/lp-kind-of-blue-miles-davis-1319732255": {
   "precio": 22.0,
