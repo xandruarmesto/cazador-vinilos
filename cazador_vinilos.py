@@ -6,6 +6,12 @@ import re
 import time
 import requests
 
+try:
+    # curl_cffi imita la huella TLS de Chrome; Vinted (y a veces Wallapop) bloquean requests a secas
+    from curl_cffi import requests as cffi_requests
+except ImportError:
+    cffi_requests = None
+
 TELEGRAM_TOKEN = (os.environ.get("TELEGRAM_TOKEN") or "").strip()
 TELEGRAM_CHAT_ID = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
 # Varios usuarios con el mismo bot: secret TELEGRAM_USUARIOS = "chat_id:nombre,chat_id:nombre"
@@ -21,6 +27,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 CARPETA_LISTAS = "listas"
 CARPETA_VISTOS = "vistos"
+CARPETA_RESULTADOS = "resultados"   # lo que hay ahora mismo a la venta dentro de tu límite
 DIAS_MEMORIA = 60          # se olvidan los anuncios pasados estos días
 MAX_AVISOS_POR_WEB = 3     # máximo de anuncios nuevos por disco y web en cada pasada
 
@@ -41,6 +48,12 @@ def hoy():
     from datetime import datetime
     from zoneinfo import ZoneInfo
     return datetime.now(ZoneInfo("Europe/Madrid")).date()
+
+
+def ahora_madrid():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Madrid"))
 
 
 def compras_del_mes(discos):
@@ -86,7 +99,8 @@ def cargar_usuarios():
         limpio = re.sub(r"[^a-z0-9_-]+", "-", _normalizar_nombre(nombre)).strip("-") or f"usuario{len(usuarios) + 1}"
         usuarios.append({"chat": chat, "nombre": limpio,
                          "lista": os.path.join(CARPETA_LISTAS, f"{limpio}.json"),
-                         "vistos": os.path.join(CARPETA_VISTOS, f"{limpio}.json")})
+                         "vistos": os.path.join(CARPETA_VISTOS, f"{limpio}.json"),
+                         "resultados": os.path.join(CARPETA_RESULTADOS, f"{limpio}.json")})
     return usuarios
 
 
@@ -391,6 +405,9 @@ def a_precio(valor):
 
 # ---------------------------------------------------------------- Wallapop
 
+_wallapop = {"bloqueado": False, "fallos_403": 0, "aciertos": 0}
+
+
 def buscar_wallapop(item):
     busqueda = f"vinilo {item['artista']} {item['disco']}"
     url = "https://api.wallapop.com/api/v3/search"
@@ -409,12 +426,25 @@ def buscar_wallapop(item):
         "Origin": "https://es.wallapop.com",
         "Referer": "https://es.wallapop.com/",
         "X-DeviceOS": "0",
+        # Desde diciembre de 2026 la API responde 403 a todo lo que no lleve esta cabecera
+        "X-Platform": "web",
     }
+    if _wallapop["bloqueado"]:
+        return []
     try:
         r = requests.get(url, params=params, headers=headers, timeout=15)
+        if r.status_code == 403 and cffi_requests:
+            # Segundo intento imitando la huella de un Chrome de verdad
+            r = cffi_requests.get(url, params=params, headers=headers, impersonate="chrome", timeout=20)
         if r.status_code != 200:
             registrar_error("Wallapop", f"HTTP {r.status_code} buscando '{busqueda}': {r.text[:150]}")
+            if r.status_code == 403:
+                _wallapop["fallos_403"] += 1
+                if _wallapop["fallos_403"] >= 3 and not _wallapop["aciertos"]:
+                    _wallapop["bloqueado"] = True
+                    print("   Wallapop rechaza todas las peticiones (403). Se omite en el resto de la pasada.")
             return []
+        _wallapop["aciertos"] += 1
         data = r.json()
         # Formato actual: data.section.payload.items  /  formato antiguo: search_objects
         objetos = (data.get("data", {}).get("section", {}).get("payload", {}).get("items")
@@ -445,12 +475,7 @@ def buscar_wallapop(item):
 # requests se delata por su huella TLS, así que aquí usamos curl_cffi, que
 # imita a Chrome. Si no está instalada, se intenta igualmente con requests.
 
-try:
-    from curl_cffi import requests as cffi_requests
-except ImportError:
-    cffi_requests = None
-
-_vinted = {"session": None, "bloqueado": False}
+_vinted = {"session": None, "bloqueado": False, "vacias": 0}
 
 
 def _nueva_sesion_vinted():
@@ -516,9 +541,10 @@ def buscar_vinted(item):
             if 0 < precio <= item["max_precio"] and parece_vinilo(titulo, item) and es_relevante(item, titulo):
                 encontrados.append({"titulo": titulo, "precio": precio,
                                     "link": f"https://www.vinted.es/items/{ruta}"})
-        if total == 0 and "/items/" not in r.text:
-            registrar_error("Vinted", f"La página de '{busqueda}' no trae anuncios "
-                                      "(¿ha vuelto a cambiar el formato de Vinted?)")
+        if total == 0:
+            # Puede ser simplemente que no haya anuncios. Solo es un problema si pasa
+            # en TODAS las búsquedas (se comprueba en el resumen final).
+            _vinted["vacias"] += 1
         print(f"   Vinted: {total} anuncios, {len(encontrados)} por debajo del límite")
         return encontrados
     except Exception as e:
@@ -731,13 +757,14 @@ AYUDA_BOT = (
     "🎵 <b>Órdenes del Cazador de Vinilos</b>\n\n"
     "/llista — discos que estoy buscando\n"
     "/llista compraos — discos que ya compraste\n"
+    "/resultados — lo que hay a la venta ahora dentro de tus límites (/resultados police: solo ese)\n"
     "/amestar Artista - Disco - 15 — añadir un disco a la búsqueda (o cambiar su límite).\n"
     "   Puedes mandar varios en un mensaje, uno por línea\n"
     "comprado — respondiendo a un aviso; también «comprado 15» con lo que pagaste\n"
     "/comprado Artista Disco — marcar como comprado (vale aproximado)\n"
     "/registrar Artista - Disco 12€ — apuntar una compra que no estaba en la lista\n"
     "descomprado — respondiendo a la confirmación, para volver a buscarlo\n\n"
-    "⏱️ Leo los mensajes en cada pasada, así que la respuesta puede tardar un rato."
+    "⏱️ /llista y /resultados contesto al momento; los cambios en la lista tardan un minuto o dos."
 )
 
 
@@ -768,6 +795,53 @@ def enviar_lista(discos, texto, message_id):
             trozos.append(actual)
             actual = ""
         actual += l
+    trozos.append(actual)
+    for i, t in enumerate(trozos):
+        enviar_telegram(t, responder_a=message_id if i == 0 else None)
+
+
+def cargar_resultados(archivo):
+    try:
+        with open(archivo, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {"actualizado": None, "discos": []}
+
+
+def guardar_resultados(datos, archivo):
+    os.makedirs(os.path.dirname(archivo) or ".", exist_ok=True)
+    with open(archivo, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+
+
+def enviar_resultados(archivo, texto, message_id):
+    """/resultados [filtro] -> lo que hay a la venta ahora mismo dentro de tu límite,
+    según la última pasada completa. Con filtro: solo los discos que lo contengan
+    (/resultados police)."""
+    e = html.escape
+    datos = cargar_resultados(archivo)
+    filtro = " ".join(_normalizar(texto.split(" ", 1)[1])) if " " in texto.strip() else ""
+    discos = [d for d in datos.get("discos", [])
+              if not filtro or filtro in " ".join(_normalizar(f"{d['artista']} {d['disco']}"))]
+    cuando = datos.get("actualizado") or "todavía no hay ninguna pasada guardada"
+    if not discos:
+        enviar_telegram(f"🔍 Ahora mismo no hay nada dentro de tus límites"
+                        + (f" para «{e(filtro)}»" if filtro else "") + f".\n<i>Última pasada: {e(cuando)}</i>",
+                        responder_a=message_id)
+        return
+    lineas = [f"🔍 <b>A la venta dentro de tu límite</b> ({len(discos)} discos)\n<i>Última pasada: {e(cuando)}</i>"]
+    for d in discos:
+        bloque = [f"\n<b>{e(d['artista'])} – {e(d['disco'])}</b> (≤ {d['max_precio']:g} €)"]
+        for o in d["ofertas"][:3]:
+            bloque.append(f"  • <a href=\"{e(o['link'], quote=True)}\">{o['precio']:.2f} € en {e(o['web'])}</a>"
+                          f" — {e(str(o['titulo'])[:60])}")
+        lineas.append("\n".join(bloque))
+    trozos, actual = [], ""
+    for l in lineas:
+        if len(actual) + len(l) > 3800:
+            trozos.append(actual)
+            actual = ""
+        actual += l + "\n"
     trozos.append(actual)
     for i, t in enumerate(trozos):
         enviar_telegram(t, responder_a=message_id if i == 0 else None)
@@ -827,18 +901,38 @@ def _partir_ordenes(texto):
     return ordenes
 
 
+def leer_updates(api):
+    """De dónde salen los mensajes:
+    - Con el servicio de Cloudflare activo, Telegram se los entrega al instante y
+      el servicio lanza el workflow «Órdenes de Telegram» con el mensaje dentro
+      (evento repository_dispatch). Se lee del archivo del evento, que no aparece
+      en el log público.
+    - Sin él, se piden a Telegram con getUpdates en cada pasada, como siempre.
+      Si el servicio está activo, getUpdates responde 409 y no devuelve nada."""
+    if os.environ.get("GITHUB_EVENT_NAME") == "repository_dispatch":
+        try:
+            with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+                evento = json.load(f)
+            update = (evento.get("client_payload") or {}).get("update")
+            return ([update] if update else []), False
+        except Exception as e:
+            print(f"⚠️  No se pudo leer la orden recibida: {sin_secretos(repr(e))}")
+            return [], False
+    try:
+        r = requests.get(f"{api}/getUpdates", params={"timeout": 0}, timeout=20)
+        return r.json().get("result", []), True
+    except Exception as e:
+        print(f"⚠️  No se pudieron leer los mensajes de Telegram: {sin_secretos(repr(e))}")
+        return [], True
+
+
 def procesar_comandos(usuarios, listas):
     """Lee los mensajes escritos al bot desde la última pasada. Cada usuario
     trabaja sobre su propia lista (listas[nombre]). Devuelve los nombres de
     los usuarios cuya lista ha cambiado."""
     por_chat = {str(u["chat"]): u for u in usuarios}
     api = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}"
-    try:
-        r = requests.get(f"{api}/getUpdates", params={"timeout": 0}, timeout=20)
-        updates = r.json().get("result", [])
-    except Exception as e:
-        print(f"⚠️  No se pudieron leer los mensajes de Telegram: {sin_secretos(repr(e))}")
-        return set()
+    updates, de_getupdates = leer_updates(api)
     if not updates:
         return set()
 
@@ -866,6 +960,9 @@ def procesar_comandos(usuarios, listas):
             orden = texto.split()[0].lower().lstrip("/").split("@")[0] if texto else ""
             if orden in ("llista", "lista", "listado"):
                 enviar_lista(discos, texto, m.get("message_id"))
+                continue
+            if orden in ("resultados", "atopaos", "encontrados", "ofertas"):
+                enviar_resultados(usuario["resultados"], texto, m.get("message_id"))
                 continue
             if orden in ("axuda", "ayuda", "help", "start"):
                 enviar_telegram(AYUDA_BOT, responder_a=m.get("message_id"))
@@ -922,10 +1019,12 @@ def procesar_comandos(usuarios, listas):
     _chat_actual["id"] = None
 
     # Confirmar a Telegram que ya hemos leído estos mensajes
-    try:
-        requests.get(f"{api}/getUpdates", params={"offset": updates[-1]["update_id"] + 1, "timeout": 0}, timeout=20)
-    except Exception:
-        pass
+    if de_getupdates:
+        try:
+            requests.get(f"{api}/getUpdates", params={"offset": updates[-1]["update_id"] + 1, "timeout": 0},
+                         timeout=20)
+        except Exception:
+            pass
     return cambiados
 
 
@@ -957,16 +1056,7 @@ def plan_de_busqueda(usuarios, listas):
     return list(plan.values())
 
 
-def main():
-    print("Iniciando rastreo de vinilos...")
-    comprobar_telegram()
-    usuarios = cargar_usuarios()
-    principal = usuarios[0]
-
-    if os.environ.get("TEST_TELEGRAM") == "1":
-        enviar_telegram("🧪 Mensaje de prueba del Cazador de Vinilos: Telegram funciona.",
-                        chat=principal["chat"])
-
+def preparar_listas(usuarios):
     migrar_archivos_antiguos(usuarios)
     listas = {}
     for u in usuarios:
@@ -977,19 +1067,49 @@ def main():
             print(f"❌ {u['lista']} no es válido (revisa comas y comillas).")
             sys.exit(1)
         listas[u["nombre"]] = lista
+    return listas
 
+
+def aplicar_ordenes(usuarios, listas):
     for nombre in procesar_comandos(usuarios, listas):
         u = next(x for x in usuarios if x["nombre"] == nombre)
         guardar_discos(listas[nombre], u["lista"])
         print(f"📝 {u['lista']} actualizado con los cambios pedidos por Telegram.")
 
-    ahorro, vistos = {}, {}
+
+def solo_ordenes():
+    """Workflow «Órdenes de Telegram»: aplica el mensaje recibido y termina (sin buscar)."""
+    usuarios = cargar_usuarios()
+    if not TELEGRAM_TOKEN or not usuarios:
+        print("❌ Faltan los secrets TELEGRAM_TOKEN y TELEGRAM_CHAT_ID / TELEGRAM_USUARIOS.")
+        sys.exit(1)
+    aplicar_ordenes(usuarios, preparar_listas(usuarios))
+    print("✅ Orden aplicada.")
+
+
+def main():
+    if "--solo-ordenes" in sys.argv:
+        return solo_ordenes()
+    print("Iniciando rastreo de vinilos...")
+    comprobar_telegram()
+    usuarios = cargar_usuarios()
+    principal = usuarios[0]
+
+    if os.environ.get("TEST_TELEGRAM") == "1":
+        enviar_telegram("🧪 Mensaje de prueba del Cazador de Vinilos: Telegram funciona.",
+                        chat=principal["chat"])
+
+    listas = preparar_listas(usuarios)
+    aplicar_ordenes(usuarios, listas)
+
+    ahorro, vistos, resultados = {}, {}, {}
     for u in usuarios:
         n = u["nombre"]
         lista = listas[n]
         compras = compras_del_mes(lista)
         ahorro[n] = MODO_AHORRO and bool(compras)
         vistos[n] = cargar_vistos(u["vistos"])
+        resultados[n] = {}
         print(f"👤 {n}: {sum(1 for d in lista if not d.get('comprado'))} discos buscados, "
               f"{sum(1 for d in lista if d.get('comprado'))} comprados, "
               f"{len(vistos[n])} anuncios en memoria"
@@ -1009,12 +1129,18 @@ def main():
             print(f"\n🔎 {item['artista']} - {item['disco']} (≤ {item['max_precio']} €)"
                   + (f" · para: {para}" if len(usuarios) > 1 else ""))
             for web, emoji, buscar in webs:
-                resultados = sorted(buscar(item), key=lambda x: x["precio"])
+                encontrados = sorted(buscar(item), key=lambda x: x["precio"])
                 for u, suyo in p["quien"]:
                     n = u["nombre"]
                     limite = limite_de(web, suyo)
-                    suyos = [r for r in resultados
+                    suyos = [r for r in encontrados
                              if 0 < r.get("precio_total", r["precio"]) <= limite]
+                    if suyos:
+                        fila = resultados[n].setdefault(id(suyo), {
+                            "artista": suyo["artista"], "disco": suyo["disco"],
+                            "max_precio": suyo["max_precio"], "ofertas": []})
+                        fila["ofertas"] += [{"web": web, "titulo": r["titulo"], "precio": r["precio"],
+                                             "link": r["link"]} for r in suyos[:3]]
                     nuevos = [r for r in suyos if es_nuevo(vistos[n], r)]
                     if suyos:
                         print(f"   {web}: {len(nuevos)} nuevos de {len(suyos)}"
@@ -1032,6 +1158,14 @@ def main():
                                            chat=u["chat"]):
                             vistos[n][res["link"]] = {"precio": res["precio"], "ts": time.time()}
                 time.sleep(1)  # no saturar las webs
+        # Lo que hay ahora a la venta, para /resultados (solo si la pasada termina entera)
+        for u in usuarios:
+            filas = sorted(resultados[u["nombre"]].values(),
+                           key=lambda d: (_normalizar_nombre(d["artista"]), _normalizar_nombre(d["disco"])))
+            for d in filas:
+                d["ofertas"].sort(key=lambda o: o["precio"])
+            guardar_resultados({"actualizado": ahora_madrid().strftime("%d/%m/%Y %H:%M"),
+                                "discos": filas}, u["resultados"])
     finally:
         for u in usuarios:   # se guarda aunque algo falle a mitad
             guardar_vistos(vistos[u["nombre"]], u["vistos"])
@@ -1044,6 +1178,11 @@ def main():
         print(f"{web}: {len(errores)} errores (primero: {errores[0]})")
 
     fallo_total = [w for w, e in stats["errores_web"].items() if plan and len(e) >= len(plan)]
+    if plan and _vinted["vacias"] >= len(plan) and "Vinted" not in fallo_total:
+        print("⚠️  Vinted: ninguna búsqueda ha traído anuncios (¿ha cambiado el formato de Vinted?)")
+        fallo_total.append("Vinted")
+    if _wallapop["bloqueado"] and "Wallapop" not in fallo_total:
+        fallo_total.append("Wallapop")
     if stats["fallos_telegram"] or fallo_total:
         if fallo_total:
             enviar_telegram("⚠️ Cazador de Vinilos: no se ha podido consultar "
