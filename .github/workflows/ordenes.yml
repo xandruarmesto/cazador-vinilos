@@ -1,0 +1,54 @@
+name: Órdenes de Telegram
+
+# Lo lanza el servicio de Cloudflare cada vez que alguien manda al bot una orden
+# que cambia su lista (/amestar, comprado, /registrar…). No busca discos: solo
+# aplica la orden, contesta por Telegram y guarda la lista. Tarda uno o dos minutos.
+on:
+  repository_dispatch:
+    types: [telegram]
+
+permissions:
+  contents: write
+
+# Las órdenes se aplican de una en una y en orden de llegada
+concurrency:
+  group: ordenes-telegram
+  cancel-in-progress: false
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar librerías
+        run: pip install requests
+
+      - name: Aplicar la orden
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_USUARIOS: ${{ secrets.TELEGRAM_USUARIOS }}
+          PYTHONUNBUFFERED: '1'
+        run: python cazador_vinilos.py --solo-ordenes
+
+      - name: Guardar las listas
+        run: |
+          if [ -n "$(git status --porcelain -- listas)" ]; then
+            git config user.name "cazador-vinilos-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A -- listas
+            git commit -m "Orden de Telegram [skip ci]"
+            for intento in 1 2 3; do
+              git pull --rebase && git push && break
+              sleep 5
+            done
+          else
+            echo "La orden no cambia ninguna lista."
+          fi
