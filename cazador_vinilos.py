@@ -367,6 +367,22 @@ def es_relevante(item, titulo):
     if not _menciona_artista(palabras, item):
         return False   # p. ej. "Best of UB40 - Greatest Hits" buscando Queen
 
+    # Disco que se llama igual que el grupo y grupo con "The" ("The Band – The Band",
+    # "The Doors – The Doors"): sin el "The" queda una palabra corriente ("band") que
+    # aparece en mil anuncios (Nina Hagen Band, Band of Gypsys…). Se exige el nombre
+    # completo, "the band", y que no sea parte de otro ("the band of…").
+    if _normalizar(item["disco"]) == artista and item["artista"].strip().lower().startswith("the "):
+        import re, unicodedata
+        crudo = unicodedata.normalize("NFKD", str(titulo)).encode("ascii", "ignore").decode().lower()
+        crudo = " " + " ".join(re.sub(r"[^a-z0-9]+", " ", crudo).split()) + " "
+        nombre = " the " + " ".join(artista) + " "
+        pos = crudo.find(nombre)
+        while pos != -1:
+            if not crudo[pos + len(nombre):].startswith("of "):
+                return True
+            pos = crudo.find(nombre, pos + 1)
+        return False
+
     variantes = [item["disco"]] + list(item.get("alias", []))
     if item["disco"].strip() in _NUMEROS:
         variantes.append(_NUMEROS[item["disco"].strip()])
