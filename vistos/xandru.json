@@ -519,10 +519,6 @@
   "precio": 21.0,
   "ts": 1796691977.9311967
  },
- "https://es.wallapop.com/item/vinilo-cosmo-s-factory-creedence-clearwater-1318003774": {
-  "precio": 12.0,
-  "ts": 1793198685.5975173
- },
  "https://es.wallapop.com/item/vinilo-cosmo-s-factory-creedence-clearwater-1320648811": {
   "precio": 15.0,
   "ts": 1793792988.3817554
@@ -2127,6 +2123,10 @@
   "precio": 8.0,
   "ts": 1793569872.5532196
  },
+ "https://www.discogs.com/sell/release/2453548?sort=price%2Casc": {
+  "precio": 1.95,
+  "ts": 1798385135.64423
+ },
  "https://www.discogs.com/sell/release/24586556?sort=price%2Casc": {
   "precio": 1.83,
   "ts": 1796940982.1414902
@@ -2871,6 +2871,10 @@
   "precio": 5.0,
   "ts": 1797580296.2957788
  },
+ "https://www.discogs.com/sell/release/5193540?sort=price%2Casc": {
+  "precio": 6.5,
+  "ts": 1798383814.681546
+ },
  "https://www.discogs.com/sell/release/522531?sort=price%2Casc": {
   "precio": 7.8,
   "ts": 1797268584.9867833
@@ -2966,6 +2970,10 @@
  "https://www.discogs.com/sell/release/5794274?sort=price%2Casc": {
   "precio": 1.88,
   "ts": 1794872613.0218523
+ },
+ "https://www.discogs.com/sell/release/5814804?sort=price%2Casc": {
+  "precio": 4.65,
+  "ts": 1798384491.5044887
  },
  "https://www.discogs.com/sell/release/5815603?sort=price%2Casc": {
   "precio": 2.76,
@@ -5758,10 +5766,6 @@
  "https://www.vinted.es/items/9954280390-percy-sledge-free-2-move-when-a-man-loves-a-woman-odissey-12-ltd-promo": {
   "precio": 7.0,
   "ts": 1794895348.7890522
- },
- "https://www.vinted.es/items/9957158533-vinyle-de-collection-tracy-chapman": {
-  "precio": 12.0,
-  "ts": 1793174555.425715
  },
  "https://www.vinted.es/items/9966764795-tracy-chapman-crossroads-vinyl": {
   "precio": 22.0,

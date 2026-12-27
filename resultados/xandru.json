@@ -1,0 +1,1305 @@
+{
+ "actualizado": "27/12/2026 16:54",
+ "discos": [
+  {
+   "artista": "Al Green",
+   "disco": "Greatest Hits",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Al Green - Greatest Hits (Canada · 1975) · 5 en venta · con envío estimado ≈ 17 €",
+     "precio": 4.65,
+     "link": "https://www.discogs.com/sell/release/4324006?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Al Green",
+   "disco": "I'm Still in Love with You",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Al Green - I'm Still In Love With You (US · 1972) · 8 en venta · con envío estimado ≈ 17 €",
+     "precio": 4.65,
+     "link": "https://www.discogs.com/sell/release/11371064?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Al Green",
+   "disco": "Let's Stay Together",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Al Green - Let's Stay Together (US · 1972) · 29 en venta · con envío estimado ≈ 17 €",
+     "precio": 4.65,
+     "link": "https://www.discogs.com/sell/release/3449689?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Aretha Franklin",
+   "disco": "30 Greatest Hits",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Aretha Franklin - 30 Greatest Hits (US · 1986) · 22 en venta · con envío estimado ≈ 18 €",
+     "precio": 5.58,
+     "link": "https://www.discogs.com/sell/release/1476844?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "B.B. King",
+   "disco": "Completely Well",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "B.B. King - Completely Well (Canada · 1969) · 2 en venta · con envío estimado ≈ 18 €",
+     "precio": 6.5,
+     "link": "https://www.discogs.com/sell/release/5193540?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "B.B. King",
+   "disco": "Live at the Regal",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "B.B. King - Live At The Regal (US · 1971) · 14 en venta · con envío estimado ≈ 17 €",
+     "precio": 4.65,
+     "link": "https://www.discogs.com/sell/release/1820418?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "B.B. King",
+   "disco": "Live in Cook County Jail",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "B.B. King - Live In Cook County Jail (US · 1971) · 10 en venta · con envío estimado ≈ 16 €",
+     "precio": 4.45,
+     "link": "https://www.discogs.com/sell/release/7203637?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Bill Withers",
+   "disco": "Just As I Am",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Bill Withers - Just As I Am (US · 1971) · 13 en venta · con envío estimado ≈ 26 €",
+     "precio": 13.86,
+     "link": "https://www.discogs.com/sell/release/14020559?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Bill Withers",
+   "disco": "Still Bill",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Bill Withers - Still Bill (Germany · 1972) · 15 en venta · con envío estimado ≈ 19 €",
+     "precio": 6.99,
+     "link": "https://www.discogs.com/sell/release/927919?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Billie Holiday",
+   "disco": "Lady in Satin",
+   "max_precio": 18,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Billie Holiday - Lady In Satin (France) · 2 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.0,
+     "link": "https://www.discogs.com/sell/release/14350987?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Blondie",
+   "disco": "Eat to the Beat",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Blondie - Eat To The Beat (Canada · 1979) · 44 en venta · con envío estimado ≈ 15 €",
+     "precio": 2.6,
+     "link": "https://www.discogs.com/sell/release/565055?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Blondie",
+   "disco": "Parallel Lines",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Blondie - Parallel Lines (Yugoslavia) · 2 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.99,
+     "link": "https://www.discogs.com/sell/release/26848535?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Blondie",
+   "disco": "The Best of Blondie",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Blondie - The Best Of Blondie (Australia · 1981) · 8 en venta · con envío estimado ≈ 18 €",
+     "precio": 6.08,
+     "link": "https://www.discogs.com/sell/release/1905201?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Bob Dylan",
+   "disco": "The Essential",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Bob Dylan - The Essential Bob Dylan (Europe · 2016) · 65 en venta · con envío estimado ≈ 20 €",
+     "precio": 7.92,
+     "link": "https://www.discogs.com/sell/release/8638893?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Bob Marley",
+   "disco": "Legend",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Bob Marley - The Kingston Legend (France · 2018) · 16 en venta · con envío estimado ≈ 20 €",
+     "precio": 7.6,
+     "link": "https://www.discogs.com/sell/release/14049672?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Cat Stevens",
+   "disco": "Greatest Hits",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Cat Stevens - Greatest Hits (Spain · 1975) · 23 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.0,
+     "link": "https://www.discogs.com/sell/release/2844053?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Cat Stevens",
+   "disco": "Tea for the Tillerman",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Cat Stevens - Tea For The Tillerman (Germany · 1970) · 17 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.8,
+     "link": "https://www.discogs.com/sell/release/4081215?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Coldplay",
+   "disco": "A Rush of Blood to the Head",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Coldplay - A Rush Of Blood To The Head (Europe · 2002) · 24 en venta · con envío estimado ≈ 27 €",
+     "precio": 15.49,
+     "link": "https://www.discogs.com/sell/release/703741?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Creedence Clearwater Revival",
+   "disco": "Cosmo's Factory",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Creedence Clearwater Revival - Cosmo's Factory (Germany · 1970) · 8 en venta · con envío estimado ≈ 19 €",
+     "precio": 7.0,
+     "link": "https://www.discogs.com/sell/release/19445089?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Derek and the Dominos",
+   "disco": "Layla and Other Assorted Love Songs",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Derek And The Dominos* - Layla And Other Assorted Love Songs (Japan · 1979) · 37 en venta · con envío estimado ≈ 23 €",
+     "precio": 11.16,
+     "link": "https://www.discogs.com/sell/release/5225517?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Dire Straits",
+   "disco": "Brothers in Arms",
+   "max_precio": 18,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Dire Straits - Brothers In Arms (Canada · 1985) · 27 en venta · con envío estimado ≈ 17 €",
+     "precio": 4.65,
+     "link": "https://www.discogs.com/sell/release/1417554?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Dr. John",
+   "disco": "Gumbo",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Dr. John - Dr. John's Gumbo (US · 1972) · 39 en venta · con envío estimado ≈ 13 €",
+     "precio": 0.93,
+     "link": "https://www.discogs.com/sell/release/1231039?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Dusty Springfield",
+   "disco": "Dusty in Memphis",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Dusty Springfield - Dusty In Memphis (Netherlands · 1969) · 5 en venta · con envío estimado ≈ 22 €",
+     "precio": 10.0,
+     "link": "https://www.discogs.com/sell/release/10913097?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Ella Fitzgerald",
+   "disco": "Sings the Cole Porter Song Book",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Ella Fitzgerald - Sings The Cole Porter Song Book (US · 1956) · 9 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.71,
+     "link": "https://www.discogs.com/sell/release/12381644?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Eric Clapton",
+   "disco": "Slowhand",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Eric Clapton - Slowhand (US · 1977) · 34 en venta · con envío estimado ≈ 17 €",
+     "precio": 4.65,
+     "link": "https://www.discogs.com/sell/release/5814804?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Eric Clapton",
+   "disco": "Unplugged",
+   "max_precio": 35,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Eric Clapton - Unplugged (Brazil · 1992) · 6 en venta · con envío estimado ≈ 26 €",
+     "precio": 13.95,
+     "link": "https://www.discogs.com/sell/release/4279958?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Etta James",
+   "disco": "At Last!",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Etta James - At Last! (Europe · 2020) · 6 en venta · con envío estimado ≈ 24 €",
+     "precio": 11.92,
+     "link": "https://www.discogs.com/sell/release/14888876?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Genesis",
+   "disco": "Genesis",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Genesis - Genesis (Venezuela · 1983) · 14 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.85,
+     "link": "https://www.discogs.com/sell/release/3797628?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Genesis",
+   "disco": "Invisible Touch",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Genesis - Invisible Touch (Canada · 1986) · 24 en venta · con envío estimado ≈ 15 €",
+     "precio": 3.39,
+     "link": "https://www.discogs.com/sell/release/2511171?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Genesis",
+   "disco": "Selling England by the Pound",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Genesis - Selling England By The Pound (UK · 1973) · 13 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.38,
+     "link": "https://www.discogs.com/sell/release/15607929?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Genesis",
+   "disco": "The Lamb Lies Down on Broadway",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Genesis - The Lamb Lies Down On Broadway (UK · 1975) · 30 en venta · con envío estimado ≈ 18 €",
+     "precio": 5.65,
+     "link": "https://www.discogs.com/sell/release/6228864?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Guns N' Roses",
+   "disco": "Use Your Illusion I",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Guns N' Roses - Use Your Illusion I (Venezuela · 1991) · 5 en venta · con envío estimado ≈ 28 €",
+     "precio": 15.81,
+     "link": "https://www.discogs.com/sell/release/3773141?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Jackie Wilson",
+   "disco": "Greatest Hits",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Jackie Wilson - 20 Greatest Hits (Belgium · 1985) · 131 en venta · con envío estimado ≈ 13 €",
+     "precio": 0.9,
+     "link": "https://www.discogs.com/sell/release/929307?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Jackie Wilson",
+   "disco": "Higher and Higher",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Jackie Wilson - Higher and Higher (US · 1967) · 2 en venta · con envío estimado ≈ 20 €",
+     "precio": 7.87,
+     "link": "https://www.discogs.com/sell/release/21183733?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "James Brown",
+   "disco": "Live at the Apollo",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "James Brown - Live At The Apollo  (Germany · 1970) · 26 en venta · con envío estimado ≈ 18 €",
+     "precio": 6.06,
+     "link": "https://www.discogs.com/sell/release/2939380?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "James Brown",
+   "disco": "Sex Machine",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "James Brown - Sex Machine (France) · 10 en venta · con envío estimado ≈ 22 €",
+     "precio": 10.0,
+     "link": "https://www.discogs.com/sell/release/1433129?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "James Brown",
+   "disco": "The Payback",
+   "max_precio": 34,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "James Brown - The Payback (US · 1973) · 17 en venta · con envío estimado ≈ 28 €",
+     "precio": 16.46,
+     "link": "https://www.discogs.com/sell/release/719877?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Janis Joplin",
+   "disco": "Cheap Thrills",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Big Brother & The Holding Company / Janis Joplin = ジャニス・ジョプリン*, ビッグ・ブラザーとホールディング・カンパニー* - Cheap Thrills = チ―プ・スリル (Japan · 1974) · 40 en venta · con envío estimado ≈ 17 €",
+     "precio": 5.17,
+     "link": "https://www.discogs.com/sell/release/6819143?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Janis Joplin",
+   "disco": "Pearl",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Janis Joplin - Pearl (Europe · 1971) · 58 en venta · con envío estimado ≈ 16 €",
+     "precio": 4.3,
+     "link": "https://www.discogs.com/sell/release/2066380?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Jerry Lee Lewis",
+   "disco": "Live at the Star Club Hamburg",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Jerry Lee Lewis - \"Live\" At The Star-Club Hamburg (Netherlands) · 29 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.0,
+     "link": "https://www.discogs.com/sell/release/3836161?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Jerry Lee Lewis",
+   "disco": "Original Golden Hits",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Jerry Lee Lewis - Original Golden Hits Volume III (US · 1971) · 49 en venta · con envío estimado ≈ 13 €",
+     "precio": 0.73,
+     "link": "https://www.discogs.com/sell/release/1070051?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Johnny Cash",
+   "disco": "At Folsom Prison",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Johnny Cash - At Folsom Prison (UK · 1968) · 29 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.5,
+     "link": "https://www.discogs.com/sell/release/1196597?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Lou Reed",
+   "disco": "Berlin",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Lou Reed - Berlin (Europe · 1989) · 7 en venta · con envío estimado ≈ 18 €",
+     "precio": 5.96,
+     "link": "https://www.discogs.com/sell/release/9390961?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Lou Reed",
+   "disco": "Rock 'n' Roll Animal",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Lou Reed - Rock 'N' Roll Animal (Italy · 1980) · 38 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.5,
+     "link": "https://www.discogs.com/sell/release/2728956?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Lou Reed",
+   "disco": "Transformer",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Lou Reed - Transformer (Greece) · 5 en venta · con envío estimado ≈ 22 €",
+     "precio": 10.0,
+     "link": "https://www.discogs.com/sell/release/7704197?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Louis Armstrong",
+   "disco": "Hot Fives",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Louis Armstrong - The Hot Fives, Volume I (Europe · 1988) · 20 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.98,
+     "link": "https://www.discogs.com/sell/release/6869093?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Madness",
+   "disco": "One Step Beyond",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Madness - One Step Beyond... (Canada · 1979) · 14 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.58,
+     "link": "https://www.discogs.com/sell/release/925891?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Marvin Gaye",
+   "disco": "Let's Get It On",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Marvin Gaye - Let's Get It On (US · 1973) · 15 en venta · con envío estimado ≈ 23 €",
+     "precio": 11.15,
+     "link": "https://www.discogs.com/sell/release/6384435?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Marvin Gaye",
+   "disco": "What's Going On",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Marvin Gaye - What's Going On (Canada) · 2 en venta · con envío estimado ≈ 31 €",
+     "precio": 19.08,
+     "link": "https://www.discogs.com/sell/release/7323371?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Men at Work",
+   "disco": "Business as Usual",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Men At Work - Business As Usual (Canada · 1982) · 48 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.95,
+     "link": "https://www.discogs.com/sell/release/2453548?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Men at Work",
+   "disco": "Cargo",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Men At Work - Cargo (US · 1983) · 39 en venta · con envío estimado ≈ 13 €",
+     "precio": 0.71,
+     "link": "https://www.discogs.com/sell/release/9926827?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Mink DeVille",
+   "disco": "Coup de Grace",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Mink DeVille - Coup De Grâce (Europe · 1981) · 39 en venta · con envío estimado ≈ 13 €",
+     "precio": 1.0,
+     "link": "https://www.discogs.com/sell/release/7256269?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Mose Allison",
+   "disco": "I Don't Worry About a Thing",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Mose Allison - I Don't Worry About A Thing (US · 1962) · 8 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.91,
+     "link": "https://www.discogs.com/sell/release/11277098?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Nancy Sinatra",
+   "disco": "Boots",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Nancy Sinatra - Boots (US · 1966) · 18 en venta · con envío estimado ≈ 18 €",
+     "precio": 5.57,
+     "link": "https://www.discogs.com/sell/release/8253065?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Nat King Cole",
+   "disco": "Love Is the Thing",
+   "max_precio": 18,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Nat \"King\" Cole* - Love Is The Thing (US · 1957) · 43 en venta · con envío estimado ≈ 13 €",
+     "precio": 0.83,
+     "link": "https://www.discogs.com/sell/release/2144452?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Percy Sledge",
+   "disco": "Warm & Tender Soul",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Percy Sledge - Warm & Tender Soul (US · 1966) · 9 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.38,
+     "link": "https://www.discogs.com/sell/release/6603618?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Percy Sledge",
+   "disco": "When a Man Loves a Woman",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Percy Sledge - \"When A Man Loves A Woman\" (US · 1979) · 2 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.38,
+     "link": "https://www.discogs.com/sell/release/6158773?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Pereza",
+   "disco": "Aviones",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Pereza - Aviones (Europe · 2020) · 7 en venta · con envío estimado ≈ 26 €",
+     "precio": 13.7,
+     "link": "https://www.discogs.com/sell/release/14726319?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Phil Collins",
+   "disco": "Face Value",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Phil Collins - Face Value (Europe · 1981) · 18 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.38,
+     "link": "https://www.discogs.com/sell/release/3442053?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Phil Collins",
+   "disco": "No Jacket Required",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Phil Collins - No Jacket Required (UK · 1985) · 105 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.79,
+     "link": "https://www.discogs.com/sell/release/3727910?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Pixies",
+   "disco": "Surfer Rosa",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Pixies - Surfer Rosa (US · 2004) · 19 en venta · con envío estimado ≈ 23 €",
+     "precio": 11.16,
+     "link": "https://www.discogs.com/sell/release/10705401?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Queen",
+   "disco": "A Night at the Opera",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Queen - A Night At The Opera (India · 1975) · 4 en venta · con envío estimado ≈ 18 €",
+     "precio": 6.5,
+     "link": "https://www.discogs.com/sell/release/4039395?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Queen",
+   "disco": "Greatest Hits",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Queen - Greatest Hits (France · 1981) · 9 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.5,
+     "link": "https://www.discogs.com/sell/release/6904770?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Radiohead",
+   "disco": "In Rainbows",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Radiohead - In Rainbows (US · 2013) · 4 en venta · con envío estimado ≈ 32 €",
+     "precio": 19.51,
+     "link": "https://www.discogs.com/sell/release/5290566?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Radiohead",
+   "disco": "OK Computer",
+   "max_precio": 35,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Radiohead - OK Computer (US · 2008) · 32 en venta · con envío estimado ≈ 21 €",
+     "precio": 9.3,
+     "link": "https://www.discogs.com/sell/release/1587168?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Roy Orbison",
+   "disco": "Crying",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Roy Orbison - Crying (US · 1962) · 22 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.72,
+     "link": "https://www.discogs.com/sell/release/3329903?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Roy Orbison",
+   "disco": "The All-Time Greatest Hits",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Roy Orbison - The All-Time Greatest Hits Of (Europe) · 152 en venta · con envío estimado ≈ 13 €",
+     "precio": 1.27,
+     "link": "https://www.discogs.com/sell/release/497384?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Sam Cooke",
+   "disco": "Live at the Harlem Square Club",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Sam Cooke - Live At The Harlem Square Club, 1963 (Greece · 1985) · 6 en venta · con envío estimado ≈ 22 €",
+     "precio": 10.0,
+     "link": "https://www.discogs.com/sell/release/5122694?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Sam Cooke",
+   "disco": "Night Beat",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Sam Cooke - Night Beat (Italy · 2020) · 6 en venta · con envío estimado ≈ 24 €",
+     "precio": 12.5,
+     "link": "https://www.discogs.com/sell/release/14874339?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Sidney Bechet",
+   "disco": "Petite Fleur",
+   "max_precio": 15,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Sidney Bechet - Petite Fleur (Netherlands) · 28 en venta · con envío estimado ≈ 13 €",
+     "precio": 1.0,
+     "link": "https://www.discogs.com/sell/release/2861055?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Sinead O'Connor",
+   "disco": "I Do Not Want What I Haven't Got",
+   "max_precio": 35,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Sinéad O'Connor - I Do Not Want What I Haven't Got (Yugoslavia · 1990) · 2 en venta · con envío estimado ≈ 18 €",
+     "precio": 6.0,
+     "link": "https://www.discogs.com/sell/release/2731831?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Solomon Burke",
+   "disco": "Don't Give Up on Me",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Solomon Burke - Don't Give Up On Me (US · 2002) · 9 en venta · con envío estimado ≈ 30 €",
+     "precio": 18.0,
+     "link": "https://www.discogs.com/sell/release/1432015?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Solomon Burke",
+   "disco": "Rock 'n' Soul",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Solomon Burke - Rock 'N Soul (US · 1964) · 3 en venta · con envío estimado ≈ 20 €",
+     "precio": 8.37,
+     "link": "https://www.discogs.com/sell/release/3884271?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Status Quo",
+   "disco": "12 Gold Bars",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Status Quo - 12 Gold Bars (UK · 1980) · 179 en venta · con envío estimado ≈ 13 €",
+     "precio": 0.82,
+     "link": "https://www.discogs.com/sell/release/2100542?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Status Quo",
+   "disco": "Piledriver",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Status Quo - Piledriver (UK · 1973) · 17 en venta · con envío estimado ≈ 13 €",
+     "precio": 1.44,
+     "link": "https://www.discogs.com/sell/release/6420087?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Sting",
+   "disco": "Ten Summoner's Tales",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Sting - Ten Summoner's Tales (Spain · 1993) · 12 en venta · con envío estimado ≈ 19 €",
+     "precio": 7.0,
+     "link": "https://www.discogs.com/sell/release/1800751?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Sting",
+   "disco": "The Dream of the Blue Turtles",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Sting - The Dream Of The Blue Turtles (Europe · 1985) · 150 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.0,
+     "link": "https://www.discogs.com/sell/release/435835?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Texas",
+   "disco": "Southside",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Texas - Southside (Spain · 1989) · 35 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.0,
+     "link": "https://www.discogs.com/sell/release/1949016?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Alan Parsons Project",
+   "disco": "Eye in the Sky",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Alan Parsons Project - Eye In The Sky (Germany · 1982) · 21 en venta · con envío estimado ≈ 24 €",
+     "precio": 12.0,
+     "link": "https://www.discogs.com/sell/release/12795325?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Alan Parsons Project",
+   "disco": "The Turn of a Friendly Card",
+   "max_precio": 24,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Alan Parsons Project - The Turn Of A Friendly Card (Italy · 1980) · 47 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.5,
+     "link": "https://www.discogs.com/sell/release/895605?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Band",
+   "disco": "Music from Big Pink",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Band - Music From Big Pink (US · 1968) · 17 en venta · con envío estimado ≈ 19 €",
+     "precio": 7.44,
+     "link": "https://www.discogs.com/sell/release/8004738?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Band",
+   "disco": "The Band",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Band - The Band (US · 1969) · 5 en venta · con envío estimado ≈ 19 €",
+     "precio": 7.43,
+     "link": "https://www.discogs.com/sell/release/21595330?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Band",
+   "disco": "The Last Waltz",
+   "max_precio": 42,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Band - The Last Waltz (US · 1978) · 30 en venta · con envío estimado ≈ 19 €",
+     "precio": 7.44,
+     "link": "https://www.discogs.com/sell/release/8312640?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Beatles",
+   "disco": "Abbey Road",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Beatles - Abbey Road (US · 1969) · 29 en venta · con envío estimado ≈ 21 €",
+     "precio": 8.93,
+     "link": "https://www.discogs.com/sell/release/7878813?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Beatles",
+   "disco": "Revolver",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Beatles - Revolver (US · 1966) · 19 en venta · con envío estimado ≈ 21 €",
+     "precio": 9.3,
+     "link": "https://www.discogs.com/sell/release/7514852?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Housemartins",
+   "disco": "Now That's What I Call Quite Good",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Housemartins - Now That's What I Call Quite Good (Greece · 1988) · 2 en venta · con envío estimado ≈ 19 €",
+     "precio": 7.0,
+     "link": "https://www.discogs.com/sell/release/2835805?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Police",
+   "disco": "Reggatta de Blanc",
+   "max_precio": 18,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Police - Reggatta De Blanc (UK · 1979) · 185 en venta · con envío estimado ≈ 13 €",
+     "precio": 1.18,
+     "link": "https://www.discogs.com/sell/release/4098734?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Police",
+   "disco": "Synchronicity",
+   "max_precio": 18,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Police - Synchronicity (UK · 1983) · 71 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.38,
+     "link": "https://www.discogs.com/sell/release/367750?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Rolling Stones",
+   "disco": "Sticky Fingers",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Rolling Stones - Sticky Fingers (Mexico · 1971) · 2 en venta · con envío estimado ≈ 21 €",
+     "precio": 9.21,
+     "link": "https://www.discogs.com/sell/release/5888310?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Runaways",
+   "disco": "The Runaways",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Runaways - The Runaways (Japan · 1977) · 63 en venta · con envío estimado ≈ 18 €",
+     "precio": 5.74,
+     "link": "https://www.discogs.com/sell/release/2533222?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Skatalites",
+   "disco": "Ska Authentic",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Skatalites - Ska Authentic (Jamaica) · 8 en venta · con envío estimado ≈ 26 €",
+     "precio": 13.9,
+     "link": "https://www.discogs.com/sell/release/11982329?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Smashing Pumpkins",
+   "disco": "Gish",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Smashing Pumpkins* - Gish (USA & Europe · 2011) · 87 en venta · con envío estimado ≈ 29 €",
+     "precio": 16.74,
+     "link": "https://www.discogs.com/sell/release/3266516?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Smashing Pumpkins",
+   "disco": "Siamese Dream",
+   "max_precio": 36,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Smashing Pumpkins* - Siamese Dream (US · 2011) · 70 en venta · con envío estimado ≈ 21 €",
+     "precio": 9.3,
+     "link": "https://www.discogs.com/sell/release/3255473?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Who",
+   "disco": "Who's Next",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Who - Who's Next (Scandinavia · 1971) · 8 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.22,
+     "link": "https://www.discogs.com/sell/release/6601684?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Tom Petty",
+   "disco": "Damn the Torpedoes",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Tom Petty And The Heartbreakers - Damn The Torpedoes (Italy · 1979) · 16 en venta · con envío estimado ≈ 20 €",
+     "precio": 8.0,
+     "link": "https://www.discogs.com/sell/release/2452869?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Tracy Chapman",
+   "disco": "Tracy Chapman",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Tracy Chapman - Tracy Chapman (Greece · 1988) · 30 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.5,
+     "link": "https://www.discogs.com/sell/release/3289556?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Van Morrison",
+   "disco": "Moondance",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Van Morrison - Moondance (Canada) · 8 en venta · con envío estimado ≈ 17 €",
+     "precio": 4.88,
+     "link": "https://www.discogs.com/sell/release/8019777?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Wilson Pickett",
+   "disco": "Hey Jude",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Wilson Pickett - Hey Jude (US · 1969) · 22 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.69,
+     "link": "https://www.discogs.com/sell/release/1246019?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Wilson Pickett",
+   "disco": "The Exciting Wilson Pickett",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Wilson Pickett - The Exciting Wilson Pickett (US · 1966) · 14 en venta · con envío estimado ≈ 12 €",
+     "precio": 0.47,
+     "link": "https://www.discogs.com/sell/release/5979653?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Wilson Pickett",
+   "disco": "The Wicked Pickett",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Wilson Pickett - The Wicked Pickett (US · 1967) · 2 en venta · con envío estimado ≈ 15 €",
+     "precio": 2.98,
+     "link": "https://www.discogs.com/sell/release/8223453?sort=price%2Casc"
+    }
+   ]
+  }
+ ]
+}
