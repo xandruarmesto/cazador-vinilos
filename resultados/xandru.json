@@ -1,5 +1,5 @@
 {
- "actualizado": "28/12/2026 10:54",
+ "actualizado": "28/12/2026 22:20",
  "discos": [
   {
    "artista": "Al Green",
@@ -172,19 +172,6 @@
   },
   {
    "artista": "Bob Dylan",
-   "disco": "Highway 61 Revisited",
-   "max_precio": 20,
-   "ofertas": [
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Bob Dylan - Highway 61 Revisited",
-     "precio": 20.0,
-     "link": "https://es.wallapop.com/item/vinilo-bob-dylan-highway-61-revisited-1338671977"
-    }
-   ]
-  },
-  {
-   "artista": "Bob Dylan",
    "disco": "The Essential",
    "max_precio": 22,
    "ofertas": [
@@ -203,7 +190,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Bob Marley - The Kingston Legend (France · 2018) · 16 en venta · con envío estimado ≈ 20 €",
+     "titulo": "Bob Marley - The Kingston Legend (France · 2018) · 15 en venta · con envío estimado ≈ 20 €",
      "precio": 7.6,
      "link": "https://www.discogs.com/sell/release/14049672?sort=price%2Casc"
     }
@@ -245,12 +232,6 @@
      "titulo": "Coldplay - A Rush Of Blood To The Head (Europe · 2002) · 24 en venta · con envío estimado ≈ 27 €",
      "precio": 15.49,
      "link": "https://www.discogs.com/sell/release/703741?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Coldplay - A Rush of Blood to the Head",
-     "precio": 28.0,
-     "link": "https://es.wallapop.com/item/vinilo-coldplay-a-rush-of-blood-to-the-head-1338634417"
     }
    ]
   },
@@ -320,6 +301,19 @@
    ]
   },
   {
+   "artista": "Ella Fitzgerald",
+   "disco": "Sings the Cole Porter Song Book",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "Ella Fitzgerald - Sings The Cole Porter Song Book (South Africa · 1956) · 2 en venta · con envío estimado ≈ 24 €",
+     "precio": 12.27,
+     "link": "https://www.discogs.com/sell/release/8992430?sort=price%2Casc"
+    }
+   ]
+  },
+  {
    "artista": "Eric Clapton",
    "disco": "Slowhand",
    "max_precio": 24,
@@ -368,18 +362,6 @@
      "titulo": "Genesis - Genesis (Venezuela · 1983) · 14 en venta · con envío estimado ≈ 14 €",
      "precio": 1.85,
      "link": "https://www.discogs.com/sell/release/3797628?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Genesis - ...And Then There Were Three...",
-     "precio": 10.0,
-     "link": "https://es.wallapop.com/item/vinilo-genesis-and-then-there-were-three-1338552635"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Genesis - Invisible Touch",
-     "precio": 15.0,
-     "link": "https://es.wallapop.com/item/vinilo-genesis-invisible-touch-1338672613"
     }
    ]
   },
@@ -393,12 +375,6 @@
      "titulo": "Genesis - Invisible Touch (Canada · 1986) · 24 en venta · con envío estimado ≈ 15 €",
      "precio": 3.39,
      "link": "https://www.discogs.com/sell/release/2511171?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Genesis - Invisible Touch",
-     "precio": 15.0,
-     "link": "https://es.wallapop.com/item/vinilo-genesis-invisible-touch-1338672613"
     }
    ]
   },
@@ -422,7 +398,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Genesis - The Lamb Lies Down On Broadway (Germany · 1974) · 90 en venta · con envío estimado ≈ 19 €",
+     "titulo": "Genesis - The Lamb Lies Down On Broadway (Germany · 1974) · 89 en venta · con envío estimado ≈ 19 €",
      "precio": 7.0,
      "link": "https://www.discogs.com/sell/release/7055628?sort=price%2Casc"
     }
@@ -448,7 +424,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Jackie Wilson - 20 Greatest Hits (Belgium · 1985) · 131 en venta · con envío estimado ≈ 13 €",
+     "titulo": "Jackie Wilson - 20 Greatest Hits (Belgium · 1985) · 132 en venta · con envío estimado ≈ 13 €",
      "precio": 0.9,
      "link": "https://www.discogs.com/sell/release/929307?sort=price%2Casc"
     }
@@ -487,9 +463,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "James Brown - Sex Machine (France) · 10 en venta · con envío estimado ≈ 22 €",
-     "precio": 10.0,
-     "link": "https://www.discogs.com/sell/release/1433129?sort=price%2Casc"
+     "titulo": "James Brown - Sex Machine (Spain · 1974) · 15 en venta · con envío estimado ≈ 16 €",
+     "precio": 4.3,
+     "link": "https://www.discogs.com/sell/release/1558817?sort=price%2Casc"
     }
    ]
   },
@@ -526,7 +502,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Janis Joplin - Pearl (US) · 18 en venta · con envío estimado ≈ 18 €",
+     "titulo": "Janis Joplin - Pearl (US) · 17 en venta · con envío estimado ≈ 18 €",
      "precio": 5.58,
      "link": "https://www.discogs.com/sell/release/13350750?sort=price%2Casc"
     }
@@ -565,9 +541,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Johnny Cash - At Folsom Prison (US · 1968) · 29 en venta · con envío estimado ≈ 20 €",
-     "precio": 8.37,
-     "link": "https://www.discogs.com/sell/release/8337928?sort=price%2Casc"
+     "titulo": "Johnny Cash - At Folsom Prison (UK · 1968) · 29 en venta · con envío estimado ≈ 14 €",
+     "precio": 2.5,
+     "link": "https://www.discogs.com/sell/release/1196597?sort=price%2Casc"
     }
    ]
   },
@@ -594,12 +570,6 @@
      "titulo": "Lou Reed - Rock 'N' Roll Animal (Italy · 1980) · 38 en venta · con envío estimado ≈ 16 €",
      "precio": 3.5,
      "link": "https://www.discogs.com/sell/release/2728956?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "LP Lou Reed - Rock n Roll Animal",
-     "precio": 12.0,
-     "link": "https://es.wallapop.com/item/lp-lou-reed-rock-n-roll-animal-1338721232"
     }
    ]
   },
@@ -613,12 +583,6 @@
      "titulo": "Lou Reed - Transformer (UK & Europe · 1984) · 50 en venta · con envío estimado ≈ 17 €",
      "precio": 5.0,
      "link": "https://www.discogs.com/sell/release/634919?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo LP Lou Reed - Transformer",
-     "precio": 24.4,
-     "link": "https://es.wallapop.com/item/vinilo-lp-lou-reed-transformer-1338647276"
     }
    ]
   },
@@ -629,7 +593,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Louis Armstrong - The Hot Fives, Volume I (Europe · 1988) · 20 en venta · con envío estimado ≈ 16 €",
+     "titulo": "Louis Armstrong - The Hot Fives, Volume I (Europe · 1988) · 19 en venta · con envío estimado ≈ 16 €",
      "precio": 3.98,
      "link": "https://www.discogs.com/sell/release/6869093?sort=price%2Casc"
     }
@@ -707,7 +671,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Mink DeVille - Coup De Grâce (Europe · 1981) · 205 en venta · con envío estimado ≈ 13 €",
+     "titulo": "Mink DeVille - Coup De Grâce (Europe · 1981) · 203 en venta · con envío estimado ≈ 13 €",
      "precio": 0.95,
      "link": "https://www.discogs.com/sell/release/1835188?sort=price%2Casc"
     }
@@ -733,9 +697,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Nancy Sinatra - Boots (US · 1966) · 18 en venta · con envío estimado ≈ 18 €",
-     "precio": 5.57,
-     "link": "https://www.discogs.com/sell/release/8253065?sort=price%2Casc"
+     "titulo": "Nancy Sinatra - Boots (US · 1966) · 3 en venta · con envío estimado ≈ 14 €",
+     "precio": 1.86,
+     "link": "https://www.discogs.com/sell/release/25304524?sort=price%2Casc"
     }
    ]
   },
@@ -814,12 +778,6 @@
      "titulo": "Phil Collins - No Jacket Required (UK · 1985) · 105 en venta · con envío estimado ≈ 14 €",
      "precio": 1.79,
      "link": "https://www.discogs.com/sell/release/3727910?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Phil Collins - No Jacket Required",
-     "precio": 12.0,
-     "link": "https://es.wallapop.com/item/vinilo-phil-collins-no-jacket-required-1338708871"
     }
    ]
   },
@@ -830,7 +788,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Pixies - Surfer Rosa (US · 2004) · 19 en venta · con envío estimado ≈ 23 €",
+     "titulo": "Pixies - Surfer Rosa (US · 2004) · 20 en venta · con envío estimado ≈ 23 €",
      "precio": 11.16,
      "link": "https://www.discogs.com/sell/release/10705401?sort=price%2Casc"
     }
@@ -882,7 +840,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Radiohead - OK Computer (US · 2008) · 31 en venta · con envío estimado ≈ 21 €",
+     "titulo": "Radiohead - OK Computer (US · 2008) · 33 en venta · con envío estimado ≈ 21 €",
      "precio": 9.3,
      "link": "https://www.discogs.com/sell/release/1587168?sort=price%2Casc"
     }
@@ -908,9 +866,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Roy Orbison - The All-Time Greatest Hits Of Roy Orbison (UK · 1972) · 76 en venta · con envío estimado ≈ 13 €",
-     "precio": 1.18,
-     "link": "https://www.discogs.com/sell/release/7064993?sort=price%2Casc"
+     "titulo": "Roy Orbison - The All-Time Greatest Hits Of (Europe) · 153 en venta · con envío estimado ≈ 13 €",
+     "precio": 1.27,
+     "link": "https://www.discogs.com/sell/release/497384?sort=price%2Casc"
     }
    ]
   },
@@ -999,9 +957,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Status Quo - 12 Gold Bars (UK · 1980) · 24 en venta · con envío estimado ≈ 13 €",
-     "precio": 1.07,
-     "link": "https://www.discogs.com/sell/release/19012258?sort=price%2Casc"
+     "titulo": "Status Quo - 12 Gold Bars (UK · 1980) · 179 en venta · con envío estimado ≈ 13 €",
+     "precio": 0.82,
+     "link": "https://www.discogs.com/sell/release/2100542?sort=price%2Casc"
     }
    ]
   },
@@ -1041,12 +999,6 @@
      "titulo": "Sting - The Dream Of The Blue Turtles (Yugoslavia · 1985) · 31 en venta · con envío estimado ≈ 14 €",
      "precio": 1.99,
      "link": "https://www.discogs.com/sell/release/1932421?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Sting - The Dream of the Blue Turtles 1985",
-     "precio": 20.0,
-     "link": "https://es.wallapop.com/item/vinilo-sting-the-dream-of-the-blue-turtles-1985-1338649096"
     }
    ]
   },
@@ -1138,12 +1090,6 @@
      "titulo": "The Beatles - Abbey Road (US · 1969) · 9 en venta · con envío estimado ≈ 20 €",
      "precio": 8.3,
      "link": "https://www.discogs.com/sell/release/2256617?sort=price%2Casc"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo Abbey Road - The Beatles (VG+/VG+)",
-     "precio": 20.0,
-     "link": "https://es.wallapop.com/item/vinilo-abbey-road-the-beatles-vg--vg--1338727831"
     }
    ]
   },
@@ -1193,7 +1139,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "The Police - Reggatta De Blanc (UK · 1979) · 184 en venta · con envío estimado ≈ 13 €",
+     "titulo": "The Police - Reggatta De Blanc (UK · 1979) · 185 en venta · con envío estimado ≈ 13 €",
      "precio": 1.18,
      "link": "https://www.discogs.com/sell/release/4098734?sort=price%2Casc"
     }
@@ -1232,7 +1178,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "The Runaways - The Runaways (Japan · 1977) · 59 en venta · con envío estimado ≈ 18 €",
+     "titulo": "The Runaways - The Runaways (Japan · 1977) · 55 en venta · con envío estimado ≈ 18 €",
      "precio": 5.73,
      "link": "https://www.discogs.com/sell/release/2533222?sort=price%2Casc"
     }
@@ -1278,6 +1224,19 @@
    ]
   },
   {
+   "artista": "The Specials",
+   "disco": "The Specials",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Specials - The Specials (Europe · 2008) · 4 en venta · con envío estimado ≈ 28 €",
+     "precio": 15.5,
+     "link": "https://www.discogs.com/sell/release/30845616?sort=price%2Casc"
+    }
+   ]
+  },
+  {
    "artista": "The Strokes",
    "disco": "Is This It",
    "max_precio": 20,
@@ -1287,19 +1246,6 @@
      "titulo": "The Strokes - Is This It (Europe · 2011) · 4 en venta · con envío estimado ≈ 16 €",
      "precio": 3.57,
      "link": "https://www.discogs.com/sell/release/3146367?sort=price%2Casc"
-    }
-   ]
-  },
-  {
-   "artista": "The Who",
-   "disco": "Meaty Beaty Big and Bouncy",
-   "max_precio": 25,
-   "ofertas": [
-    {
-     "web": "Wallapop",
-     "titulo": "LP 1971 🇬🇧 THE WHO - MEATY BEATY BIG & BOUNCY",
-     "precio": 25.0,
-     "link": "https://es.wallapop.com/item/lp-1971-the-who-meaty-beaty-big-bouncy-1338616647"
     }
    ]
   },
