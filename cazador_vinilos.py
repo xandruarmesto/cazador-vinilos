@@ -21,6 +21,10 @@ TELEGRAM_CHAT_ID = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
 TELEGRAM_USUARIOS = (os.environ.get("TELEGRAM_USUARIOS") or "").strip()
 NOMBRE_PRINCIPAL = (os.environ.get("NOMBRE_PRINCIPAL") or "xandru").strip()
 DISCOGS_TOKEN = (os.environ.get("DISCOGS_TOKEN") or "").strip()  # opcional
+# Servicio de Cloudflare (el mismo que contesta en Telegram). Si Wallapop rechaza
+# las peticiones que salen de GitHub, se le pide a él que haga la búsqueda.
+WORKER_URL = (os.environ.get("WORKER_URL") or "").strip().rstrip("/")
+CLAVE_WEBHOOK = (os.environ.get("CLAVE_WEBHOOK") or "").strip()
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
@@ -76,7 +80,7 @@ def sin_secretos(texto):
     """Quita los tokens de cualquier texto que vaya al log (el log es público
     si el repositorio lo es). GitHub ya los oculta, pero así no dependemos de ello."""
     texto = str(texto)
-    secretos = [TELEGRAM_TOKEN, DISCOGS_TOKEN, TELEGRAM_CHAT_ID]
+    secretos = [TELEGRAM_TOKEN, DISCOGS_TOKEN, TELEGRAM_CHAT_ID, CLAVE_WEBHOOK, WORKER_URL]
     secretos += [p.split(":")[0].strip() for p in TELEGRAM_USUARIOS.split(",") if ":" in p]
     for secreto in secretos:
         if secreto:
@@ -421,7 +425,19 @@ def a_precio(valor):
 
 # ---------------------------------------------------------------- Wallapop
 
-_wallapop = {"bloqueado": False, "fallos_403": 0, "aciertos": 0}
+_wallapop = {"bloqueado": False, "fallos_403": 0, "aciertos": 0, "por_cloudflare": False}
+
+
+def _wallapop_por_cloudflare(params):
+    """Misma búsqueda, pero hecha desde Cloudflare (otras IP que las de GitHub)."""
+    if not (WORKER_URL and CLAVE_WEBHOOK):
+        return None
+    try:
+        return requests.get(f"{WORKER_URL}/wallapop", params=params,
+                            headers={"X-Clave": CLAVE_WEBHOOK}, timeout=30)
+    except Exception as e:
+        print(f"   Wallapop por Cloudflare: {sin_secretos(repr(e))}")
+        return None
 
 
 def buscar_wallapop(item):
@@ -448,12 +464,24 @@ def buscar_wallapop(item):
     if _wallapop["bloqueado"]:
         return []
     try:
-        r = requests.get(url, params=params, headers=headers, timeout=15)
-        if r.status_code == 403 and cffi_requests:
-            # Segundo intento imitando la huella de un Chrome de verdad
-            r = cffi_requests.get(url, params=params, headers=headers, impersonate="chrome", timeout=20)
+        r = None
+        if _wallapop["por_cloudflare"]:
+            r = _wallapop_por_cloudflare(params)
+        if r is None:
+            r = requests.get(url, params=params, headers=headers, timeout=15)
+            if r.status_code == 403 and cffi_requests:
+                # Segundo intento imitando la huella de un Chrome de verdad
+                r = cffi_requests.get(url, params=params, headers=headers, impersonate="chrome", timeout=20)
+            if r.status_code == 403:
+                # Tercer intento: desde Cloudflare. Si funciona, se sigue así toda la pasada.
+                r2 = _wallapop_por_cloudflare(params)
+                if r2 is not None and r2.status_code == 200:
+                    if not _wallapop["por_cloudflare"]:
+                        print("   Wallapop rechaza a GitHub (403): se busca a través de Cloudflare.")
+                    _wallapop["por_cloudflare"] = True
+                    r = r2
         if r.status_code != 200:
-            registrar_error("Wallapop", f"HTTP {r.status_code} buscando '{busqueda}': {r.text[:150]}")
+            registrar_error("Wallapop", sin_secretos(f"HTTP {r.status_code} buscando '{busqueda}': {r.text[:150]}"))
             if r.status_code == 403:
                 _wallapop["fallos_403"] += 1
                 if _wallapop["fallos_403"] >= 3 and not _wallapop["aciertos"]:
@@ -514,8 +542,55 @@ def _nueva_sesion_vinted():
 
 
 _RE_VINTED = re.compile(
-    r'href="/items/(\d+-[^"?]*)\?referrer=catalog"[^>]*?title="([^"]*)"')
+    r'href="(?:https://www\.vinted\.es)?/items/(\d+-[^"?]*)[^"]*"[^>]*?title="([^"]*)"')
 _RE_EUROS = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s?€")
+
+
+def _vinted_api(item, busqueda):
+    """La misma búsqueda que hace la web por dentro (JSON). Devuelve la lista de
+    anuncios, o None si la API no responde bien (entonces se lee la página)."""
+    r = _vinted["session"].get(
+        "https://www.vinted.es/api/v2/catalog/items",
+        params={"search_text": busqueda, "order": "newest_first", "per_page": 96, "page": 1},
+        headers={"Accept": "application/json, text/plain, */*",
+                 "Referer": "https://www.vinted.es/catalog?search_text=" + requests.utils.quote(busqueda)},
+        timeout=30)
+    try:
+        datos = r.json() if r.status_code == 200 else None
+    except ValueError:
+        datos = None
+    if not isinstance(datos, dict) or not isinstance(datos.get("items"), list):
+        if not _vinted.get("aviso_api"):
+            _vinted["aviso_api"] = True
+            print(f"   Vinted: la API responde HTTP {r.status_code}; se lee la página del catálogo.")
+        _vinted["api"] = False       # no se vuelve a intentar en esta pasada
+        return None
+    anuncios = datos["items"]
+    encontrados = []
+    for a in anuncios:
+        titulo = str(a.get("title") or "")
+        precio = a_precio(a.get("price") or a.get("price_numeric") or 0)
+        enlace = a.get("url") or (f"https://www.vinted.es/items/{a['id']}" if a.get("id") else "")
+        if enlace.startswith("/"):
+            enlace = "https://www.vinted.es" + enlace
+        if enlace and 0 < precio <= item["max_precio"] and parece_vinilo(titulo, item) \
+                and es_relevante(item, titulo):
+            encontrados.append({"titulo": titulo, "precio": precio, "link": enlace})
+    if not anuncios:
+        _vinted["vacias"] += 1
+    print(f"   Vinted: {len(anuncios)} anuncios, {len(encontrados)} por debajo del límite")
+    return encontrados
+
+
+def _diagnostico_vinted(pagina):
+    """Pistas en el log (sin datos personales) para ver qué devuelve ahora Vinted."""
+    t = re.search(r"<title>(.*?)</title>", pagina, re.S)
+    print(f"   [diagnóstico Vinted] {len(pagina)} bytes; título: {t.group(1).strip()[:80] if t else '¿?'}; "
+          f"enlaces /items/: {pagina.count('/items/')}; "
+          f"datadome: {'datadome' in pagina.lower()}; challenge: {'challenge' in pagina.lower()}")
+    i = pagina.find("/items/")
+    if i != -1:
+        print("   [diagnóstico Vinted] " + re.sub(r"\s+", " ", pagina[max(0, i - 200):i + 300]))
 
 
 def buscar_vinted(item):
@@ -530,6 +605,10 @@ def buscar_vinted(item):
     try:
         if _vinted["session"] is None:
             _vinted["session"] = _nueva_sesion_vinted()
+        if _vinted.get("api", True):
+            desde_api = _vinted_api(item, busqueda)
+            if desde_api is not None:
+                return desde_api
         r = _vinted["session"].get(
             "https://www.vinted.es/catalog",
             params={"search_text": busqueda, "order": "newest_first"},
@@ -561,6 +640,8 @@ def buscar_vinted(item):
             # Puede ser simplemente que no haya anuncios. Solo es un problema si pasa
             # en TODAS las búsquedas (se comprueba en el resumen final).
             _vinted["vacias"] += 1
+            if _vinted["vacias"] == 1:
+                _diagnostico_vinted(r.text)
         print(f"   Vinted: {total} anuncios, {len(encontrados)} por debajo del límite")
         return encontrados
     except Exception as e:
