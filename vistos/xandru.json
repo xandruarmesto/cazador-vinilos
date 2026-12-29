@@ -1399,6 +1399,10 @@
   "precio": 10.0,
   "ts": 1796113091.9298446
  },
+ "https://www.discogs.com/sell/release/11047776?sort=price%2Casc": {
+  "precio": 10.0,
+  "ts": 1798519369.2797642
+ },
  "https://www.discogs.com/sell/release/11048787?sort=price%2Casc": {
   "precio": 2.16,
   "ts": 1793606870.9536066
@@ -1801,7 +1805,7 @@
  },
  "https://www.discogs.com/sell/release/1527216?sort=price%2Casc": {
   "precio": 5.0,
-  "ts": 1793307702.7141163
+  "ts": 1798519187.2306845
  },
  "https://www.discogs.com/sell/release/15288983?sort=price%2Casc": {
   "precio": 4.44,
@@ -1961,7 +1965,7 @@
  },
  "https://www.discogs.com/sell/release/1835188?sort=price%2Casc": {
   "precio": 0.95,
-  "ts": 1793307315.8468874
+  "ts": 1798518521.3613393
  },
  "https://www.discogs.com/sell/release/1841631?sort=price%2Casc": {
   "precio": 4.9,
@@ -2050,6 +2054,10 @@
  "https://www.discogs.com/sell/release/2066380?sort=price%2Casc": {
   "precio": 4.3,
   "ts": 1798359402.7416246
+ },
+ "https://www.discogs.com/sell/release/20828998?sort=price%2Casc": {
+  "precio": 4.76,
+  "ts": 1798518791.295877
  },
  "https://www.discogs.com/sell/release/2085881?sort=price%2Casc": {
   "precio": 4.48,
@@ -3416,8 +3424,8 @@
   "ts": 1796825126.3066487
  },
  "https://www.discogs.com/sell/release/7878813?sort=price%2Casc": {
-  "precio": 8.93,
-  "ts": 1798360768.3434086
+  "precio": 3.71,
+  "ts": 1798519501.4089148
  },
  "https://www.discogs.com/sell/release/7920019?sort=price%2Casc": {
   "precio": 4.65,
@@ -3747,10 +3755,6 @@
   "precio": 22.0,
   "ts": 1795667122.036161
  },
- "https://www.vinted.es/items/10242638216-sinead-oconnor-i-do-not-want-what-i-havent-got": {
-  "precio": 20.0,
-  "ts": 1793324482.587833
- },
  "https://www.vinted.es/items/10256702818-lp-roy-orbison-the-all-time-greatest-hits": {
   "precio": 7.0,
   "ts": 1794674309.3561394
@@ -3770,10 +3774,6 @@
  "https://www.vinted.es/items/10293216775-vinilo-james-brown-sex-machine": {
   "precio": 12.0,
   "ts": 1795042834.8484411
- },
- "https://www.vinted.es/items/10302343240-mink-deville-coup-de-grace-lp-1981-heartland-rock-blue-eyed-soul": {
-  "precio": 5.0,
-  "ts": 1793307291.5200233
  },
  "https://www.vinted.es/items/10311499050-lp-33-gir-percy-sledge-when-a-man-loves-a-woman": {
   "precio": 7.0,
@@ -3975,10 +3975,6 @@
   "precio": 18.0,
   "ts": 1793649794.3245604
  },
- "https://www.vinted.es/items/10581120819-vinyle-33t-compilation-kings-of-pop-music-vol-1-the-doors-mc5-elektra": {
-  "precio": 3.5,
-  "ts": 1793307867.5126617
- },
  "https://www.vinted.es/items/10581452959-disco-de-vinil-lp-cat-stevens-tea-for-the-tillerman": {
   "precio": 15.0,
   "ts": 1793502909.4759748
@@ -3986,18 +3982,6 @@
  "https://www.vinted.es/items/10583973494-vinyle-runaways": {
   "precio": 13.0,
   "ts": 1793672381.6756437
- },
- "https://www.vinted.es/items/10585933473-lp-sinead-oconnor-i-do-not-want-what-i-havent-got-alternative-rock-pop-rock-folk-rock": {
-  "precio": 19.99,
-  "ts": 1793324482.1767235
- },
- "https://www.vinted.es/items/10586515305-the-doors-absolutely-live-2xlp-album": {
-  "precio": 12.0,
-  "ts": 1793307868.1911373
- },
- "https://www.vinted.es/items/10589017123-jeff-hill-band-lp-chiswick-powerpop-punk-pub-rock-new-wave-ramones-101-ers-undertones": {
-  "precio": 9.5,
-  "ts": 1793307577.2247107
  },
  "https://www.vinted.es/items/10597163262-disco-33-giri-cat-stevens-teaser-and-the-firecat": {
   "precio": 9.9,
@@ -4879,10 +4863,6 @@
   "precio": 3.0,
   "ts": 1794617833.7561755
  },
- "https://www.vinted.es/items/4158779526-lp-mink-deville-coup-de-grace": {
-  "precio": 10.0,
-  "ts": 1793324135.7822506
- },
  "https://www.vinted.es/items/4230834902-sinead-oconnor-vinile-33-giri-i-do-not-want-what-i-havent-got": {
   "precio": 25.0,
   "ts": 1793554723.928318
@@ -4963,10 +4943,6 @@
   "precio": 18.0,
   "ts": 1795151109.5041285
  },
- "https://www.vinted.es/items/5474185153-sinead-oconnor-i-do-not-want-what-i-havent-got-vinyl": {
-  "precio": 20.0,
-  "ts": 1793324482.9919727
- },
  "https://www.vinted.es/items/5511417421-percy-sledge-the-ultimate-collection-when-a-man-loves-a-woman": {
   "precio": 8.0,
   "ts": 1794929467.0011895
@@ -4978,10 +4954,6 @@
  "https://www.vinted.es/items/5544154710-cat-stevenstea-for-the-tillerman-disco-vinilo-estado-gg-1971r": {
   "precio": 18.0,
   "ts": 1793696172.693404
- },
- "https://www.vinted.es/items/5606215742-sinead-oconnor-i-do-not-want-what-i-havent-got-lp": {
-  "precio": 10.0,
-  "ts": 1793307677.4519777
  },
  "https://www.vinted.es/items/5638695796-james-brown-the-james-brown-show-live-at-the-apollo": {
   "precio": 15.0,
@@ -5022,10 +4994,6 @@
  "https://www.vinted.es/items/6023462691-james-brown-sex-machine-mix-wheres-jb-italy-promo-12": {
   "precio": 12.0,
   "ts": 1795042835.4972184
- },
- "https://www.vinted.es/items/6035869262-sinead-oconnor-i-do-not-want-what-i-havent-got": {
-  "precio": 15.0,
-  "ts": 1793307678.7876086
  },
  "https://www.vinted.es/items/6048193483-eric-clapton-slowhand": {
   "precio": 8.9,
@@ -5251,10 +5219,6 @@
   "precio": 16.0,
   "ts": 1793503212.2607
  },
- "https://www.vinted.es/items/7798780462-mink-deville-coup-de-grace": {
-  "precio": 10.0,
-  "ts": 1793307292.809953
- },
  "https://www.vinted.es/items/7801049820-coldplay-a-rush-of-blood-to-the-head": {
   "precio": 6.0,
   "ts": 1794283109.764427
@@ -5338,10 +5302,6 @@
  "https://www.vinted.es/items/8163388784-lou-reed-transformer": {
   "precio": 25.0,
   "ts": 1793582105.5218635
- },
- "https://www.vinted.es/items/8175376585-mink-deville-coup-de-grace-lp": {
-  "precio": 11.0,
-  "ts": 1793324136.5973635
  },
  "https://www.vinted.es/items/8206362695-vinilo-janis-joplin-cheap-thrills-cbs-espana": {
   "precio": 25.0,
@@ -5623,10 +5583,6 @@
   "precio": 10.0,
   "ts": 1793745912.622977
  },
- "https://www.vinted.es/items/9278124828-lp-mink-deville-coup-de-grace": {
-  "precio": 10.0,
-  "ts": 1793307292.1712224
- },
  "https://www.vinted.es/items/9278841323-lp-janis-joplin-cheap-thrills": {
   "precio": 22.0,
   "ts": 1793609181.3094108
@@ -5771,17 +5727,9 @@
   "precio": 20.0,
   "ts": 1793672535.645879
  },
- "https://www.vinted.es/items/9822949004-mink-deville-coup-de-grace-lp": {
-  "precio": 11.0,
-  "ts": 1793324136.1917994
- },
  "https://www.vinted.es/items/9823152796-vinile-cat-stevens-teaser-and-the-firecat": {
   "precio": 15.0,
   "ts": 1793727035.3413358
- },
- "https://www.vinted.es/items/9832647671-lp-vinile-sinead-oconnor-i-do-not-want-what-i-havent-got": {
-  "precio": 14.9,
-  "ts": 1793307678.1112757
  },
  "https://www.vinted.es/items/9853741369-tracy-chapman-crossroads": {
   "precio": 17.5,
