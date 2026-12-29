@@ -544,6 +544,33 @@ def _nueva_sesion_vinted():
 _RE_VINTED = re.compile(
     r'href="(?:https://www\.vinted\.es)?/items/(\d+-[^"?]*)[^"]*"[^>]*?title="([^"]*)"')
 _RE_EUROS = re.compile(r"(\d+(?:[.,]\d{1,2})?)\s?€")
+# Formato de diciembre de 2026: el texto del anuncio va en la imagen
+#   <img alt="Artista - Disco - Vinilo, estado: Muy bueno, 20.00 €, 21.70 €" ...
+#        data-testid="product-item-id-11037391988--image--img"/>
+# y el enlace /items/11037391988-slug?referrer=catalog va después, sin title.
+_RE_VINTED_IMG = re.compile(r"<img\b[^>]*>", re.S)
+_RE_VINTED_ID_IMG = re.compile(r'product-item-id-(\d+)--image--img')
+_RE_VINTED_TXT = re.compile(r'\b(?:alt|title)="([^"]*€[^"]*)"')
+_RE_VINTED_HREF = re.compile(r'href="(?:https://www\.vinted\.es)?/items/((\d+)-[^"?]*)')
+
+
+def _anuncios_vinted(pagina):
+    """[(ruta, texto)] de la página del catálogo, en el formato que tenga ahora."""
+    rutas = {}
+    for ruta, ident in _RE_VINTED_HREF.findall(pagina):
+        rutas.setdefault(ident, ruta)
+    anuncios, vistos = [], set()
+    for etiqueta in _RE_VINTED_IMG.findall(pagina):
+        m_id, m_txt = _RE_VINTED_ID_IMG.search(etiqueta), _RE_VINTED_TXT.search(etiqueta)
+        if m_id and m_txt and m_id.group(1) not in vistos:
+            vistos.add(m_id.group(1))
+            anuncios.append((rutas.get(m_id.group(1), m_id.group(1)), m_txt.group(1)))
+    for ruta, texto in _RE_VINTED.findall(pagina):          # formato anterior
+        ident = ruta.split("-")[0]
+        if ident not in vistos:
+            vistos.add(ident)
+            anuncios.append((ruta, texto))
+    return anuncios
 
 
 def _vinted_api(item, busqueda):
@@ -622,7 +649,7 @@ def buscar_vinted(item):
             return []
 
         vistos_aqui, encontrados, total = set(), [], 0
-        for ruta, titulo_attr in _RE_VINTED.findall(r.text):
+        for ruta, titulo_attr in _anuncios_vinted(r.text):
             if ruta in vistos_aqui:
                 continue
             vistos_aqui.add(ruta)
@@ -632,7 +659,7 @@ def buscar_vinted(item):
             if not precios:
                 continue
             precio = a_precio(precios[0].replace(",", "."))
-            titulo = re.split(r",\s*(?:Estado|Marca|Talla):", texto)[0]
+            titulo = re.split(r",\s*(?:estado|marca|talla):", texto, flags=re.I)[0]
             if 0 < precio <= item["max_precio"] and parece_vinilo(titulo, item) and es_relevante(item, titulo):
                 encontrados.append({"titulo": titulo, "precio": precio,
                                     "link": f"https://www.vinted.es/items/{ruta}"})
