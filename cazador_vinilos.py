@@ -40,6 +40,9 @@ MAX_AVISOS_POR_WEB = 3     # máximo de anuncios nuevos por disco y web en cada 
 UMBRAL_GRAN_CHOLLO = float(os.environ.get("UMBRAL_GRAN_CHOLLO") or 0.6)
 # Los avisos normales llegan sin sonido; los grandes chollos, con sonido.
 AVISOS_NORMALES_SILENCIOSOS = os.environ.get("AVISOS_NORMALES_SILENCIOSOS", "1") == "1"
+# Pasada "solo memorizar": apunta como vistos los anuncios que hay ahora, sin avisar.
+# Sirve para no recibir otra vez una tanda entera de avisos (Actions → Run workflow → sin_avisos).
+SIN_AVISOS = os.environ.get("SIN_AVISOS") == "1"
 
 # Modo ahorro: si compras algo, el resto del mes solo te avisa de grandes chollos.
 MODO_AHORRO = os.environ.get("MODO_AHORRO", "1") == "1"
@@ -475,6 +478,12 @@ def buscar_wallapop(item):
             if r.status_code == 403:
                 # Tercer intento: desde Cloudflare. Si funciona, se sigue así toda la pasada.
                 r2 = _wallapop_por_cloudflare(params)
+                if r2 is not None and r2.status_code != 200 and not _wallapop.get("aviso_cf"):
+                    _wallapop["aviso_cf"] = True
+                    print(f"   Wallapop por Cloudflare: HTTP {r2.status_code} {sin_secretos(r2.text[:120])!r}")
+                if r2 is None and not _wallapop.get("aviso_cf"):
+                    _wallapop["aviso_cf"] = True
+                    print("   Wallapop por Cloudflare: no configurado (faltan WORKER_URL o CLAVE_WEBHOOK).")
                 if r2 is not None and r2.status_code == 200:
                     if not _wallapop["por_cloudflare"]:
                         print("   Wallapop rechaza a GitHub (403): se busca a través de Cloudflare.")
@@ -1275,6 +1284,10 @@ def main():
                         if previo:
                             msg = "📉 <b>¡Ha bajado de precio!</b> (antes " + f"{previo['precio']:.2f} €)\n" + msg
                         gran = es_gran_chollo(web, suyo, res)
+                        if SIN_AVISOS:
+                            vistos[n][res["link"]] = {"precio": res["precio"], "ts": time.time()}
+                            callados += 1
+                            continue
                         if ahorro[n] and not gran:
                             callados += 1   # no se marca como visto: si sigue a la venta, llegará el mes que viene
                             continue
