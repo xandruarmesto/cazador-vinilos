@@ -42,6 +42,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_USUARIOS: ${{ secrets.TELEGRAM_USUARIOS }}
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          CLAVE_WEBHOOK: ${{ secrets.CLAVE_WEBHOOK }}
           TEST_TELEGRAM: ${{ github.event.inputs.test_telegram == 'true' && '1' || '0' }}
           PYTHONUNBUFFERED: '1'
         run: python cazador_vinilos.py
