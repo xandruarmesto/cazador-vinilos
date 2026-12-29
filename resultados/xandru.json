@@ -1,5 +1,5 @@
 {
- "actualizado": "29/12/2026 10:47",
+ "actualizado": "29/12/2026 12:49",
  "discos": [
   {
    "artista": "Al Green",
@@ -41,6 +41,19 @@
    ]
   },
   {
+   "artista": "Arde Bogotá",
+   "disco": "La Noche",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Arde Bogotá - La Noche (LP)",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/11016846867-arde-bogota-la-noche-lp"
+    }
+   ]
+  },
+  {
    "artista": "Aretha Franklin",
    "disco": "30 Greatest Hits",
    "max_precio": 22,
@@ -78,10 +91,22 @@
      "link": "https://www.discogs.com/sell/release/7579375?sort=price%2Casc"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo B.B. King - Live at the Regal",
-     "precio": 20.0,
-     "link": "https://es.wallapop.com/item/vinilo-b-b-king-live-at-the-regal-1338893848"
+     "web": "Vinted",
+     "titulo": "B.B King live at the Regal Vinilo",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11249201286-bb-king-live-at-the-regal-vinilo"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "B.B King Live at the regal ",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/2422556990-bb-king-live-at-the-regal"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile B.B. King - Live at the Regal",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/7929652436-vinile-bb-king-live-at-the-regal"
     }
    ]
   },
@@ -95,6 +120,18 @@
      "titulo": "B.B. King - Live In Cook County Jail (US · 1978) · 11 en venta · con envío estimado ≈ 22 €",
      "precio": 10.33,
      "link": "https://www.discogs.com/sell/release/3195745?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lp B.B. King - Live In Cook County Jail",
+     "precio": 19.99,
+     "link": "https://www.vinted.es/items/8945393814-lp-bb-king-live-in-cook-county-jail"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "LP B.B. King - Live in Cook County Jail",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/10837870083-lp-bb-king-live-in-cook-county-jail"
     }
    ]
   },
@@ -121,6 +158,12 @@
      "titulo": "Bill Withers - Still Bill (Germany · 1972) · 15 en venta · con envío estimado ≈ 19 €",
      "precio": 6.99,
      "link": "https://www.discogs.com/sell/release/927919?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile soul Bill Withers – Still Bill",
+     "precio": 23.0,
+     "link": "https://www.vinted.es/items/11245138842-vinile-soul-bill-withers-still-bill"
     }
    ]
   },
@@ -134,6 +177,24 @@
      "titulo": "Billie Holiday - Lady In Satin (France) · 2 en venta · con envío estimado ≈ 14 €",
      "precio": 2.0,
      "link": "https://www.discogs.com/sell/release/14350987?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Billie Holiday - Lady in Satin vinilo (2015)",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/11224236422-billie-holiday-lady-in-satin-vinilo-2015"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Billie Holiday-Lady in satin",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11293151955-billie-holiday-lady-in-satin"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Disco vinil Billie Holiday - Lady in Satin",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/8115228693-disco-vinil-billie-holiday-lady-in-satin"
     }
    ]
   },
@@ -147,6 +208,24 @@
      "titulo": "Blondie - Eat To The Beat (Germany · 1979) · 102 en venta · con envío estimado ≈ 15 €",
      "precio": 2.65,
      "link": "https://www.discogs.com/sell/release/378714?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Blondie - Eat to the beat  LP",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/10129245629-blondie-eat-to-the-beat-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Blondie - Eat To The Beat",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/9617297956-blondie-eat-to-the-beat"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Blondie - Eat to the beat",
+     "precio": 12.95,
+     "link": "https://www.vinted.es/items/2743541289-blondie-eat-to-the-beat"
     }
    ]
   },
@@ -160,6 +239,24 @@
      "titulo": "Blondie - Parallel Lines (Germany) · 25 en venta · con envío estimado ≈ 14 €",
      "precio": 2.0,
      "link": "https://www.discogs.com/sell/release/397345?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Parallel lines - Blondie",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/8746673469-parallel-lines-blondie"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Blondie – Parallel Lines",
+     "precio": 22.0,
+     "link": "https://www.vinted.es/items/8231720173-vinilo-blondie-parallel-lines"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lp Blondie parallel lines 1978",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/10615728540-lp-blondie-parallel-lines-1978"
     }
    ]
   },
@@ -186,6 +283,24 @@
      "titulo": "Bob Dylan - Highway 61 Revisited (US) · 5 en venta · con envío estimado ≈ 19 €",
      "precio": 6.91,
      "link": "https://www.discogs.com/sell/release/7241932?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Bob Dylan - Highway 61 Revisited (1965)",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/2992613520-bob-dylan-highway-61-revisited-1965"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Bob Dylan - Highway 61 Revisited spartiti",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/4028853569-bob-dylan-highway-61-revisited-spartiti"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Bob Dylan - Highway 61 Revisited (LP)",
+     "precio": 19.0,
+     "link": "https://www.vinted.es/items/9857030783-bob-dylan-highway-61-revisited-lp"
     }
    ]
   },
@@ -227,10 +342,22 @@
      "link": "https://www.discogs.com/sell/release/531009?sort=price%2Casc"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo Cat Stevens - Greatest Hits",
-     "precio": 15.0,
-     "link": "https://es.wallapop.com/item/vinilo-cat-stevens-greatest-hits-1339027587"
+     "web": "Vinted",
+     "titulo": "Cat Stevens, Greatest Hits. Lp 12\" . 1975.",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/7530927704-cat-stevens-greatest-hits-lp-12-1975"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Greatest Hits, Cat Stevens 1975",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/9470559822-greatest-hits-cat-stevens-1975"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Cat Stevens. Greatest Hits",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/10491291490-cat-stevens-greatest-hits"
     }
    ]
   },
@@ -244,6 +371,62 @@
      "titulo": "Cat Stevens - Tea For The Tillerman (Germany · 1970) · 16 en venta · con envío estimado ≈ 16 €",
      "precio": 3.8,
      "link": "https://www.discogs.com/sell/release/4081215?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Disco 33 giri Cat Stevens Tea for the Tillerman",
+     "precio": 11.9,
+     "link": "https://www.vinted.es/items/10471648628-disco-33-giri-cat-stevens-tea-for-the-tillerman"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile 33 giri Cat Stevens - Tea For The Tillerman",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/11097511492-vinile-33-giri-cat-stevens-tea-for-the-tillerman"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Tea for the Tillerman - Cat Stevens",
+     "precio": 14.0,
+     "link": "https://www.vinted.es/items/11228436880-vinilo-tea-for-the-tillerman-cat-stevens"
+    }
+   ]
+  },
+  {
+   "artista": "Charlie Parker",
+   "disco": "With Strings",
+   "max_precio": 18,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Charlie Parker With Strings / The Charlie Parker All Stars - A Charlie Parker Memorial LP",
+     "precio": 8.0,
+     "link": "https://www.vinted.es/items/7394612593-charlie-parker-with-strings-the-charlie-parker-all-stars-a-charlie-parker-memorial-lp"
+    }
+   ]
+  },
+  {
+   "artista": "Chet Baker",
+   "disco": "Chet Baker Sings",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Chet Baker Sings Vinil",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11351817992-chet-baker-sings-vinil"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Chet Baker sings It could happen to you",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10259066506-vinile-chet-baker-sings-it-could-happen-to-you"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Chet Baker | Sings",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/10704273848-chet-baker-sings"
     }
    ]
   },
@@ -253,10 +436,28 @@
    "max_precio": 28,
    "ofertas": [
     {
+     "web": "Vinted",
+     "titulo": "Coldplay A Rush of blood to the head",
+     "precio": 6.0,
+     "link": "https://www.vinted.es/items/7801049820-coldplay-a-rush-of-blood-to-the-head"
+    },
+    {
      "web": "Discogs",
      "titulo": "Coldplay - A Rush Of Blood To The Head (Europe · 2002) · 24 en venta · con envío estimado ≈ 28 €",
      "precio": 15.65,
      "link": "https://www.discogs.com/sell/release/703741?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Coldplay - A Rush Of Blood To The Head (LP, Clear Ecorecord)",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/10381375466-coldplay-a-rush-of-blood-to-the-head-lp-clear-ecorecord"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "A Rush Of Blood To The Head | Vinile Coldplay",
+     "precio": 28.0,
+     "link": "https://www.vinted.es/items/11350037650-a-rush-of-blood-to-the-head-vinile-coldplay"
     }
    ]
   },
@@ -270,6 +471,24 @@
      "titulo": "Creedence Clearwater Revival - Cosmo's Factory (US · 1970) · 57 en venta · con envío estimado ≈ 13 €",
      "precio": 0.93,
      "link": "https://www.discogs.com/sell/release/6886986?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Creedence Clearwater Revival - Cosmo's Factory - Lp",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/10777321980-creedence-clearwater-revival-cosmos-factory-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lp vinile album Creedence Clearwater Revival Cosmo's Factory\n\nUsato",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/5830270809-lp-vinile-album-creedence-clearwater-revival-cosmos-factory-usato"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Creedence Clearwater Revival Cosmo's Factory Lp 🇪🇸 1976",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/10532837513-creedence-clearwater-revival-cosmos-factory-lp-1976"
     }
    ]
   },
@@ -283,6 +502,31 @@
      "titulo": "Derek And The Dominos* - Layla And Other Assorted Love Songs (US) · 4 en venta · con envío estimado ≈ 28 €",
      "precio": 15.98,
      "link": "https://www.discogs.com/sell/release/4527568?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Dire Straits",
+   "disco": "Making Movies",
+   "max_precio": 16,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Copertina album vinile Dire Straits - Making movies",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/8280871094-copertina-album-vinile-dire-straits-making-movies"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Making Movies Dire straits",
+     "precio": 12.2,
+     "link": "https://www.vinted.es/items/10228912920-making-movies-dire-straits"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Dire Straits – Making Movies. Disque vinyl 33t",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10941985481-dire-straits-making-movies-disque-vinyl-33t"
     }
    ]
   },
@@ -314,6 +558,31 @@
   },
   {
    "artista": "Ella Fitzgerald",
+   "disco": "Ella and Louis",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "33 giri Ella Fitzgerald And Louis Armstrong - Porgy & Bess vinile",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/7636272854-33-giri-ella-fitzgerald-and-louis-armstrong-porgy-bess-vinile"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Ella Fitzgerald and Louis Armstrong Complete Decca Duets",
+     "precio": 14.0,
+     "link": "https://www.vinted.es/items/8492515692-ella-fitzgerald-and-louis-armstrong-complete-decca-duets"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Doppio LP - Ella Fitzgerald & Louis Armstrong - Porgy and Bess (Verve Records)",
+     "precio": 16.0,
+     "link": "https://www.vinted.es/items/11035093036-vinile-doppio-lp-ella-fitzgerald-louis-armstrong-porgy-and-bess-verve-records"
+    }
+   ]
+  },
+  {
+   "artista": "Ella Fitzgerald",
    "disco": "Sings the Cole Porter Song Book",
    "max_precio": 32,
    "ofertas": [
@@ -337,10 +606,22 @@
      "link": "https://www.discogs.com/sell/release/732881?sort=price%2Casc"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo Eric Clapton - Slowhand",
-     "precio": 14.0,
-     "link": "https://es.wallapop.com/item/vinilo-eric-clapton-slowhand-1339002720"
+     "web": "Vinted",
+     "titulo": "Eric Clapton, Slowhand",
+     "precio": 8.9,
+     "link": "https://www.vinted.es/items/6048193483-eric-clapton-slowhand"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Eric Clapton Slowhand ",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/2285140256-eric-clapton-slowhand"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Eric Clapton \"Slowhand\" LP",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/8142449934-eric-clapton-slowhand-lp"
     }
    ]
   },
@@ -364,9 +645,15 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Etta James - At Last! (Europe · 2025) · 13 en venta · con envío estimado ≈ 28 €",
+     "titulo": "Etta James - At Last! (Europe · 2025) · 12 en venta · con envío estimado ≈ 28 €",
      "precio": 16.0,
      "link": "https://www.discogs.com/sell/release/35548990?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Etta james vinilo at last",
+     "precio": 17.0,
+     "link": "https://www.vinted.es/items/11258675629-etta-james-vinilo-at-last"
     }
    ]
   },
@@ -382,10 +669,22 @@
      "link": "https://www.discogs.com/sell/release/3797628?sort=price%2Casc"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo LP Genesis Live",
-     "precio": 10.0,
-     "link": "https://es.wallapop.com/item/vinilo-lp-genesis-live-1338898481"
+     "web": "Vinted",
+     "titulo": "Génesis. Mama",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/11302470700-genesis-mama"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Genesis - Invisible Touch / Riccardo Cocciante - L'onda",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/11297897822-genesis-invisible-touch-riccardo-cocciante-londa"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lp de Genesis. Historia de la musica Rock. 1981.",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/11341529418-lp-de-genesis-historia-de-la-musica-rock-1981"
     }
    ]
   },
@@ -395,10 +694,28 @@
    "max_precio": 22,
    "ofertas": [
     {
+     "web": "Vinted",
+     "titulo": "Vinile Genesis - Invisible Touch",
+     "precio": 2.8,
+     "link": "https://www.vinted.es/items/8022218314-vinile-genesis-invisible-touch"
+    },
+    {
      "web": "Discogs",
      "titulo": "Genesis - Invisible Touch (UK · 1986) · 64 en venta · con envío estimado ≈ 15 €",
      "precio": 2.87,
      "link": "https://www.discogs.com/sell/release/3567515?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Genesis - invisible touch",
+     "precio": 3.8,
+     "link": "https://www.vinted.es/items/10765609047-genesis-invisible-touch"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Genesis - Invisible Touch / Riccardo Cocciante - L'onda",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/11297897822-genesis-invisible-touch-riccardo-cocciante-londa"
     }
    ]
   },
@@ -408,10 +725,28 @@
    "max_precio": 28,
    "ofertas": [
     {
+     "web": "Vinted",
+     "titulo": "Genesis selling England by the pound",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/8441836603-genesis-selling-england-by-the-pound"
+    },
+    {
      "web": "Discogs",
      "titulo": "Genesis - Selling England By The Pound (Portugal · 1975) · 14 en venta · con envío estimado ≈ 17 €",
      "precio": 5.0,
      "link": "https://www.discogs.com/sell/release/5282926?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Genesis Selling England by the Pound",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/10461971017-vinilo-genesis-selling-england-by-the-pound"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo selling england by the pound Genesis",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11160826673-vinilo-selling-england-by-the-pound-genesis"
     }
    ]
   },
@@ -425,6 +760,37 @@
      "titulo": "Genesis - The Lamb Lies Down On Broadway (Germany · 1974) · 88 en venta · con envío estimado ≈ 19 €",
      "precio": 7.0,
      "link": "https://www.discogs.com/sell/release/7055628?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Genesis - The Lamb Lies down on Broadway",
+     "precio": 14.99,
+     "link": "https://www.vinted.es/items/4868209175-genesis-the-lamb-lies-down-on-broadway"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Genesis - The Lamb Lies Down on Broadway",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10423285707-genesis-the-lamb-lies-down-on-broadway"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lo Génesis - The Lamb Lies Down on Broadway",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10395728943-lo-genesis-the-lamb-lies-down-on-broadway"
+    }
+   ]
+  },
+  {
+   "artista": "Ginebras",
+   "disco": "¿Quién es Billie Max?",
+   "max_precio": 26,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Ginebras 'Quién es Billie Max' Vinilo",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/10761120219-ginebras-quien-es-billie-max-vinilo"
     }
    ]
   },
@@ -434,16 +800,22 @@
    "max_precio": 28,
    "ofertas": [
     {
-     "web": "Wallapop",
+     "web": "Vinted",
      "titulo": "Vinilo Guns N' Roses - Appetite for Destruction",
      "precio": 25.0,
-     "link": "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1339076594"
+     "link": "https://www.vinted.es/items/11352354633-vinilo-guns-n-roses-appetite-for-destruction"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo Guns N' Roses - Appetite for Destruction",
+     "web": "Vinted",
+     "titulo": "Vinilo Guns N' Roses - Appetite for Destruction LP",
      "precio": 25.0,
-     "link": "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1339017883"
+     "link": "https://www.vinted.es/items/11350853318-vinilo-guns-n-roses-appetite-for-destruction-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Guns n' roses \"appetite for destruction\" disco in vinile",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/11293475869-guns-n-roses-appetite-for-destruction-disco-in-vinile"
     }
    ]
   },
@@ -470,6 +842,24 @@
      "titulo": "Jackie Wilson - 20 Greatest Hits (Belgium · 1985) · 132 en venta · con envío estimado ≈ 13 €",
      "precio": 0.9,
      "link": "https://www.discogs.com/sell/release/929307?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Jackie Wilson 20 Greatest Hits LP 33 Rpm 1985 BR Music Belgium",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/9563372023-jackie-wilson-20-greatest-hits-lp-33-rpm-1985-br-music-belgium"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "LP Album / Jackie Wilson – 20 Greatest Hits / Soul, Rock & Roll, Rhythm & Blues, 50s",
+     "precio": 9.99,
+     "link": "https://www.vinted.es/items/9883858031-lp-album-jackie-wilson-20-greatest-hits-soul-rock-roll-rhythm-blues-50s"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Jackie Wilson - 20 Greatest Hits",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/11349175613-jackie-wilson-20-greatest-hits"
     }
    ]
   },
@@ -483,6 +873,12 @@
      "titulo": "Jackie Wilson - Higher and Higher (US · 1967) · 2 en venta · con envío estimado ≈ 20 €",
      "precio": 7.95,
      "link": "https://www.discogs.com/sell/release/21183733?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "LP Soul: Jackie Wilson - Higher And Higher (Canadian Press, Hear)",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/6189259479-lp-soul-jackie-wilson-higher-and-higher-canadian-press-hear"
     }
    ]
   },
@@ -496,6 +892,24 @@
      "titulo": "James Brown - Live At The Apollo  (Germany · 1970) · 26 en venta · con envío estimado ≈ 18 €",
      "precio": 6.06,
      "link": "https://www.discogs.com/sell/release/2939380?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "James Brown: Live At The Apollo",
+     "precio": 14.0,
+     "link": "https://www.vinted.es/items/6275513905-james-brown-live-at-the-apollo"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "James Brown Live at the Apollo vinile",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10736948867-james-brown-live-at-the-apollo-vinile"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "James Brown - Live at the Apollo",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10320599618-james-brown-live-at-the-apollo"
     }
    ]
   },
@@ -505,10 +919,28 @@
    "max_precio": 32,
    "ofertas": [
     {
+     "web": "Vinted",
+     "titulo": "Vinile James Brown \"Get Up\" (I feel like a sex machine)",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/10390355247-vinile-james-brown-get-up-i-feel-like-a-sex-machine"
+    },
+    {
      "web": "Discogs",
      "titulo": "James Brown - Sex Machine (US · 1970) · 24 en venta · con envío estimado ≈ 16 €",
      "precio": 3.76,
      "link": "https://www.discogs.com/sell/release/433611?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "James Brown A Sex Machine Parts 1 & 2",
+     "precio": 5.5,
+     "link": "https://www.vinted.es/items/1606315910-james-brown-a-sex-machine-parts-1-2"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Sex Machine - James Brown LP Polydor España",
+     "precio": 8.0,
+     "link": "https://www.vinted.es/items/11148047405-sex-machine-james-brown-lp-polydor-espana"
     }
    ]
   },
@@ -517,6 +949,18 @@
    "disco": "The Payback",
    "max_precio": 34,
    "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "JB - The Payback",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/8449620683-jb-the-payback"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinyl James Brown - The Payback Mix",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/11135497099-vinyl-james-brown-the-payback-mix"
+    },
     {
      "web": "Discogs",
      "titulo": "James Brown - The Payback (US · 1973) · 17 en venta · con envío estimado ≈ 29 €",
@@ -535,6 +979,24 @@
      "titulo": "Big Brother & The Holding Company / Janis Joplin = ジャニス・ジョプリン*, ビッグ・ブラザーとホールディング・カンパニー* - Cheap Thrills = チ―プ・スリル (Japan · 1974) · 40 en venta · con envío estimado ≈ 17 €",
      "precio": 5.2,
      "link": "https://www.discogs.com/sell/release/6819143?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Big Brother & The Holding Company - Cheap Thrills - Janis Joplin Vinyl LP",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/8825156781-big-brother-the-holding-company-cheap-thrills-janis-joplin-vinyl-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo LP Janis Joplin Big Brother Cheap Thrills - Edición Española CBS Rock 23",
+     "precio": 16.0,
+     "link": "https://www.vinted.es/items/10899333977-vinilo-lp-janis-joplin-big-brother-cheap-thrills-edicion-espanola-cbs-rock-23"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Disco Cheap Thrills, Janis Joplin",
+     "precio": 16.5,
+     "link": "https://www.vinted.es/items/11127159619-disco-cheap-thrills-janis-joplin"
     }
    ]
   },
@@ -548,6 +1010,24 @@
      "titulo": "Janis Joplin - Pearl (Europe · 1971) · 11 en venta · con envío estimado ≈ 14 €",
      "precio": 2.0,
      "link": "https://www.discogs.com/sell/release/26790650?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Janis Joplin “Pearl”",
+     "precio": 11.99,
+     "link": "https://www.vinted.es/items/4744876315-vinile-janis-joplin-pearl"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Janis Joplin - Pearl   33rpm",
+     "precio": 17.0,
+     "link": "https://www.vinted.es/items/11069896059-janis-joplin-pearl-33rpm"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile 33 giri Janis Joplin - Pearl",
+     "precio": 17.0,
+     "link": "https://www.vinted.es/items/10879482214-vinile-33-giri-janis-joplin-pearl"
     }
    ]
   },
@@ -574,6 +1054,25 @@
      "titulo": "Jerry Lee Lewis - Original Golden Hits Volume III (US · 1971) · 49 en venta · con envío estimado ≈ 13 €",
      "precio": 0.74,
      "link": "https://www.discogs.com/sell/release/1070051?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Jerry Lee Lewis – Original Golden Hits Volume III (LP, Bellaphon/Sun)",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/9497210007-jerry-lee-lewis-original-golden-hits-volume-iii-lp-bellaphonsun"
+    }
+   ]
+  },
+  {
+   "artista": "John Coltrane",
+   "disco": "A Love Supreme",
+   "max_precio": 20,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "John Coltrane A Love Supreme (mini LP edición japonesa K2 20bit)",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/10674019880-john-coltrane-a-love-supreme-mini-lp-edicion-japonesa-k2-20bit"
     }
    ]
   },
@@ -587,6 +1086,12 @@
      "titulo": "Johnny Cash - At Folsom Prison (US · 1968) · 28 en venta · con envío estimado ≈ 20 €",
      "precio": 8.46,
      "link": "https://www.discogs.com/sell/release/8337928?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Johnny Cash at Folsom prison vinilo",
+     "precio": 24.0,
+     "link": "https://www.vinted.es/items/10837199210-johnny-cash-at-folsom-prison-vinilo"
     }
    ]
   },
@@ -600,6 +1105,24 @@
      "titulo": "Lou Reed - Berlin (Europe · 1989) · 7 en venta · con envío estimado ≈ 18 €",
      "precio": 6.03,
      "link": "https://www.discogs.com/sell/release/9390961?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "LP Vinil Lou Reed – Berlin (Original de Época 1973)",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/10716094062-lp-vinil-lou-reed-berlin-original-de-epoca-1973"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lou Reed vinilo Berlin",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10918063545-lou-reed-vinilo-berlin"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lou Reed Berlin vinile",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/7194000885-lou-reed-berlin-vinile"
     }
    ]
   },
@@ -613,6 +1136,24 @@
      "titulo": "Lou Reed - Rock 'N' Roll Animal (Italy · 1980) · 38 en venta · con envío estimado ≈ 16 €",
      "precio": 3.5,
      "link": "https://www.discogs.com/sell/release/2728956?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lou Reed Rock N Roll Animal vinyl 1974",
+     "precio": 7.0,
+     "link": "https://www.vinted.es/items/10627812117-lou-reed-rock-n-roll-animal-vinyl-1974"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Lou Reed Rock 'N' Roll Animal LP 1980",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/9774786550-vinile-lou-reed-rock-n-roll-animal-lp-1980"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile lou reed rock n roll animal",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/7087269700-vinile-lou-reed-rock-n-roll-animal"
     }
    ]
   },
@@ -626,6 +1167,24 @@
      "titulo": "Lou Reed - Transformer (UK & Europe · 1989) · 21 en venta · con envío estimado ≈ 19 €",
      "precio": 6.58,
      "link": "https://www.discogs.com/sell/release/4601160?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile LP Lou Reed - Transformer (1974 UK RCA Victor LSP 4807) Inner Sleeve Originale",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11214718127-vinile-lp-lou-reed-transformer-1974-uk-rca-victor-lsp-4807-inner-sleeve-originale"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Lou Reed Transformer",
+     "precio": 16.0,
+     "link": "https://www.vinted.es/items/7766694374-vinilo-lou-reed-transformer"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lou Reed - Transformer",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/11341381049-lou-reed-transformer"
     }
    ]
   },
@@ -639,6 +1198,43 @@
      "titulo": "Louis Armstrong - The Hot Fives, Volume I (Europe · 1988) · 19 en venta · con envío estimado ≈ 16 €",
      "precio": 3.98,
      "link": "https://www.discogs.com/sell/release/6869093?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Louis Armstrong The Hot Fives, Volume I",
+     "precio": 7.0,
+     "link": "https://www.vinted.es/items/5057060358-louis-armstrong-the-hot-fives-volume-i"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Louis Armstrong And His Hot Five – Muskrat Ramble 1925 - 1926",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/3440604572-louis-armstrong-and-his-hot-five-muskrat-ramble-1925-1926"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Louis Armstrong And His Hot Five – Irish Black Bottom 1926 LP",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/8781942151-louis-armstrong-and-his-hot-five-irish-black-bottom-1926-lp"
+    }
+   ]
+  },
+  {
+   "artista": "Love of Lesbian",
+   "disco": "1999",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Love of Lesbian: \"1999\" (LP-Vinilo)",
+     "precio": 20.99,
+     "link": "https://www.vinted.es/items/11263296401-love-of-lesbian-1999-lp-vinilo"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Love of Lesbian – 1999 (LP)",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/11349079599-love-of-lesbian-1999-lp"
     }
    ]
   },
@@ -652,6 +1248,24 @@
      "titulo": "Madness - One Step Beyond... (Canada · 1979) · 14 en venta · con envío estimado ≈ 16 €",
      "precio": 3.62,
      "link": "https://www.discogs.com/sell/release/925891?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Madness One Step By Beyond vinile 33 giri prima stampa italia 1980",
+     "precio": 9.0,
+     "link": "https://www.vinted.es/items/11344399664-madness-one-step-by-beyond-vinile-33-giri-prima-stampa-italia-1980"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Madness - My Girl / One Step Beyond",
+     "precio": 17.0,
+     "link": "https://www.vinted.es/items/2615189911-madness-my-girl-one-step-beyond"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Madness - One Step Beyond (LP vinile 1979 Stiff Records ska 2-tone anni '80",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/11347490170-madness-one-step-beyond-lp-vinile-1979-stiff-records-ska-2-tone-anni-80"
     }
    ]
   },
@@ -665,6 +1279,24 @@
      "titulo": "Marvin Gaye - Let's Get It On (Germany · 1973) · 14 en venta · con envío estimado ≈ 24 €",
      "precio": 12.0,
      "link": "https://www.discogs.com/sell/release/1832034?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Marvin Gaye - Let's Get It On. Disco Vinilo. Estado. Vg / No Cover. 1973",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/3839072395-marvin-gaye-lets-get-it-on-disco-vinilo-estado-vg-no-cover-1973"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Marvin Gaye / Let's get in on (Russia 2008)",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/7908019665-marvin-gaye-lets-get-in-on-russia-2008"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Marvin Gaye - Let's Get It On Live",
+     "precio": 30.0,
+     "link": "https://www.vinted.es/items/10877605376-vinilo-marvin-gaye-lets-get-it-on-live"
     }
    ]
   },
@@ -678,6 +1310,24 @@
      "titulo": "Marvin Gaye - What's Going On (US · 1984) · 4 en venta · con envío estimado ≈ 29 €",
      "precio": 16.92,
      "link": "https://www.discogs.com/sell/release/25069909?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Marvin Gaye - What's Going On",
+     "precio": 27.0,
+     "link": "https://www.vinted.es/items/10884582284-vinilo-marvin-gaye-whats-going-on"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Marvin gaye - what's going on live",
+     "precio": 28.0,
+     "link": "https://www.vinted.es/items/8175766337-vinile-marvin-gaye-whats-going-on-live"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Marvin Gaye - What's Going On vinyl LP",
+     "precio": 30.0,
+     "link": "https://www.vinted.es/items/10902815384-marvin-gaye-whats-going-on-vinyl-lp"
     }
    ]
   },
@@ -691,6 +1341,12 @@
      "titulo": "Men At Work - Business As Usual (Canada · 1982) · 34 en venta · con envío estimado ≈ 13 €",
      "precio": 0.65,
      "link": "https://www.discogs.com/sell/release/1017626?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Men At Work- \"Business as usual\"",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/10716405237-men-at-work-business-as-usual"
     }
    ]
   },
@@ -701,9 +1357,46 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Men At Work - Cargo (US · 1983) · 80 en venta · con envío estimado ≈ 14 €",
+     "titulo": "Men At Work - Cargo (US · 1983) · 81 en venta · con envío estimado ≈ 14 €",
      "precio": 1.78,
      "link": "https://www.discogs.com/sell/release/7992091?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Cargo. Men at work",
+     "precio": 6.95,
+     "link": "https://www.vinted.es/items/6696367306-cargo-men-at-work"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Men at work Cargo cbs 1982",
+     "precio": 7.0,
+     "link": "https://www.vinted.es/items/11175920655-vinile-men-at-work-cargo-cbs-1982"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Men at Work - Cargo",
+     "precio": 8.0,
+     "link": "https://www.vinted.es/items/10641695347-vinilo-men-at-work-cargo"
+    }
+   ]
+  },
+  {
+   "artista": "Miles Davis",
+   "disco": "Kind of Blue",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Miles Davis y Kind of Blue la creación de una obra maestra Ashley Kahn",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/9081710861-miles-davis-y-kind-of-blue-la-creacion-de-una-obra-maestra-ashley-kahn"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Miles Davis – Kind of Blue (LP)",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/11345702523-miles-davis-kind-of-blue-lp"
     }
    ]
   },
@@ -717,6 +1410,24 @@
      "titulo": "Mink DeVille - Coup De Grâce (Europe · 1981) · 203 en venta · con envío estimado ≈ 13 €",
      "precio": 0.95,
      "link": "https://www.discogs.com/sell/release/1835188?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Mink DeVille - Coup De Grâce - LP 1981 Heartland Rock Blue-Eyed Soul",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/10302343240-mink-deville-coup-de-grace-lp-1981-heartland-rock-blue-eyed-soul"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "LP -Mink DeVille-Coup de grâce",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/9278124828-lp-mink-deville-coup-de-grace"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Mink deville coup de grace.",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/7798780462-mink-deville-coup-de-grace"
     }
    ]
   },
@@ -756,6 +1467,25 @@
      "titulo": "Nat \"King\" Cole* - Love Is The Thing (UK) · 9 en venta · con envío estimado ≈ 15 €",
      "precio": 3.0,
      "link": "https://www.discogs.com/sell/release/4360307?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo \"Love Is the Thing\" de Nat King Cole",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/9246201144-vinilo-love-is-the-thing-de-nat-king-cole"
+    }
+   ]
+  },
+  {
+   "artista": "Oasis",
+   "disco": "Morning Glory",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Oasis What’s the story morning glory",
+     "precio": 9.99,
+     "link": "https://www.vinted.es/items/11231955009-oasis-whats-the-story-morning-glory"
     }
    ]
   },
@@ -765,10 +1495,22 @@
    "max_precio": 24,
    "ofertas": [
     {
+     "web": "Vinted",
+     "titulo": "Vinile Percy Sledge Warm & Tender Soul",
+     "precio": 2.0,
+     "link": "https://www.vinted.es/items/9314191486-vinile-percy-sledge-warm-tender-soul"
+    },
+    {
      "web": "Discogs",
      "titulo": "Percy Sledge - Warm & Tender Soul (Germany · 1967) · 12 en venta · con envío estimado ≈ 15 €",
      "precio": 3.0,
      "link": "https://www.discogs.com/sell/release/3733920?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "LP 3 Percy Sledge Warm & Tender Soul",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/10984563236-lp-3-percy-sledge-warm-tender-soul"
     }
    ]
   },
@@ -782,6 +1524,24 @@
      "titulo": "Percy Sledge - When A Man Loves A Woman (Netherlands · 1970) · 23 en venta · con envío estimado ≈ 13 €",
      "precio": 1.0,
      "link": "https://www.discogs.com/sell/release/1378857?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Percy Sledge – Warm And Tender Love / When a Man Loves a Woman",
+     "precio": 2.0,
+     "link": "https://www.vinted.es/items/8511607680-vinile-percy-sledge-warm-and-tender-love-when-a-man-loves-a-woman"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "When a man loves a woman - Percy Sledge",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/10983853075-when-a-man-loves-a-woman-percy-sledge"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Percy sledge - when a man loves a woman",
+     "precio": 3.1,
+     "link": "https://www.vinted.es/items/11263870227-percy-sledge-when-a-man-loves-a-woman"
     }
    ]
   },
@@ -804,10 +1564,28 @@
    "max_precio": 24,
    "ofertas": [
     {
+     "web": "Vinted",
+     "titulo": "Phil Collins - Face Value",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/3573359426-phil-collins-face-value"
+    },
+    {
      "web": "Discogs",
      "titulo": "Phil Collins - Face Value (Greece · 1981) · 5 en venta · con envío estimado ≈ 16 €",
      "precio": 4.22,
      "link": "https://www.discogs.com/sell/release/8361128?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Phil Collins Face value",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/1541865882-vinile-phil-collins-face-value"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Phil Collins  Genesis face value spartito musicale sheet music Warner Bros publications",
+     "precio": 14.99,
+     "link": "https://www.vinted.es/items/9476940182-phil-collins-genesis-face-value-spartito-musicale-sheet-music-warner-bros-publications"
     }
    ]
   },
@@ -821,6 +1599,49 @@
      "titulo": "Phil Collins - No Jacket Required (UK · 1985) · 105 en venta · con envío estimado ≈ 14 €",
      "precio": 1.81,
      "link": "https://www.discogs.com/sell/release/3727910?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Phil Collins, No jacket required",
+     "precio": 6.0,
+     "link": "https://www.vinted.es/items/1821216472-phil-collins-no-jacket-required"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Disco vinil  Phil Collins, \"No Jacket Required\".",
+     "precio": 7.0,
+     "link": "https://www.vinted.es/items/7881612063-disco-vinil-phil-collins-no-jacket-required"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Phil Collins No jacket required",
+     "precio": 9.0,
+     "link": "https://www.vinted.es/items/10841558027-phil-collins-no-jacket-required"
+    }
+   ]
+  },
+  {
+   "artista": "Pixies",
+   "disco": "Doolittle",
+   "max_precio": 28,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Pixies - Doolittle LP (no sleeve)",
+     "precio": 19.9,
+     "link": "https://www.vinted.es/items/11236091066-pixies-doolittle-lp-no-sleeve"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Doolittle lp Pixies",
+     "precio": 25.99,
+     "link": "https://www.vinted.es/items/8027989033-doolittle-lp-pixies"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Pixies - Doolittle LP",
+     "precio": 27.0,
+     "link": "https://www.vinted.es/items/10745852316-pixies-doolittle-lp"
     }
    ]
   },
@@ -847,6 +1668,24 @@
      "titulo": "Queen - A Night At The Opera (Yugoslavia · 1976) · 13 en venta · con envío estimado ≈ 16 €",
      "precio": 3.9,
      "link": "https://www.discogs.com/sell/release/2036783?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Inner Sleeve Originale Vinile LP – Queen \"A Night At The Opera\" (1975)",
+     "precio": 4.99,
+     "link": "https://www.vinted.es/items/11018174580-inner-sleeve-originale-vinile-lp-queen-a-night-at-the-opera-1975"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Busta interna - Queen - A night at the opera",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/10574227030-busta-interna-queen-a-night-at-the-opera"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Folleto Queen A Night at the Opera",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10036476139-folleto-queen-a-night-at-the-opera"
     }
    ]
   },
@@ -860,6 +1699,12 @@
      "titulo": "Queen - Greatest Hits (US · 1981) · 6 en venta · con envío estimado ≈ 17 €",
      "precio": 5.0,
      "link": "https://www.discogs.com/sell/release/4887516?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Fundas Interiores Originales Queen – Greatest Hits II (Edición España 1991) Parlophone",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10623525749-fundas-interiores-originales-queen-greatest-hits-ii-edicion-espana-1991-parlophone"
     }
    ]
   },
@@ -882,10 +1727,47 @@
    "max_precio": 35,
    "ofertas": [
     {
+     "web": "Vinted",
+     "titulo": "Radiohead ok computer",
+     "precio": 9.99,
+     "link": "https://www.vinted.es/items/11352817390-radiohead-ok-computer"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Radiohead – Ok Computer - Cover",
+     "precio": 9.99,
+     "link": "https://www.vinted.es/items/10501883108-radiohead-ok-computer-cover"
+    },
+    {
      "web": "Discogs",
      "titulo": "Radiohead - OK Computer (Europe · 2021) · 84 en venta · con envío estimado ≈ 34 €",
      "precio": 22.0,
      "link": "https://www.discogs.com/sell/release/23723198?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile radiohead- ok computer",
+     "precio": 30.0,
+     "link": "https://www.vinted.es/items/11255397626-vinile-radiohead-ok-computer"
+    }
+   ]
+  },
+  {
+   "artista": "Rancid",
+   "disco": "And Out Come the Wolves",
+   "max_precio": 30,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Rancid And Out Come The Wolves LP",
+     "precio": 27.0,
+     "link": "https://www.vinted.es/items/11355905013-rancid-and-out-come-the-wolves-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Rancid And out come the wolves Vinyl LP 12\" punk Usa ruby soho time bomb",
+     "precio": 29.99,
+     "link": "https://www.vinted.es/items/11297585251-rancid-and-out-come-the-wolves-vinyl-lp-12-punk-usa-ruby-soho-time-bomb"
     }
    ]
   },
@@ -894,6 +1776,12 @@
    "disco": "Crying",
    "max_precio": 26,
    "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Roy Orbison - Crying / Candy Man",
+     "precio": 2.0,
+     "link": "https://www.vinted.es/items/11216139688-roy-orbison-crying-candy-man"
+    },
     {
      "web": "Discogs",
      "titulo": "Roy Orbison - Crying (UK) · 2 en venta · con envío estimado ≈ 16 €",
@@ -912,6 +1800,24 @@
      "titulo": "Roy Orbison - The All-Time Greatest Hits Of (Europe) · 153 en venta · con envío estimado ≈ 13 €",
      "precio": 1.27,
      "link": "https://www.discogs.com/sell/release/497384?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Disco de Roy Orbison (The All-Time greatest hits)",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/4130684397-disco-de-roy-orbison-the-all-time-greatest-hits"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Roy orbison - the all-time greatest hits of lp vinyl",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/4270277802-roy-orbison-the-all-time-greatest-hits-of-lp-vinyl"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vintage dubbel-lp – Roy Orbison – The All-Time Greatest Hits",
+     "precio": 6.0,
+     "link": "https://www.vinted.es/items/10446954661-vintage-dubbel-lp-roy-orbison-the-all-time-greatest-hits"
     }
    ]
   },
@@ -942,6 +1848,19 @@
    ]
   },
   {
+   "artista": "Sam Cooke",
+   "disco": "Portrait of a Legend",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Sam Cooke Portrait Of A Legend",
+     "precio": 31.5,
+     "link": "https://www.vinted.es/items/3270097618-vinile-sam-cooke-portrait-of-a-legend"
+    }
+   ]
+  },
+  {
    "artista": "Sidney Bechet",
    "disco": "Petite Fleur",
    "max_precio": 15,
@@ -951,6 +1870,24 @@
      "titulo": "Sidney Bechet - Petite Fleur (Netherlands) · 28 en venta · con envío estimado ≈ 13 €",
      "precio": 1.0,
      "link": "https://www.discogs.com/sell/release/2861055?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lp petite fleur (Sidney bechet)",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/5548739893-lp-petite-fleur-sidney-bechet"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Sidney Bechet: Petite Fleur / Dans Les Reus D’Antibes",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/6099038102-sidney-bechet-petite-fleur-dans-les-reus-dantibes"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Sidney Bechet petite Fleur",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/9781282917-vinile-sidney-bechet-petite-fleur"
     }
    ]
   },
@@ -964,6 +1901,24 @@
      "titulo": "Sinéad O'Connor - I Do Not Want What I Haven't Got (Italy · 1990) · 50 en venta · con envío estimado ≈ 17 €",
      "precio": 5.0,
      "link": "https://www.discogs.com/sell/release/1527216?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Sinéad O'Connor – I Do Not Want What I Haven't Got (1990, Prima Stampa Italiana)",
+     "precio": 14.0,
+     "link": "https://www.vinted.es/items/10627292617-vinile-sinead-oconnor-i-do-not-want-what-i-havent-got-1990-prima-stampa-italiana"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Sinead O'Connor -  I do not want what i haven't got",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/6035869262-sinead-oconnor-i-do-not-want-what-i-havent-got"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Sinéad O'Connor i do not want what i haven't got",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/11238741348-sinead-oconnor-i-do-not-want-what-i-havent-got"
     }
    ]
   },
@@ -990,6 +1945,12 @@
      "titulo": "Solomon Burke - Rock 'N Soul (US · 1964) · 3 en venta · con envío estimado ≈ 20 €",
      "precio": 8.46,
      "link": "https://www.discogs.com/sell/release/3884271?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Solomon Burke \" king of rock n soul \" vinile 33 giri",
+     "precio": 27.0,
+     "link": "https://www.vinted.es/items/10771207797-solomon-burke-king-of-rock-n-soul-vinile-33-giri"
     }
    ]
   },
@@ -1003,6 +1964,24 @@
      "titulo": "Status Quo - 12 Gold Bars (UK · 1980) · 178 en venta · con envío estimado ≈ 13 €",
      "precio": 0.83,
      "link": "https://www.discogs.com/sell/release/2100542?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile lp Status Quo \"12 gold bars\"",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/9971292331-vinile-lp-status-quo-12-gold-bars"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Status Quo “12 Gold Bars” LP",
+     "precio": 7.5,
+     "link": "https://www.vinted.es/items/11000019325-status-quo-12-gold-bars-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Status quo - \" 12 Gold bars Vol. II.",
+     "precio": 7.5,
+     "link": "https://www.vinted.es/items/8498340878-status-quo-12-gold-bars-vol-ii"
     }
    ]
   },
@@ -1016,6 +1995,24 @@
      "titulo": "Status Quo - Piledriver (UK · 1973) · 17 en venta · con envío estimado ≈ 13 €",
      "precio": 1.44,
      "link": "https://www.discogs.com/sell/release/6420087?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Status Quo - Piledriver vinyl",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/10738408456-status-quo-piledriver-vinyl"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Status Quo - Piledriver",
+     "precio": 9.0,
+     "link": "https://www.vinted.es/items/9663886670-status-quo-piledriver"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Status Quo Piledriver",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/4473264315-status-quo-piledriver"
     }
    ]
   },
@@ -1044,10 +2041,22 @@
      "link": "https://www.discogs.com/sell/release/13541812?sort=price%2Casc"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo Sting - The Dream of the Blue Turtles",
-     "precio": 20.0,
-     "link": "https://es.wallapop.com/item/vinilo-sting-the-dream-of-the-blue-turtles-1339003890"
+     "web": "Vinted",
+     "titulo": "Sting – The Dream of the Blue Turtles (1985, Vinile LP,",
+     "precio": 8.0,
+     "link": "https://www.vinted.es/items/10839169439-sting-the-dream-of-the-blue-turtles-1985-vinile-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Sting - The Dream of the Blue turtles",
+     "precio": 8.0,
+     "link": "https://www.vinted.es/items/9068820973-vinile-sting-the-dream-of-the-blue-turtles"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Disco de vinil Sting – The Dream Of The Blue Turtles",
+     "precio": 8.0,
+     "link": "https://www.vinted.es/items/11001571265-disco-de-vinil-sting-the-dream-of-the-blue-turtles"
     }
    ]
   },
@@ -1061,6 +2070,24 @@
      "titulo": "Texas - Southside (Spain · 1989) · 35 en venta · con envío estimado ≈ 14 €",
      "precio": 2.0,
      "link": "https://www.discogs.com/sell/release/1949016?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Texas 'Southside'",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/7326943422-texas-southside"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Texas – Southside (Vinilo LP 1989 Ed. Española)",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/9854973713-texas-southside-vinilo-lp-1989-ed-espanola"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo LP Texas, 'Southside'",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11175739919-vinilo-lp-texas-southside"
     }
    ]
   },
@@ -1074,6 +2101,24 @@
      "titulo": "The Alan Parsons Project - Eye In The Sky (Spain · 1982) · 4 en venta · con envío estimado ≈ 14 €",
      "precio": 2.5,
      "link": "https://www.discogs.com/sell/release/962269?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Eye in the Sky The Alan Parsons Project LP 33 giri vinile",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11036143106-eye-in-the-sky-the-alan-parsons-project-lp-33-giri-vinile"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Alan Parsons Project - Eye in the Sky 🇪🇸 1982",
+     "precio": 19.9,
+     "link": "https://www.vinted.es/items/11009015965-the-alan-parsons-project-eye-in-the-sky-1982"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Alan Parsons Project - Eye in the Sky (LP vinile 1982 - 1ª stampa italiana arista)",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/11211607692-the-alan-parsons-project-eye-in-the-sky-lp-vinile-1982-1a-stampa-italiana-arista"
     }
    ]
   },
@@ -1087,6 +2132,24 @@
      "titulo": "The Alan Parsons Project - The Turn Of A Friendly Card (Spain · 1980) · 10 en venta · con envío estimado ≈ 13 €",
      "precio": 0.77,
      "link": "https://www.discogs.com/sell/release/1579527?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Alan Parsons Project \"The Turn of a Friendly Card\" (1980)",
+     "precio": 6.0,
+     "link": "https://www.vinted.es/items/6302326988-the-alan-parsons-project-the-turn-of-a-friendly-card-1980"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Alan Parsons Project - the turn of a friendly card",
+     "precio": 7.0,
+     "link": "https://www.vinted.es/items/11226196026-the-alan-parsons-project-the-turn-of-a-friendly-card"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo The Alan Parsons Project \"The turn of a friendly card\"",
+     "precio": 7.0,
+     "link": "https://www.vinted.es/items/11219404557-vinilo-the-alan-parsons-project-the-turn-of-a-friendly-card"
     }
    ]
   },
@@ -1100,6 +2163,24 @@
      "titulo": "The Band - Music From Big Pink (US · 1968) · 20 en venta · con envío estimado ≈ 15 €",
      "precio": 3.29,
      "link": "https://www.discogs.com/sell/release/7555253?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Band Music From Big Pink LP 2017 Gatefold edición US",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10719541632-the-band-music-from-big-pink-lp-2017-gatefold-edicion-us"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Band - Music From Big Pink - Blues In Vinile",
+     "precio": 19.0,
+     "link": "https://www.vinted.es/items/8157610245-the-band-music-from-big-pink-blues-in-vinile"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Lp The Band - Music From Big Pink",
+     "precio": 19.99,
+     "link": "https://www.vinted.es/items/8930474263-lp-the-band-music-from-big-pink"
     }
    ]
   },
@@ -1113,6 +2194,12 @@
      "titulo": "The Band - The Band (US · 1969) · 6 en venta · con envío estimado ≈ 19 €",
      "precio": 7.47,
      "link": "https://www.discogs.com/sell/release/29814175?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Band - The Last Waltz",
+     "precio": 19.0,
+     "link": "https://www.vinted.es/items/11350348349-the-band-the-last-waltz"
     }
    ]
   },
@@ -1126,6 +2213,24 @@
      "titulo": "The Band - The Last Waltz (Italy · 1978) · 13 en venta · con envío estimado ≈ 20 €",
      "precio": 7.5,
      "link": "https://www.discogs.com/sell/release/12370665?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The band the last waltz",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/10617324594-the-band-the-last-waltz"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Triple album 33T The Band \"The Last Waltz",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/9555992030-triple-album-33t-the-band-the-last-waltz"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Band - The last waltz, triplo disco in vinile",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/7677736821-the-band-the-last-waltz-triplo-disco-in-vinile"
     }
    ]
   },
@@ -1139,6 +2244,24 @@
      "titulo": "The Beatles - Abbey Road (Canada · 1969) · 18 en venta · con envío estimado ≈ 16 €",
      "precio": 3.92,
      "link": "https://www.discogs.com/sell/release/3246351?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Pin Música - The Beatles / Disco Vinilo Abbey Road 1969",
+     "precio": 4.2,
+     "link": "https://www.vinted.es/items/11184718648-pin-musica-the-beatles-disco-vinilo-abbey-road-1969"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Set 2 quadri decorativi The Beatles Abbey Road e John Lennon War is Over - Idea regalo",
+     "precio": 9.0,
+     "link": "https://www.vinted.es/items/11012773447-set-2-quadri-decorativi-the-beatles-abbey-road-e-john-lennon-war-is-over-idea-regalo"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Beatles – Abbey Road Lp 🇪🇸 1969 Dark Blue Label",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/10534641669-the-beatles-abbey-road-lp-1969-dark-blue-label"
     }
    ]
   },
@@ -1152,6 +2275,24 @@
      "titulo": "The Beatles - Revolver (Canada · 1978) · 12 en venta · con envío estimado ≈ 22 €",
      "precio": 10.0,
      "link": "https://www.discogs.com/sell/release/1824261?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile The Beatles \"Revolver\"",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/10597675977-vinile-the-beatles-revolver"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile The Beatles revolver 1966",
+     "precio": 24.0,
+     "link": "https://www.vinted.es/items/8214800327-vinile-the-beatles-revolver-1966"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Revólver The Beatles Edición Española",
+     "precio": 26.0,
+     "link": "https://www.vinted.es/items/11278008694-vinilo-revolver-the-beatles-edicion-espanola"
     }
    ]
   },
@@ -1165,6 +2306,12 @@
      "titulo": "The Cure - Disintegration (Europe · 1989) · 25 en venta · con envío estimado ≈ 20 €",
      "precio": 8.0,
      "link": "https://www.discogs.com/sell/release/4822439?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Cure Disintegration",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/11318716940-the-cure-disintegration"
     }
    ]
   },
@@ -1178,6 +2325,24 @@
      "titulo": "The Doors - The Doors (US · 1967) · 23 en venta · con envío estimado ≈ 18 €",
      "precio": 5.64,
      "link": "https://www.discogs.com/sell/release/10074229?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinyle the doors the soft parade",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/11354416924-vinyle-the-doors-the-soft-parade"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Doors vinyle 33t",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/11342134191-the-doors-vinyle-33t"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinyle The Doors – L.A. Woman – 33 tours – Rock mythique",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/11356039654-vinyle-the-doors-la-woman-33-tours-rock-mythique"
     }
    ]
   },
@@ -1191,6 +2356,37 @@
      "titulo": "The Housemartins - Now That's What I Call Quite Good (Greece · 1988) · 2 en venta · con envío estimado ≈ 19 €",
      "precio": 7.0,
      "link": "https://www.discogs.com/sell/release/2835805?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Housemartins Now That's What I Call Quite Good 2xLP 1st Italy press 1988 Pop Soul 80s",
+     "precio": 30.0,
+     "link": "https://www.vinted.es/items/8515645698-the-housemartins-now-thats-what-i-call-quite-good-2xlp-1st-italy-press-1988-pop-soul-80s"
+    }
+   ]
+  },
+  {
+   "artista": "The Police",
+   "disco": "Every Breath You Take",
+   "max_precio": 18,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "The Police - \"Every Breath You Take\"(2)",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/10836174589-the-police-every-breath-you-take2"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Police - \"Every Breath You Take\"(1)",
+     "precio": 3.0,
+     "link": "https://www.vinted.es/items/10836148976-the-police-every-breath-you-take1"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Police   -  Every breath you take",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/11289019197-the-police-every-breath-you-take"
     }
    ]
   },
@@ -1204,6 +2400,24 @@
      "titulo": "The Police - Reggatta De Blanc (UK · 1979) · 185 en venta · con envío estimado ≈ 13 €",
      "precio": 1.19,
      "link": "https://www.discogs.com/sell/release/4098734?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The police - Reggatta de Blanc",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/2874223762-the-police-reggatta-de-blanc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The police reggatta de blanc",
+     "precio": 14.0,
+     "link": "https://www.vinted.es/items/10982574570-the-police-reggatta-de-blanc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Police - Reggatta de Blanc LP",
+     "precio": 14.0,
+     "link": "https://www.vinted.es/items/6927711709-the-police-reggatta-de-blanc-lp"
     }
    ]
   },
@@ -1217,6 +2431,24 @@
      "titulo": "The Police - Synchronicity (Canada · 1983) · 31 en venta · con envío estimado ≈ 17 €",
      "precio": 5.22,
      "link": "https://www.discogs.com/sell/release/2723154?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo The Police - Synchronicity",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/10952743217-vinilo-the-police-synchronicity"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo The Police - Synchronicity",
+     "precio": 12.0,
+     "link": "https://www.vinted.es/items/7056592987-vinilo-the-police-synchronicity"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Police-Synchronicity (1983, Europe)",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/8776287163-the-police-synchronicity-1983-europe"
     }
    ]
   },
@@ -1230,6 +2462,12 @@
      "titulo": "The Rolling Stones - Sticky Fingers (Greece) · 2 en venta · con envío estimado ≈ 20 €",
      "precio": 7.85,
      "link": "https://www.discogs.com/sell/release/23839931?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Cuadro: The Rolling Stones - Sticky Fingers",
+     "precio": 17.9,
+     "link": "https://www.vinted.es/items/6549859573-cuadro-the-rolling-stones-sticky-fingers"
     }
    ]
   },
@@ -1240,9 +2478,27 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "The Runaways - The Runaways (Japan · 1977) · 54 en venta · con envío estimado ≈ 18 €",
+     "titulo": "The Runaways - The Runaways (Japan · 1977) · 56 en venta · con envío estimado ≈ 18 €",
      "precio": 5.78,
      "link": "https://www.discogs.com/sell/release/2533222?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Runaways – And Now   The Runaways",
+     "precio": 14.0,
+     "link": "https://www.vinted.es/items/10865073125-the-runaways-and-now-the-runaways"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The runaways",
+     "precio": 17.0,
+     "link": "https://www.vinted.es/items/10774475814-the-runaways"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Runaways, the runaways",
+     "precio": 19.99,
+     "link": "https://www.vinted.es/items/11310538142-the-runaways-the-runaways"
     }
    ]
   },
@@ -1286,6 +2542,19 @@
    ]
   },
   {
+   "artista": "The Smiths",
+   "disco": "Best",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "The Smiths - Best.. I LP (no sleeve)",
+     "precio": 24.9,
+     "link": "https://www.vinted.es/items/11236115551-the-smiths-best-i-lp-no-sleeve"
+    }
+   ]
+  },
+  {
    "artista": "The Specials",
    "disco": "The Specials",
    "max_precio": 28,
@@ -1317,10 +2586,35 @@
    "max_precio": 25,
    "ofertas": [
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo The Velvet Underground - Loaded",
-     "precio": 23.0,
-     "link": "https://es.wallapop.com/item/vinilo-the-velvet-underground-loaded-1338933318"
+     "web": "Vinted",
+     "titulo": "Vinile 33 giri The velvet underground loaded ft lou reed",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/4234711393-vinile-33-giri-the-velvet-underground-loaded-ft-lou-reed"
+    }
+   ]
+  },
+  {
+   "artista": "The Who",
+   "disco": "Meaty Beaty Big and Bouncy",
+   "max_precio": 25,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "The Who meaty Beaty Big and bouncy",
+     "precio": 13.0,
+     "link": "https://www.vinted.es/items/6362365282-the-who-meaty-beaty-big-and-bouncy"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Who Meaty Beaty Big & Bouncy",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/8454513869-the-who-meaty-beaty-big-bouncy"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Who - Meaty Beaty Big And Bouncy - Vinyl, LP,  Gloversville Press, Gatefold, USA 1971",
+     "precio": 24.0,
+     "link": "https://www.vinted.es/items/8604183249-the-who-meaty-beaty-big-and-bouncy-vinyl-lp-gloversville-press-gatefold-usa-1971"
     }
    ]
   },
@@ -1334,6 +2628,24 @@
      "titulo": "The Who - Who's Next (US · 1971) · 4 en venta · con envío estimado ≈ 14 €",
      "precio": 2.34,
      "link": "https://www.discogs.com/sell/release/13488595?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinile The Who \"Who's Next\"",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/3193515972-vinile-the-who-whos-next"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "The Who - Who's Next LP",
+     "precio": 22.0,
+     "link": "https://www.vinted.es/items/11350029603-the-who-whos-next-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "LP The Who \"Who's next\"",
+     "precio": 22.95,
+     "link": "https://www.vinted.es/items/10911334004-lp-the-who-whos-next"
     }
    ]
   },
@@ -1347,6 +2659,18 @@
      "titulo": "Tom Petty And The Heartbreakers - Damn The Torpedoes (Italy · 1979) · 16 en venta · con envío estimado ≈ 20 €",
      "precio": 8.0,
      "link": "https://www.discogs.com/sell/release/2452869?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Tom Petty and the Heartbreakers, Damn the Torpedoes, 1980, MCA 4054, LP",
+     "precio": 17.9,
+     "link": "https://www.vinted.es/items/10991856123-tom-petty-and-the-heartbreakers-damn-the-torpedoes-1980-mca-4054-lp"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Tom Petty and the Heartbreakers - Damn the Torpedoes vinile 1^ stampa",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/9816737620-tom-petty-and-the-heartbreakers-damn-the-torpedoes-vinile-1-stampa"
     }
    ]
   },
@@ -1362,10 +2686,22 @@
      "link": "https://www.discogs.com/sell/release/3289556?sort=price%2Casc"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo Tracy Chapman - Crossroads",
-     "precio": 18.0,
-     "link": "https://es.wallapop.com/item/vinilo-tracy-chapman-crossroads-1338912667"
+     "web": "Vinted",
+     "titulo": "Vinyle Tracy Chapman",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/11164900858-vinyle-tracy-chapman"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Tracy Chapman talkin about révolution",
+     "precio": 6.0,
+     "link": "https://www.vinted.es/items/11169480526-tracy-chapman-talkin-about-revolution"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinyle tracy chapman",
+     "precio": 7.0,
+     "link": "https://www.vinted.es/items/11209657636-vinyle-tracy-chapman"
     }
    ]
   },
@@ -1379,6 +2715,12 @@
      "titulo": "Van Morrison - Moondance (Canada) · 8 en venta · con envío estimado ≈ 17 €",
      "precio": 4.9,
      "link": "https://www.discogs.com/sell/release/8019777?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Van Morrison - Moondance - Vinile LP - Warner Bros. K 46040 Germania",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/11299170583-van-morrison-moondance-vinile-lp-warner-bros-k-46040-germania"
     }
    ]
   },
@@ -1387,6 +2729,12 @@
    "disco": "Hey Jude",
    "max_precio": 26,
    "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Wilson Pickett - Hey Jude",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/6515687014-wilson-pickett-hey-jude"
+    },
     {
      "web": "Discogs",
      "titulo": "Wilson Pickett - Hey Jude (UK · 1969) · 12 en venta · con envío estimado ≈ 24 €",
@@ -1405,6 +2753,18 @@
      "titulo": "Wilson Pickett - The Exciting Wilson Pickett (US · 1966) · 14 en venta · con envío estimado ≈ 12 €",
      "precio": 0.47,
      "link": "https://www.discogs.com/sell/release/5979653?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Wilson Pickett - The Exciting Wilson Pickett",
+     "precio": 28.0,
+     "link": "https://www.vinted.es/items/6821235778-wilson-pickett-the-exciting-wilson-pickett"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Wilson Pickett – The Exciting Wilson Pickett",
+     "precio": 28.0,
+     "link": "https://www.vinted.es/items/6039631227-wilson-pickett-the-exciting-wilson-pickett"
     }
    ]
   },
