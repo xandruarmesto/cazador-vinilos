@@ -11,6 +11,10 @@ on:
         description: 'Enviar un mensaje de prueba a Telegram al empezar'
         type: boolean
         default: true
+      sin_avisos:
+        description: 'Solo memorizar los anuncios actuales, sin mandar avisos'
+        type: boolean
+        default: false
 
 # Necesario para guardar vistos.json (la memoria) en el repositorio
 permissions:
@@ -27,6 +31,10 @@ jobs:
     steps:
       - name: Descargar código
         uses: actions/checkout@v4
+        with:
+          # Siempre lo último de main (con la memoria que haya guardado la pasada anterior),
+          # no la versión del momento en que se pidió esta ejecución.
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -45,6 +53,7 @@ jobs:
           WORKER_URL: ${{ secrets.WORKER_URL }}
           CLAVE_WEBHOOK: ${{ secrets.CLAVE_WEBHOOK }}
           TEST_TELEGRAM: ${{ github.event.inputs.test_telegram == 'true' && '1' || '0' }}
+          SIN_AVISOS: ${{ github.event.inputs.sin_avisos == 'true' && '1' || '0' }}
           PYTHONUNBUFFERED: '1'
         run: python cazador_vinilos.py
 
@@ -56,8 +65,33 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
             git commit -m "Actualizar listas y anuncios avisados [skip ci]"
-            git pull --rebase
-            git push
+            for intento in 1 2 3; do
+              if git pull --rebase; then
+                git push && break
+              else
+                # Si otra ejecución guardó a la vez, se juntan las dos memorias
+                git rebase --abort || true
+                git fetch origin main
+                python - <<'PY'
+          import json, subprocess, glob
+          for ruta in glob.glob("vistos/*.json"):
+              try:
+                  remoto = json.loads(subprocess.run(["git", "show", f"origin/main:{ruta}"],
+                                                     capture_output=True, text=True).stdout or "{}")
+              except ValueError:
+                  remoto = {}
+              local = json.load(open(ruta, encoding="utf-8"))
+              remoto.update(local)
+              json.dump(remoto, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+                cp -r vistos /tmp/vistos && cp -r resultados /tmp/resultados 2>/dev/null || true
+                git reset --hard origin/main
+                cp -r /tmp/vistos/. vistos/ && cp -r /tmp/resultados/. resultados/ 2>/dev/null || true
+                git add -A
+                git commit -m "Actualizar listas y anuncios avisados [skip ci]" || break
+              fi
+              sleep 3
+            done
           else
             echo "Sin cambios que guardar."
           fi
