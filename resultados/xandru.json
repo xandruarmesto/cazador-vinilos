@@ -1,5 +1,5 @@
 {
- "actualizado": "29/12/2026 23:50",
+ "actualizado": "30/12/2026 04:19",
  "discos": [
   {
    "artista": "Al Green",
@@ -142,7 +142,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Bill Withers - Just As I Am (US · 1971) · 13 en venta · con envío estimado ≈ 26 €",
+     "titulo": "Bill Withers - Just As I Am (US · 1971) · 12 en venta · con envío estimado ≈ 26 €",
      "precio": 14.01,
      "link": "https://www.discogs.com/sell/release/14020559?sort=price%2Casc"
     }
@@ -322,6 +322,12 @@
    "disco": "Legend",
    "max_precio": 20,
    "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "MGA’s Miniverse Real Music S1 – Bob Marley – Legend – Three Little Birds – S1-017",
+     "precio": 4.0,
+     "link": "https://www.vinted.es/items/11366363148-mgas-miniverse-real-music-s1-bob-marley-legend-three-little-birds-s1-017"
+    },
     {
      "web": "Discogs",
      "titulo": "Bob Marley - The Kingston Legend (France · 2018) · 16 en venta · con envío estimado ≈ 20 €",
@@ -815,6 +821,12 @@
      "web": "Vinted",
      "titulo": "Guns n' Roses Appetite for destruction vinile",
      "precio": 22.0,
+     "link": "https://www.vinted.es/items/11365660727-guns-n-roses-appetite-for-destruction-vinile"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Guns n' Roses Appetite for destruction vinile",
+     "precio": 22.0,
      "link": "https://www.vinted.es/items/11364543226-guns-n-roses-appetite-for-destruction-vinile"
     },
     {
@@ -824,22 +836,10 @@
      "link": "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1339157713"
     },
     {
-     "web": "Wallapop",
-     "titulo": "Vinilo Guns N' Roses - Appetite for Destruction",
-     "precio": 25.0,
-     "link": "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1339076594"
-    },
-    {
      "web": "Vinted",
      "titulo": "Vinilo Guns N' Roses - Appetite for Destruction",
      "precio": 25.0,
      "link": "https://www.vinted.es/items/11352354633-vinilo-guns-n-roses-appetite-for-destruction"
-    },
-    {
-     "web": "Vinted",
-     "titulo": "Vinilo Guns N' Roses - Appetite for Destruction LP",
-     "precio": 25.0,
-     "link": "https://www.vinted.es/items/11350853318-vinilo-guns-n-roses-appetite-for-destruction-lp"
     }
    ]
   },
@@ -1293,15 +1293,15 @@
     },
     {
      "web": "Vinted",
-     "titulo": "Madness - My Girl / One Step Beyond",
-     "precio": 17.0,
-     "link": "https://www.vinted.es/items/2615189911-madness-my-girl-one-step-beyond"
+     "titulo": "Madness 45 g - One step beyond",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/11365384693-madness-45-g-one-step-beyond"
     },
     {
      "web": "Vinted",
-     "titulo": "Vinile madness one step Beyond",
-     "precio": 20.0,
-     "link": "https://www.vinted.es/items/10606589795-vinile-madness-one-step-beyond"
+     "titulo": "Madness - My Girl / One Step Beyond",
+     "precio": 17.0,
+     "link": "https://www.vinted.es/items/2615189911-madness-my-girl-one-step-beyond"
     }
    ]
   },
@@ -1393,7 +1393,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Men At Work - Cargo (US · 1983) · 81 en venta · con envío estimado ≈ 14 €",
+     "titulo": "Men At Work - Cargo (US · 1983) · 82 en venta · con envío estimado ≈ 14 €",
      "precio": 1.78,
      "link": "https://www.discogs.com/sell/release/7992091?sort=price%2Casc"
     },
@@ -2259,21 +2259,21 @@
     },
     {
      "web": "Vinted",
+     "titulo": "The band the last waltz",
+     "precio": 10.0,
+     "link": "https://www.vinted.es/items/10617324594-the-band-the-last-waltz"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Triple album 33T The Band \"The Last Waltz",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/9555992030-triple-album-33t-the-band-the-last-waltz"
+    },
+    {
+     "web": "Vinted",
      "titulo": "The Band - The last waltz, triplo disco in vinile",
      "precio": 15.0,
      "link": "https://www.vinted.es/items/7677736821-the-band-the-last-waltz-triplo-disco-in-vinile"
-    },
-    {
-     "web": "Vinted",
-     "titulo": "Collezione vinili The Band The Last Waltz",
-     "precio": 20.0,
-     "link": "https://www.vinted.es/items/10839263277-collezione-vinili-the-band-the-last-waltz"
-    },
-    {
-     "web": "Vinted",
-     "titulo": "Discovinilo Promocional . The last Waltz. The Band",
-     "precio": 22.0,
-     "link": "https://www.vinted.es/items/10237474275-discovinilo-promocional-the-last-waltz-the-band"
     }
    ]
   },
@@ -2302,9 +2302,9 @@
     },
     {
      "web": "Vinted",
-     "titulo": "The Beatles – Abbey Road Lp 🇪🇸 1969 Dark Blue Label",
-     "precio": 25.0,
-     "link": "https://www.vinted.es/items/10534641669-the-beatles-abbey-road-lp-1969-dark-blue-label"
+     "titulo": "Figura decorativa The Beatles – Abbey Road 3D",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/11366248797-figura-decorativa-the-beatles-abbey-road-3d"
     }
    ]
   },
@@ -2440,7 +2440,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "The Police - Reggatta De Blanc (UK · 1979) · 182 en venta · con envío estimado ≈ 13 €",
+     "titulo": "The Police - Reggatta De Blanc (UK · 1979) · 183 en venta · con envío estimado ≈ 13 €",
      "precio": 1.19,
      "link": "https://www.discogs.com/sell/release/4098734?sort=price%2Casc"
     },
