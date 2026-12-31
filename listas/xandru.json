@@ -829,7 +829,8 @@
     "disco": "Every Breath You Take",
     "max_precio": 18,
     "alias": ["The Singles"],
-    "excluir": ["single", "maxi", "7"]
+    "excluir": ["single", "maxi", "7"],
+    "comprado": "2026-12-31"
   },
   {
     "artista": "The Police",
