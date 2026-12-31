@@ -43,6 +43,10 @@
   "precio": 14.0,
   "ts": 1794338154.7349532
  },
+ "https://es.wallapop.com/item/cat-stevens-vinilo-lp-tea-for-tillerman-1971-1339933493": {
+  "precio": 9.0,
+  "ts": 1798739049.8415122
+ },
  "https://es.wallapop.com/item/climax-blues-band-flying-the-flag-1330464394": {
   "precio": 8.0,
   "ts": 1796293083.9997535
@@ -210,10 +214,6 @@
  "https://es.wallapop.com/item/lp-bob-dylan-highway-61-revisited-1328541344": {
   "precio": 10.0,
   "ts": 1795733232.048774
- },
- "https://es.wallapop.com/item/lp-ella-and-louis-ella-fitzgerald-louis-1319442688": {
-  "precio": 20.0,
-  "ts": 1793554164.7982016
  },
  "https://es.wallapop.com/item/lp-genesis-1338226636": {
   "precio": 9.0,
@@ -807,6 +807,10 @@
   "precio": 25.0,
   "ts": 1796692385.8164902
  },
+ "https://es.wallapop.com/item/vinilo-genesis-the-lamb-lies-down-on-broadway-2x-1339907523": {
+  "precio": 18.0,
+  "ts": 1798739537.1072724
+ },
  "https://es.wallapop.com/item/vinilo-genesis-trespass-1331252186": {
   "precio": 18.0,
   "ts": 1796402739.025675
@@ -1243,6 +1247,10 @@
   "precio": 20.0,
   "ts": 1796694169.041403
  },
+ "https://es.wallapop.com/item/vinilo-the-doors-edicion-especial-1339927939": {
+  "precio": 12.0,
+  "ts": 1798741323.5970552
+ },
  "https://es.wallapop.com/item/vinilo-the-doors-l-a-woman-1332554889": {
   "precio": 19.9,
   "ts": 1796735997.9067626
@@ -1439,10 +1447,6 @@
   "precio": 0.64,
   "ts": 1795905668.2154803
  },
- "https://www.discogs.com/sell/release/1018597?sort=price%2Casc": {
-  "precio": 2.67,
-  "ts": 1793530688.1295452
- },
  "https://www.discogs.com/sell/release/1019231?sort=price%2Casc": {
   "precio": 1.63,
   "ts": 1797666204.1355872
@@ -1622,10 +1626,6 @@
  "https://www.discogs.com/sell/release/1246019?sort=price%2Casc": {
   "precio": 3.69,
   "ts": 1798361353.857086
- },
- "https://www.discogs.com/sell/release/12489957?sort=price%2Casc": {
-  "precio": 3.56,
-  "ts": 1793554298.9114203
  },
  "https://www.discogs.com/sell/release/1250902?sort=price%2Casc": {
   "precio": 3.65,
@@ -1891,10 +1891,6 @@
   "precio": 4.44,
   "ts": 1794537283.470068
  },
- "https://www.discogs.com/sell/release/15319114?sort=price%2Casc": {
-  "precio": 2.54,
-  "ts": 1793554000.0637827
- },
  "https://www.discogs.com/sell/release/1532097?sort=price%2Casc": {
   "precio": 14.0,
   "ts": 1797113159.2484045
@@ -1982,10 +1978,6 @@
  "https://www.discogs.com/sell/release/1661689?sort=price%2Casc": {
   "precio": 7.17,
   "ts": 1796825398.1060004
- },
- "https://www.discogs.com/sell/release/1662218?sort=price%2Casc": {
-  "precio": 2.0,
-  "ts": 1793530593.6609006
  },
  "https://www.discogs.com/sell/release/16633128?sort=price%2Casc": {
   "precio": 2.17,
@@ -2439,10 +2431,6 @@
   "precio": 1.0,
   "ts": 1796989920.1872935
  },
- "https://www.discogs.com/sell/release/2866013?sort=price%2Casc": {
-  "precio": 6.54,
-  "ts": 1793531807.4870446
- },
  "https://www.discogs.com/sell/release/2867356?sort=price%2Casc": {
   "precio": 12.87,
   "ts": 1796827027.059923
@@ -2606,10 +2594,6 @@
  "https://www.discogs.com/sell/release/3392962?sort=price%2Casc": {
   "precio": 4.0,
   "ts": 1796113685.4301014
- },
- "https://www.discogs.com/sell/release/3407398?sort=price%2Casc": {
-  "precio": 0.45,
-  "ts": 1793554465.3421972
  },
  "https://www.discogs.com/sell/release/3414065?sort=price%2Casc": {
   "precio": 4.99,
@@ -3131,10 +3115,6 @@
   "precio": 6.7,
   "ts": 1793697463.2870739
  },
- "https://www.discogs.com/sell/release/545758?sort=price%2Casc": {
-  "precio": 1.07,
-  "ts": 1793531061.137636
- },
  "https://www.discogs.com/sell/release/546153?sort=price%2Casc": {
   "precio": 10.0,
   "ts": 1793607350.3449373
@@ -3263,17 +3243,9 @@
   "precio": 4.5,
   "ts": 1796370144.8955505
  },
- "https://www.discogs.com/sell/release/634919?sort=price%2Casc": {
-  "precio": 5.0,
-  "ts": 1793530892.873386
- },
  "https://www.discogs.com/sell/release/635905?sort=price%2Casc": {
   "precio": 9.04,
   "ts": 1797938758.9058506
- },
- "https://www.discogs.com/sell/release/6377764?sort=price%2Casc": {
-  "precio": 4.45,
-  "ts": 1793531513.1499467
  },
  "https://www.discogs.com/sell/release/6384435?sort=price%2Casc": {
   "precio": 9.2,
@@ -3775,14 +3747,6 @@
   "precio": 10.0,
   "ts": 1793726986.6241686
  },
- "https://www.vinted.es/items/10034328069-sinead-oconnor-i-do-not-want-what-i-havent-got": {
-  "precio": 25.0,
-  "ts": 1793531321.368787
- },
- "https://www.vinted.es/items/10036240159-lou-reed-transformer-lp": {
-  "precio": 20.0,
-  "ts": 1793530871.546947
- },
  "https://www.vinted.es/items/10036476139-folleto-queen-a-night-at-the-opera": {
   "precio": 15.0,
   "ts": 1798543665.9671504
@@ -3798,10 +3762,6 @@
  "https://www.vinted.es/items/10061896734-vinile-genesis-invisible-touch": {
   "precio": 14.0,
   "ts": 1798598374.8967066
- },
- "https://www.vinted.es/items/10062106296-vinilo-tracy-chapman-crossroads-1989": {
-  "precio": 15.0,
-  "ts": 1793531786.7525234
  },
  "https://www.vinted.es/items/10088569823-madness-one-step-beyond": {
   "precio": 23.9,
@@ -3906,10 +3866,6 @@
  "https://www.vinted.es/items/10228912920-making-movies-dire-straits": {
   "precio": 12.2,
   "ts": 1798542441.796933
- },
- "https://www.vinted.es/items/10236644499-vinyle-33-t-lp-tracy-chapman-crossroads": {
-  "precio": 15.0,
-  "ts": 1793531786.3389857
  },
  "https://www.vinted.es/items/10237474275-discovinilo-promocional-the-last-waltz-the-band": {
   "precio": 22.0,
@@ -4163,10 +4119,6 @@
   "precio": 20.0,
   "ts": 1798542842.6733742
  },
- "https://www.vinted.es/items/10488726502-tracy-chapman-crossroads": {
-  "precio": 7.0,
-  "ts": 1793531785.8526642
- },
  "https://www.vinted.es/items/10489138968-tracy-chapman-fast-car": {
   "precio": 7.5,
   "ts": 1798556781.6174037
@@ -4182,10 +4134,6 @@
  "https://www.vinted.es/items/10496607095-coldplay-a-rush-of-blood-to-the-head": {
   "precio": 28.0,
   "ts": 1798542277.0803897
- },
- "https://www.vinted.es/items/10497497274-bob-dylan-highway-61-revisited-lp-cbs": {
-  "precio": 20.0,
-  "ts": 1793530514.2635775
  },
  "https://www.vinted.es/items/10497685964-percy-sledge-when-a-man-loves-a-woman-lp-atlantic": {
   "precio": 15.0,
@@ -4210,10 +4158,6 @@
  "https://www.vinted.es/items/10509463262-genesis-selling-england-by-the-pound-6369-944-portugal-1974-vinil-lp": {
   "precio": 28.0,
   "ts": 1798678783.899786
- },
- "https://www.vinted.es/items/10510451923-lp-creedence-clearwater-revival-cosmos-factory": {
-  "precio": 20.0,
-  "ts": 1793530669.2845478
  },
  "https://www.vinted.es/items/10512182035-vinyle-lp-album-tracy-chapman-pop-folk-rock": {
   "precio": 22.0,
@@ -4319,14 +4263,6 @@
   "precio": 20.0,
   "ts": 1798555005.838009
  },
- "https://www.vinted.es/items/10609154162-the-doors-la-woman-vinyl": {
-  "precio": 19.5,
-  "ts": 1793531492.5739603
- },
- "https://www.vinted.es/items/10609996244-vinyle-the-doors-the-soft-parade": {
-  "precio": 17.0,
-  "ts": 1793531492.1746747
- },
  "https://www.vinted.es/items/10611135732-john-coltrane-blue-train-yellow-vinyl-lp": {
   "precio": 16.0,
   "ts": 1793793242.2765398
@@ -4335,21 +4271,9 @@
   "precio": 29.9,
   "ts": 1798554356.7692797
  },
- "https://www.vinted.es/items/10611701618-33-giri-dire-straits-making-movies": {
-  "precio": 16.0,
-  "ts": 1793530710.3844883
- },
- "https://www.vinted.es/items/10611985364-transformer-lou-reed-vinyl-lp-album-reissue-spain-rca-victor": {
-  "precio": 20.0,
-  "ts": 1793530871.1021466
- },
  "https://www.vinted.es/items/10615058282-greatest-hits-ii-dei-queen": {
   "precio": 15.0,
   "ts": 1793554607.8703227
- },
- "https://www.vinted.es/items/10615448067-civil-miles-davis-kind-of-blue": {
-  "precio": 15.0,
-  "ts": 1793554364.60039
  },
  "https://www.vinted.es/items/10615728540-lp-blondie-parallel-lines-1978": {
   "precio": 25.0,
@@ -4367,37 +4291,17 @@
   "precio": 13.0,
   "ts": 1793696328.1208985
  },
- "https://www.vinted.es/items/10616722856-london-calling-the-clash": {
-  "precio": 25.0,
-  "ts": 1793531391.9022021
- },
  "https://www.vinted.es/items/10617157684-disco-vinil-queen-a-night-at-the-opera": {
   "precio": 18.0,
   "ts": 1793671921.950437
- },
- "https://www.vinted.es/items/10617223042-dire-straits-brothers-in-arms-lp-1985": {
-  "precio": 15.0,
-  "ts": 1793530691.4360118
  },
  "https://www.vinted.es/items/10617324594-the-band-the-last-waltz": {
   "precio": 10.0,
   "ts": 1798544254.4991672
  },
- "https://www.vinted.es/items/10617540814-vinyle-33t-the-doors-st": {
-  "precio": 16.0,
-  "ts": 1793531491.7748237
- },
- "https://www.vinted.es/items/10618442060-lou-reed-transformer-vinile-lp-rca-sony-music": {
-  "precio": 22.0,
-  "ts": 1793554277.7509189
- },
  "https://www.vinted.es/items/10618879824-lp-the-doors-waiting-for-the-sun-gatefold-elektra-w-42041-italy-1977": {
   "precio": 20.0,
   "ts": 1793569599.266476
- },
- "https://www.vinted.es/items/10620982135-vinile-33-giri-louis-armstrong-what-a-wonderful-world": {
-  "precio": 6.0,
-  "ts": 1793554309.723458
  },
  "https://www.vinted.es/items/10621429150-the-doors-reunion-lp-vinyl": {
   "precio": 18.0,
@@ -6084,8 +5988,8 @@
   "ts": 1798556353.22963
  },
  "https://www.vinted.es/items/11354961313-vinile-genesis-live-nuovo": {
-  "precio": 16.0,
-  "ts": 1798657542.2396557
+  "precio": 12.0,
+  "ts": 1798739475.5679455
  },
  "https://www.vinted.es/items/11355905013-rancid-and-out-come-the-wolves-lp": {
   "precio": 27.0,
@@ -6355,6 +6259,18 @@
   "precio": 7.0,
   "ts": 1798709640.7408643
  },
+ "https://www.vinted.es/items/11382619565-the-band-rock-of-ages-the-band-in-concert-vinyle-33t": {
+  "precio": 15.0,
+  "ts": 1798741115.9703937
+ },
+ "https://www.vinted.es/items/11382706742-vinile-the-doors": {
+  "precio": 9.0,
+  "ts": 1798741325.6672282
+ },
+ "https://www.vinted.es/items/11385722219-lp-the-doors": {
+  "precio": 12.0,
+  "ts": 1798741326.0806413
+ },
  "https://www.vinted.es/items/1541865882-vinile-phil-collins-face-value": {
   "precio": 10.0,
   "ts": 1798543574.33472
@@ -6506,10 +6422,6 @@
  "https://www.vinted.es/items/3573359426-phil-collins-face-value": {
   "precio": 4.0,
   "ts": 1798543574.3347032
- },
- "https://www.vinted.es/items/3635782600-sinead-oconnor-i-do-not-want-what-i-havent-got-estado-vg-vg-1990": {
-  "precio": 24.0,
-  "ts": 1793531320.952733
  },
  "https://www.vinted.es/items/3718127084-lou-reed-rock-n-roll-animal": {
   "precio": 14.0,
@@ -6871,10 +6783,6 @@
   "precio": 4.0,
   "ts": 1798543968.473552
  },
- "https://www.vinted.es/items/6141035739-cat-stevens-tea-for-the-tillerman": {
-  "precio": 18.0,
-  "ts": 1793553979.8153985
- },
  "https://www.vinted.es/items/6154255596-disco-phil-collins-no-jacket-required": {
   "precio": 10.0,
   "ts": 1798583291.6221502
@@ -7011,10 +6919,6 @@
   "precio": 28.0,
   "ts": 1798544927.3150995
  },
- "https://www.vinted.es/items/6865092968-disco-vinil-the-police-reggatta-de-blanc": {
-  "precio": 15.0,
-  "ts": 1793531567.380444
- },
  "https://www.vinted.es/items/6922726272-sinead-oconnor-i-do-not-want-what-i-havent-got-lp": {
   "precio": 27.0,
   "ts": 1793554724.4820464
@@ -7150,6 +7054,10 @@
  "https://www.vinted.es/items/7394612593-charlie-parker-with-strings-the-charlie-parker-all-stars-a-charlie-parker-memorial-lp": {
   "precio": 8.0,
   "ts": 1793649469.9283574
+ },
+ "https://www.vinted.es/items/7413447823-vinilo-sting-the-dream-of-the-blue-turtles": {
+  "precio": 9.0,
+  "ts": 1798740992.3081763
  },
  "https://www.vinted.es/items/7428945819-vinilo-vinyl-lp-sting-the-dream-of-the-blue-turtles-am-records-1985": {
   "precio": 8.0,
@@ -7443,10 +7351,6 @@
   "precio": 15.5,
   "ts": 1795100883.5476568
  },
- "https://www.vinted.es/items/8065714801-cat-stevens-tea-for-the-tillerman": {
-  "precio": 18.0,
-  "ts": 1793530571.9007006
- },
  "https://www.vinted.es/items/8072314133-vinyl-lp-van-roy-orbisonthe-all-time-greatest-hits-of-roy-orbison": {
   "precio": 9.5,
   "ts": 1798632144.809647
@@ -7470,10 +7374,6 @@
  "https://www.vinted.es/items/8142449934-eric-clapton-slowhand-lp": {
   "precio": 15.0,
   "ts": 1798542550.0141435
- },
- "https://www.vinted.es/items/8145793663-lp-33-lou-reed-transformer": {
-  "precio": 24.95,
-  "ts": 1793554278.748842
  },
  "https://www.vinted.es/items/8146297819-cat-stevens-greatest-hits": {
   "precio": 7.0,
@@ -7550,10 +7450,6 @@
  "https://www.vinted.es/items/8252941196-chet-baker-sings-e-play": {
   "precio": 20.0,
   "ts": 1798707318.1147861
- },
- "https://www.vinted.es/items/8259894373-the-police-reggatta-de-blanc": {
-  "precio": 15.0,
-  "ts": 1793531566.9970546
  },
  "https://www.vinted.es/items/8262798242-genesis-the-lamb-lies-down-on-broadway": {
   "precio": 24.9,
@@ -7805,7 +7701,7 @@
  },
  "https://www.vinted.es/items/8755198301-cat-stevens-tea-for-the-tillerman": {
   "precio": 16.0,
-  "ts": 1793530571.112407
+  "ts": 1798739051.7691731
  },
  "https://www.vinted.es/items/8776287163-the-police-synchronicity-1983-europe": {
   "precio": 15.0,
@@ -7855,10 +7751,6 @@
   "precio": 3.1,
   "ts": 1794871654.8670385
  },
- "https://www.vinted.es/items/8836161559-sinead-oconnor-i-do-not-want-what-i-havent-got-vinile": {
-  "precio": 25.0,
-  "ts": 1793531321.792382
- },
  "https://www.vinted.es/items/8850807984-blondie-eat-to-the-beat-1979-italy": {
   "precio": 13.0,
   "ts": 1795042172.4027045
@@ -7887,17 +7779,9 @@
   "precio": 7.0,
   "ts": 1793608837.3356488
  },
- "https://www.vinted.es/items/8887962279-bob-dylan-highway-61-revisited-lp": {
-  "precio": 19.0,
-  "ts": 1793530513.8646429
- },
  "https://www.vinted.es/items/8901626361-lou-reed-berlin-lp-1981": {
   "precio": 16.0,
   "ts": 1798554916.3123395
- },
- "https://www.vinted.es/items/8906619245-disco-de-vinilo-lp-the-police-reggatta-de-blanc": {
-  "precio": 15.0,
-  "ts": 1793531566.5967698
  },
  "https://www.vinted.es/items/8908496041-vinilo-cat-stevens-tea-for-the-tillerman": {
   "precio": 26.0,
@@ -7923,10 +7807,6 @@
   "precio": 19.99,
   "ts": 1798541922.4329627
  },
- "https://www.vinted.es/items/8946325790-lou-reed-transformer-italia-1978-vg": {
-  "precio": 24.5,
-  "ts": 1793554278.2538579
- },
  "https://www.vinted.es/items/8955072816-eat-to-the-beatblondie-vinilo": {
   "precio": 15.0,
   "ts": 1798542054.8773384
@@ -7946,10 +7826,6 @@
  "https://www.vinted.es/items/8997633737-roy-orbison-all-time-greatest-hits-lp-vinyl-record": {
   "precio": 1.0,
   "ts": 1794617833.3685844
- },
- "https://www.vinted.es/items/9012833031-dire-straits-making-movies": {
-  "precio": 15.0,
-  "ts": 1793530709.9965987
  },
  "https://www.vinted.es/items/9017317261-cat-stevens-teaser-and-the-firecat": {
   "precio": 9.9,
@@ -8003,10 +7879,6 @@
   "precio": 18.0,
   "ts": 1798708361.298701
  },
- "https://www.vinted.es/items/9088419972-vinilo-del-album-tea-for-the-tillerman-de-cat-stevens": {
-  "precio": 18.0,
-  "ts": 1793530571.5167038
- },
  "https://www.vinted.es/items/9096060378-vinilo-sting-the-dream-of-the-blue-turtles": {
   "precio": 12.0,
   "ts": 1798680283.6981955
@@ -8030,10 +7902,6 @@
  "https://www.vinted.es/items/9169711777-vinil-duplo-roy-orbison-the-all-time-greatest-hits": {
   "precio": 15.0,
   "ts": 1798555755.0463917
- },
- "https://www.vinted.es/items/9175125541-vinilo-de-lou-reed-transformer": {
-  "precio": 23.0,
-  "ts": 1793530871.948023
  },
  "https://www.vinted.es/items/9176437809-vilo-percy-sledge-when-a-man-loves-a-woman": {
   "precio": 12.0,
@@ -8142,10 +8010,6 @@
  "https://www.vinted.es/items/9345251298-vinile-status-quo-piledriver-1972-lp-vertigo-originale": {
   "precio": 13.0,
   "ts": 1798555959.3007748
- },
- "https://www.vinted.es/items/9362627538-vinilo-vintage-cosmos-factory-de-la-banda-creedence-clearwater-revival-l": {
-  "precio": 20.0,
-  "ts": 1793530669.666093
  },
  "https://www.vinted.es/items/9369735426-vinile-percy-sledge-star-collection-when-a-man-loves-a-woman": {
   "precio": 4.0,
@@ -8283,6 +8147,10 @@
   "precio": 25.0,
   "ts": 1793568974.5552678
  },
+ "https://www.vinted.es/items/9614004407-the-dream-of-the-blue-turtles-sting": {
+  "precio": 13.0,
+  "ts": 1798740993.1720388
+ },
  "https://www.vinted.es/items/9617297956-blondie-eat-to-the-beat": {
   "precio": 12.0,
   "ts": 1795013453.5177805
@@ -8378,6 +8246,10 @@
  "https://www.vinted.es/items/9801063174-james-brown-sex-machine-recorded-live-at-home-in-augusta-2xvinyl-lp-1979": {
   "precio": 24.99,
   "ts": 1798598591.6818552
+ },
+ "https://www.vinted.es/items/9806973864-vinilo-sting-the-dream-of-the-blue-turtles": {
+  "precio": 13.0,
+  "ts": 1798740992.7164361
  },
  "https://www.vinted.es/items/9814629618-tracy-chapman-crossroads-lp-vinyl-excellent-condition-folk-rock-1989": {
   "precio": 20.0,
