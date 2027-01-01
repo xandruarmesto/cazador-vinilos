@@ -1,5 +1,5 @@
 {
- "actualizado": "01/01/2027 00:48",
+ "actualizado": "01/01/2027 06:31",
  "discos": [
   {
    "artista": "Al Green",
@@ -37,6 +37,19 @@
      "titulo": "Al Green - Let's Stay Together (US · 1972) · 17 en venta · con envío estimado ≈ 15 €",
      "precio": 2.82,
      "link": "https://www.discogs.com/sell/release/1431306?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "Arde Bogotá",
+   "disco": "Cowboys de la A3",
+   "max_precio": 32,
+   "ofertas": [
+    {
+     "web": "Vinted",
+     "titulo": "Vinile Arde Bogotá – Cowboys de la A3",
+     "precio": 15.0,
+     "link": "https://www.vinted.es/items/11389275998-vinile-arde-bogota-cowboys-de-la-a3"
     }
    ]
   },
@@ -155,7 +168,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Bill Withers - Still Bill (US · 1972) · 24 en venta · con envío estimado ≈ 20 €",
+     "titulo": "Bill Withers - Still Bill (US · 1972) · 23 en venta · con envío estimado ≈ 20 €",
      "precio": 7.52,
      "link": "https://www.discogs.com/sell/release/3203906?sort=price%2Casc"
     },
@@ -205,7 +218,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Blondie - Eat To The Beat (Germany · 1979) · 102 en venta · con envío estimado ≈ 15 €",
+     "titulo": "Blondie - Eat To The Beat (Germany · 1979) · 104 en venta · con envío estimado ≈ 15 €",
      "precio": 2.65,
      "link": "https://www.discogs.com/sell/release/378714?sort=price%2Casc"
     },
@@ -368,9 +381,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Cat Stevens - Tea For The Tillerman (Germany · 1970) · 16 en venta · con envío estimado ≈ 16 €",
-     "precio": 3.8,
-     "link": "https://www.discogs.com/sell/release/4081215?sort=price%2Casc"
+     "titulo": "Cat Stevens - Tea For The Tillerman (Canada) · 3 en venta · con envío estimado ≈ 15 €",
+     "precio": 3.26,
+     "link": "https://www.discogs.com/sell/release/11267043?sort=price%2Casc"
     },
     {
      "web": "Wallapop",
@@ -487,9 +500,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Creedence Clearwater Revival - Cosmo's Factory (Netherlands · 1970) · 4 en venta · con envío estimado ≈ 17 €",
-     "precio": 4.95,
-     "link": "https://www.discogs.com/sell/release/12776421?sort=price%2Casc"
+     "titulo": "Creedence Clearwater Revival - Cosmo's Factory (US · 1976) · 6 en venta · con envío estimado ≈ 20 €",
+     "precio": 7.51,
+     "link": "https://www.discogs.com/sell/release/13568812?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -702,9 +715,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Genesis - Genesis (Yugoslavia · 1984) · 13 en venta · con envío estimado ≈ 14 €",
-     "precio": 2.08,
-     "link": "https://www.discogs.com/sell/release/2179569?sort=price%2Casc"
+     "titulo": "Genesis - Genesis (Yugoslavia · 1984) · 8 en venta · con envío estimado ≈ 15 €",
+     "precio": 3.3,
+     "link": "https://www.discogs.com/sell/release/8671656?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -717,6 +730,12 @@
      "titulo": "Genesis – And Then There Were Three (LP)",
      "precio": 6.0,
      "link": "https://www.vinted.es/items/11342399486-genesis-and-then-there-were-three-lp"
+    },
+    {
+     "web": "Wallapop",
+     "titulo": "Disco, Lp, Genesis Gigantes Del Pop, 1988",
+     "precio": 6.6,
+     "link": "https://es.wallapop.com/item/disco-lp-genesis-gigantes-del-pop-1988-1339980314"
     },
     {
      "web": "Vinted",
@@ -735,12 +754,6 @@
      "titulo": "Vinilo Genesis - Abacab",
      "precio": 20.0,
      "link": "https://es.wallapop.com/item/vinilo-genesis-abacab-1339928674"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Vinilo LP Genesis - Trespass",
-     "precio": 22.0,
-     "link": "https://es.wallapop.com/item/vinile-lp-genesis-trespass-1339892202"
     }
    ]
   },
@@ -951,9 +964,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "James Brown - Live At The Apollo (Germany · 1987) · 39 en venta · con envío estimado ≈ 18 €",
-     "precio": 6.28,
-     "link": "https://www.discogs.com/sell/release/1433185?sort=price%2Casc"
+     "titulo": "James Brown - Live At The Apollo  (Germany · 1970) · 26 en venta · con envío estimado ≈ 18 €",
+     "precio": 6.06,
+     "link": "https://www.discogs.com/sell/release/2939380?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -1450,15 +1463,15 @@
     },
     {
      "web": "Vinted",
-     "titulo": "Miles Davis Kind of Blue vinyl vinyle vinilo vinil vinylplaat sealed",
-     "precio": 20.0,
-     "link": "https://www.vinted.es/items/11380699778-miles-davis-kind-of-blue-vinyl-vinyle-vinilo-vinil-vinylplaat-sealed"
-    },
-    {
-     "web": "Vinted",
      "titulo": "Miles Davis - Kind of Blue",
      "precio": 20.0,
      "link": "https://www.vinted.es/items/11373085157-miles-davis-kind-of-blue"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Miles Davis – Kind of Blue (LP)",
+     "precio": 20.0,
+     "link": "https://www.vinted.es/items/11345702523-miles-davis-kind-of-blue-lp"
     }
    ]
   },
@@ -1640,9 +1653,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Phil Collins - Face Value (UK · 1981) · 15 en venta · con envío estimado ≈ 16 €",
-     "precio": 3.56,
-     "link": "https://www.discogs.com/sell/release/9524946?sort=price%2Casc"
+     "titulo": "Phil Collins - Face Value (Europe) · 7 en venta · con envío estimado ≈ 16 €",
+     "precio": 4.44,
+     "link": "https://www.discogs.com/sell/release/29604256?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -1733,9 +1746,15 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Pixies - Surfer Rosa (US · 2004) · 21 en venta · con envío estimado ≈ 23 €",
+     "titulo": "Pixies - Surfer Rosa (US · 2004) · 20 en venta · con envío estimado ≈ 23 €",
      "precio": 11.28,
      "link": "https://www.discogs.com/sell/release/10705401?sort=price%2Casc"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Pixies – Surfer Rosa Vinyl, LP, Album, Reissue",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/11248696429-pixies-surfer-rosa-vinyl-lp-album-reissue"
     }
    ]
   },
@@ -1771,9 +1790,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Queen - Greatest Hits (South Africa · 1981) · 7 en venta · con envío estimado ≈ 17 €",
-     "precio": 4.7,
-     "link": "https://www.discogs.com/sell/release/4737230?sort=price%2Casc"
+     "titulo": "Queen - Greatest Hits (USSR · 1990) · 8 en venta · con envío estimado ≈ 19 €",
+     "precio": 7.0,
+     "link": "https://www.discogs.com/sell/release/2803597?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -1812,12 +1831,6 @@
      "titulo": "Radiohead – Ok Computer - Cover",
      "precio": 9.99,
      "link": "https://www.vinted.es/items/10501883108-radiohead-ok-computer-cover"
-    },
-    {
-     "web": "Discogs",
-     "titulo": "Radiohead - OK Computer (Europe · 2021) · 82 en venta · con envío estimado ≈ 34 €",
-     "precio": 22.0,
-     "link": "https://www.discogs.com/sell/release/23723198?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -2490,9 +2503,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "The Police - Reggatta De Blanc (UK) · 6 en venta · con envío estimado ≈ 16 €",
-     "precio": 3.75,
-     "link": "https://www.discogs.com/sell/release/6839562?sort=price%2Casc"
+     "titulo": "The Police - Reggatta De Blanc (Canada · 1979) · 16 en venta · con envío estimado ≈ 15 €",
+     "precio": 3.26,
+     "link": "https://www.discogs.com/sell/release/6640601?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -2761,9 +2774,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Tom Petty And The Heartbreakers - Damn The Torpedoes (Canada · 1979) · 19 en venta · con envío estimado ≈ 18 €",
-     "precio": 5.78,
-     "link": "https://www.discogs.com/sell/release/1942694?sort=price%2Casc"
+     "titulo": "Tom Petty And The Heartbreakers - Damn The Torpedoes (US · 1979) · 73 en venta · con envío estimado ≈ 20 €",
+     "precio": 7.96,
+     "link": "https://www.discogs.com/sell/release/4127368?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -2830,9 +2843,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Van Morrison - Moondance (Canada) · 8 en venta · con envío estimado ≈ 17 €",
-     "precio": 4.9,
-     "link": "https://www.discogs.com/sell/release/8019777?sort=price%2Casc"
+     "titulo": "Van Morrison - Moondance (UK · 1974) · 10 en venta · con envío estimado ≈ 16 €",
+     "precio": 3.56,
+     "link": "https://www.discogs.com/sell/release/6269950?sort=price%2Casc"
     },
     {
      "web": "Vinted",
@@ -2868,9 +2881,9 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Wilson Pickett - The Exciting Wilson Pickett (Canada · 1966) · 9 en venta · con envío estimado ≈ 14 €",
-     "precio": 1.88,
-     "link": "https://www.discogs.com/sell/release/3435906?sort=price%2Casc"
+     "titulo": "Wilson Pickett - The Exciting Wilson Pickett (US · 1966) · 15 en venta · con envío estimado ≈ 12 €",
+     "precio": 0.47,
+     "link": "https://www.discogs.com/sell/release/5979653?sort=price%2Casc"
     },
     {
      "web": "Vinted",
