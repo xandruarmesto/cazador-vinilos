@@ -1,5 +1,5 @@
 {
- "actualizado": "01/01/2027 23:46",
+ "actualizado": "02/01/2027 04:13",
  "discos": [
   {
    "artista": "Al Green",
@@ -34,7 +34,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Al Green - Let's Stay Together (UK · 1972) · 8 en venta · con envío estimado ≈ 26 €",
+     "titulo": "Al Green - Let's Stay Together (UK · 1972) · 7 en venta · con envío estimado ≈ 26 €",
      "precio": 14.25,
      "link": "https://www.discogs.com/sell/release/5310894?sort=price%2Casc"
     }
@@ -518,7 +518,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Derek And The Dominos* - Layla And Other Assorted Love Songs (US) · 3 en venta · con envío estimado ≈ 21 €",
+     "titulo": "Derek And The Dominos* - Layla And Other Assorted Love Songs (US) · 4 en venta · con envío estimado ≈ 21 €",
      "precio": 9.49,
      "link": "https://www.discogs.com/sell/release/6235758?sort=price%2Casc"
     }
@@ -632,7 +632,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Ella Fitzgerald - Sings The Cole Porter Song Book (US · 1956) · 9 en venta · con envío estimado ≈ 16 €",
+     "titulo": "Ella Fitzgerald - Sings The Cole Porter Song Book (US · 1956) · 10 en venta · con envío estimado ≈ 16 €",
      "precio": 3.79,
      "link": "https://www.discogs.com/sell/release/12381644?sort=price%2Casc"
     }
@@ -714,21 +714,15 @@
     },
     {
      "web": "Vinted",
-     "titulo": "Lp de Genesis. Historia de la musica Rock. 1981.",
+     "titulo": "Vinile Genesis",
      "precio": 5.0,
-     "link": "https://www.vinted.es/items/11341529418-lp-de-genesis-historia-de-la-musica-rock-1981"
+     "link": "https://www.vinted.es/items/11399611367-vinile-genesis"
     },
     {
      "web": "Vinted",
-     "titulo": "Genesis – And Then There Were Three (LP)",
-     "precio": 6.0,
-     "link": "https://www.vinted.es/items/11342399486-genesis-and-then-there-were-three-lp"
-    },
-    {
-     "web": "Wallapop",
-     "titulo": "Disco, Lp, Genesis Gigantes Del Pop, 1988",
-     "precio": 6.6,
-     "link": "https://es.wallapop.com/item/disco-lp-genesis-gigantes-del-pop-1988-1339980314"
+     "titulo": "Lp de Genesis. Historia de la musica Rock. 1981.",
+     "precio": 5.0,
+     "link": "https://www.vinted.es/items/11341529418-lp-de-genesis-historia-de-la-musica-rock-1981"
     },
     {
      "web": "Wallapop",
@@ -850,22 +844,28 @@
    "max_precio": 28,
    "ofertas": [
     {
+     "web": "Wallapop",
+     "titulo": "Vinilo Guns N' Roses - Appetite for Destruction",
+     "precio": 25.0,
+     "link": "https://es.wallapop.com/item/vinilo-guns-n-roses-appetite-for-destruction-1340248169"
+    },
+    {
      "web": "Vinted",
-     "titulo": "Guns n' Roses appetite for destruction vinile",
-     "precio": 22.0,
-     "link": "https://www.vinted.es/items/11386492224-guns-n-roses-appetite-for-destruction-vinile"
+     "titulo": "Vinilo Guns N' Roses - Appetite for Destruction",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/11400467676-vinilo-guns-n-roses-appetite-for-destruction"
+    },
+    {
+     "web": "Vinted",
+     "titulo": "Vinilo Guns N' Roses - Appetite for Destruction",
+     "precio": 25.0,
+     "link": "https://www.vinted.es/items/11400393188-vinilo-guns-n-roses-appetite-for-destruction"
     },
     {
      "web": "Vinted",
      "titulo": "Vinile Guns N' Roses Appetite for Destruction Ristampa",
      "precio": 25.0,
      "link": "https://www.vinted.es/items/11396031541-vinile-guns-n-roses-appetite-for-destruction-ristampa"
-    },
-    {
-     "web": "Vinted",
-     "titulo": "Vinilo Guns N' Roses  Appetite for Destruction lp",
-     "precio": 25.0,
-     "link": "https://www.vinted.es/items/11383118660-vinilo-guns-n-roses-appetite-for-destruction-lp"
     }
    ]
   },
@@ -2048,7 +2048,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Status Quo - Piledriver (UK · 1973) · 19 en venta · con envío estimado ≈ 13 €",
+     "titulo": "Status Quo - Piledriver (UK · 1973) · 18 en venta · con envío estimado ≈ 13 €",
      "precio": 1.44,
      "link": "https://www.discogs.com/sell/release/6420087?sort=price%2Casc"
     },
@@ -2259,7 +2259,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "The Band - The Band (US · 1969) · 20 en venta · con envío estimado ≈ 15 €",
+     "titulo": "The Band - The Band (US · 1969) · 21 en venta · con envío estimado ≈ 15 €",
      "precio": 2.85,
      "link": "https://www.discogs.com/sell/release/4537647?sort=price%2Casc"
     },
@@ -2431,10 +2431,16 @@
      "link": "https://www.vinted.es/items/11385722219-lp-the-doors"
     },
     {
+     "web": "Wallapop",
+     "titulo": "Disco, Lp, The Doors Strange Days",
+     "precio": 16.5,
+     "link": "https://es.wallapop.com/item/disco-lp-the-doors-strange-days-1340250043"
+    },
+    {
      "web": "Vinted",
-     "titulo": "The Doors. Other Voices.",
-     "precio": 12.5,
-     "link": "https://www.vinted.es/items/11380953028-the-doors-other-voices"
+     "titulo": "The doors / waiting for the sun",
+     "precio": 18.0,
+     "link": "https://www.vinted.es/items/11382007892-the-doors-waiting-for-the-sun"
     }
    ]
   },
@@ -2448,6 +2454,19 @@
      "titulo": "The Housemartins - Now That's What I Call Quite Good (Greece · 1988) · 2 en venta · con envío estimado ≈ 19 €",
      "precio": 7.0,
      "link": "https://www.discogs.com/sell/release/2835805?sort=price%2Casc"
+    }
+   ]
+  },
+  {
+   "artista": "The Mamas and The Papas",
+   "disco": "16 of Their Greatest Hits",
+   "max_precio": 22,
+   "ofertas": [
+    {
+     "web": "Discogs",
+     "titulo": "The Mamas And The Papas* - 16 Of Their Greatest Hits (New Zealand · 1978) · 2 en venta · con envío estimado ≈ 21 €",
+     "precio": 9.25,
+     "link": "https://www.discogs.com/sell/release/11966124?sort=price%2Casc"
     }
    ]
   },
@@ -2467,6 +2486,12 @@
      "titulo": "1979 LP Vinilo The Police - Reggatta de Blanc",
      "precio": 7.0,
      "link": "https://www.vinted.es/items/11381179152-1979-lp-vinilo-the-police-reggatta-de-blanc"
+    },
+    {
+     "web": "Wallapop",
+     "titulo": "Vinilo LP The Police - Reggatta de Blanc",
+     "precio": 12.0,
+     "link": "https://es.wallapop.com/item/vinilo-lp-the-police-reggatta-de-blanc-1340235942"
     },
     {
      "web": "Vinted",
@@ -2596,7 +2621,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Smashing Pumpkins* - Siamese Dream (US · 2011) · 70 en venta · con envío estimado ≈ 22 €",
+     "titulo": "Smashing Pumpkins* - Siamese Dream (US · 2011) · 71 en venta · con envío estimado ≈ 22 €",
      "precio": 9.5,
      "link": "https://www.discogs.com/sell/release/3255473?sort=price%2Casc"
     }
@@ -2818,7 +2843,7 @@
    "ofertas": [
     {
      "web": "Discogs",
-     "titulo": "Wilson Pickett - The Exciting Wilson Pickett (US · 1966) · 15 en venta · con envío estimado ≈ 12 €",
+     "titulo": "Wilson Pickett - The Exciting Wilson Pickett (US · 1966) · 14 en venta · con envío estimado ≈ 12 €",
      "precio": 0.48,
      "link": "https://www.discogs.com/sell/release/5979653?sort=price%2Casc"
     },
